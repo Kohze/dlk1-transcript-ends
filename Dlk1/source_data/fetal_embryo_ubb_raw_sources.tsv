@@ -1,0 +1,4 @@
+run	url	bytes	reads
+SRR9323770	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR932/000/SRR9323770/SRR9323770_1.fastq.gz	33554432	508034
+SRR9323772	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR932/002/SRR9323772/SRR9323772_1.fastq.gz	33554432	507709
+SRR9323774	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR932/004/SRR9323774/SRR9323774_1.fastq.gz	33554432	508077

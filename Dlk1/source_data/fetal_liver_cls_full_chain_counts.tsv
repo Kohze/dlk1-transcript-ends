@@ -1,0 +1,5 @@
+platform	route	reference_length	at_shared_tailed_end	same_boundaries_and_chain	all_seven_tags	exact_transcript_and_tail
+ont-Crg	C	1370	7	3	0	0
+ont-Crg	C2	1364	52	28	1	0
+pacBioSII-Cshl	C	1370	12	9	9	3
+pacBioSII-Cshl	C2	1364	41	30	22	8

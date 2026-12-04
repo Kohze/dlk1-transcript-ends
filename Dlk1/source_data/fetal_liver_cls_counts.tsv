@@ -1,0 +1,9 @@
+capture	platform	route	exact_reads	proximal	adjacent_A8	proximal_A8	at_mode_A8
+post	ont-Crg	C	4	4	2	2	2
+post	ont-Crg	C2	5	5	4	4	3
+post	pacBioSII-Cshl	C	1	1	1	1	1
+post	pacBioSII-Cshl	C2	3	3	2	2	1
+pre	ont-Crg	C	18	17	11	10	7
+pre	ont-Crg	C2	92	82	71	64	52
+pre	pacBioSII-Cshl	C	26	25	20	19	12
+pre	pacBioSII-Cshl	C2	97	91	69	66	41

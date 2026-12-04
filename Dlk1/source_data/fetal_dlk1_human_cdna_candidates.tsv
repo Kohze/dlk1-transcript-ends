@@ -1,0 +1,4 @@
+track	accession	strand	donor	acceptor	left_anchor	right_anchor
+mrna	U15981	+	100734428	100734647	280	480
+est	BX417544	+	100734428	100734647	40	18
+est	BX412317	-	100734428	100734647	196	458

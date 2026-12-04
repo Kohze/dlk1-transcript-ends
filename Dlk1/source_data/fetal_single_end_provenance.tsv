@@ -1,0 +1,13 @@
+bam	tissue	age	fastq	layout	length	source
+ENCFF485XIX	liver	15.5	ENCFF276ENR	single-ended	100	https://www.encodeproject.org/files/ENCFF276ENR/
+ENCFF683TTX	liver	15.5	ENCFF085URY	single-ended	100	https://www.encodeproject.org/files/ENCFF085URY/
+ENCFF795HUL	forebrain	12.5	ENCFF203BWA	single-ended	100	https://www.encodeproject.org/files/ENCFF203BWA/
+ENCFF795HUL	forebrain	12.5	ENCFF700OLU	single-ended	100	https://www.encodeproject.org/files/ENCFF700OLU/
+ENCFF752EBM	forebrain	12.5	ENCFF920QAY	single-ended	100	https://www.encodeproject.org/files/ENCFF920QAY/
+ENCFF752EBM	forebrain	12.5	ENCFF294JRP	single-ended	100	https://www.encodeproject.org/files/ENCFF294JRP/
+ENCFF133CSN	liver	12.5	ENCFF377KCE	single-ended	100	https://www.encodeproject.org/files/ENCFF377KCE/
+ENCFF133CSN	liver	12.5	ENCFF854WTE	single-ended	100	https://www.encodeproject.org/files/ENCFF854WTE/
+ENCFF350HNE	liver	12.5	ENCFF155LJD	single-ended	100	https://www.encodeproject.org/files/ENCFF155LJD/
+ENCFF350HNE	liver	12.5	ENCFF473WMT	single-ended	100	https://www.encodeproject.org/files/ENCFF473WMT/
+ENCFF757OFF	forebrain	15.5	ENCFF179JEC	single-ended	100	https://www.encodeproject.org/files/ENCFF179JEC/
+ENCFF050HMO	forebrain	15.5	ENCFF891HIX	single-ended	100	https://www.encodeproject.org/files/ENCFF891HIX/

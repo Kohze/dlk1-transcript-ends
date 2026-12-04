@@ -1,0 +1,5 @@
+gsm	sample	url	lines	overlap_reads
+GSM4800804	Hippocampus_sc_Rep1_PacBio	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4800nnn/GSM4800804/suppl/GSM4800804_HIPP_sc_Rep1_PacBio_processed.gff.gz	84759681	135
+GSM4800805	Hippocampus_sc_Rep2_PacBio	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4800nnn/GSM4800805/suppl/GSM4800805_HIPP_sc_Rep2_PacBio_processed.gff.gz	31242259	25
+GSM4800806	PFC_sc_Rep1_PacBio	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4800nnn/GSM4800806/suppl/GSM4800806_PFC_sc_Rep1_PacBio_processed.gff.gz	25484153	24
+GSM4800807	PFC_sc_Rep2_PacBio	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4800nnn/GSM4800807/suppl/GSM4800807_PFC_sc_Rep2_PacBio_processed.gff.gz	22091282	13

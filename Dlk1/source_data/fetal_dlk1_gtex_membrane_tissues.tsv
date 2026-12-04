@@ -1,0 +1,55 @@
+tissue	donors	positive303	at_least3	reads303	reads219	reads225	eligible	median303_pct
+Adrenal Gland	268	262	231	2131	9895	6390	261	11.11111111111111
+Pituitary	295	264	206	1678	3814	2359	226	21.01018675721562
+Ovary	190	79	22	161	775	480	55	10.344827586206897
+Testis	400	105	11	158	778	569	19	10.526315789473685
+Brain - Hypothalamus	211	20	4	35	80	36	2	18.907563025210084
+Pancreas	349	19	0	21	99	77	0	
+Muscle - Skeletal	842	15	1	19	68	40	0	
+Heart - Left Ventricle	449	17	0	17	104	72	0	
+Esophagus - Muscularis	534	2	2	12	32	31	1	14.0625
+Skin - Sun Exposed (Lower leg)	743	5	0	6	8	6	0	
+Breast - Mammary Tissue	471	4	0	5	34	18	0	
+Brain - Substantia nigra	150	5	0	5	8	5	0	
+Brain - Cerebellar Hemisphere	241	2	1	4	7	6	1	20.0
+Brain - Amygdala	159	1	1	4	1	1	0	
+Brain - Nucleus accumbens (basal ganglia)	254	2	1	4	4	4	0	
+Minor Salivary Gland	176	3	0	3	19	11	1	7.142857142857143
+Prostate	251	2	0	2	8	6	0	
+Thyroid	683	2	0	2	2	3	0	
+Adipose - Subcutaneous	693	2	0	2	2	1	0	
+Whole Blood	803	2	0	2	2	2	0	
+Artery - Tibial	684	2	0	2	7	1	0	
+Fallopian Tube	9	1	0	1	0	0	0	
+Esophagus - Mucosa	603	1	0	1	6	7	0	
+Cells - Cultured fibroblasts	517	1	0	1	1	1	0	
+Lung	599	1	0	1	5	2	0	
+Skin - Not Sun Exposed (Suprapubic)	632	1	0	1	13	5	0	
+Nerve - Tibial	649	1	0	1	2	1	0	
+Colon - Transverse	423	1	0	1	0	2	0	
+Stomach	372	0	0	0	3	3	0	
+Spleen	253	0	0	0	0	2	0	
+Brain - Cerebellum	273	0	0	0	0	4	0	
+Small Intestine - Terminal Ileum	193	0	0	0	1	0	0	
+Artery - Coronary	248	0	0	0	0	1	0	
+Artery - Aorta	439	0	0	0	2	3	0	
+Bladder	21	0	0	0	0	0	0	
+Brain - Anterior cingulate cortex (BA24)	191	0	0	0	1	1	0	
+Uterus	151	0	0	0	3	2	0	
+Vagina	167	0	0	0	5	3	0	
+Brain - Caudate (basal ganglia)	265	0	0	0	1	1	0	
+Brain - Spinal cord (cervical c-1)	165	0	0	0	0	2	0	
+Brain - Frontal Cortex (BA9)	218	0	0	0	2	1	0	
+Brain - Cortex	276	0	0	0	1	1	0	
+Liver	242	0	0	0	4	2	0	
+Kidney - Medulla	4	0	0	0	0	0	0	
+Kidney - Cortex	93	0	0	0	0	0	0	
+Brain - Hippocampus	204	0	0	0	0	1	0	
+Heart - Atrial Appendage	441	0	0	0	2	2	0	
+Brain - Putamen (basal ganglia)	217	0	0	0	1	1	0	
+Adipose - Visceral (Omentum)	558	0	0	0	7	1	0	
+Colon - Sigmoid	386	0	0	0	1	0	0	
+Cervix - Endocervix	10	0	0	0	1	1	0	
+Cervix - Ectocervix	9	0	0	0	0	0	0	
+Cells - EBV-transformed lymphocytes	181	0	0	0	1	1	0	
+Esophagus - Gastroesophageal Junction	394	0	0	0	0	4	0	

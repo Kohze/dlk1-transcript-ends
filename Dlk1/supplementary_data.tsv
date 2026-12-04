@@ -1,0 +1,884 @@
+item	title	description	file
+S1	Matched fetal measurements	matched fetal measurements	matched_specimens.tsv
+S1	Matched fetal measurements	tissue summaries	tissue_gap.tsv
+S1	Matched fetal measurements	coverage thresholds	coverage_thresholds.tsv
+S1	Matched fetal measurements	long-read counts	adrenal_molecule_spans.tsv
+S1	Matched fetal measurements	embryo measurements	figure_4_source.tsv
+S1	Matched fetal measurements	per-specimen interval estimates	figure_5_source.tsv
+S2	Library manifest	library manifest	source_data/dlk1_adrenal_pacbio_manifest.tsv
+S2	Library manifest	individual molecule calls	source_data/dlk1_adrenal_pacbio_phase_molecules.tsv.gz
+S2	Library manifest	strain-specific counts	source_data/dlk1_adrenal_haplotypes.tsv
+S2	Library manifest	RefSeq boundary comparisons	source_data/dlk1_adrenal_refseq_ends.tsv
+S2	Library manifest	variant overlap table	source_data/dlk1_adrenal_capture_variants.tsv
+S2	Library manifest	codon checks	source_data/dlk1_adrenal_coding_variants.tsv
+S2	Library manifest	read-length calculations	source_data/dlk1_fetal_read_geometry.tsv
+S2	Library manifest	long-read classification	source_data/dlk1_adrenal_long_reads.py
+S2	Library manifest	haplotype assignment	source_data/dlk1_adrenal_haplotypes.py
+S2	Library manifest	source experiment record	source_data/Dlk1_findings.md
+S2	Library manifest	adrenal developmental supplement	source_data/Dlk1_adrenal_development_supplement.md
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF050HMO fragments.tsv	source_data/ENCFF050HMO_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF133CSN fragments.tsv	source_data/ENCFF133CSN_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF350HNE fragments.tsv	source_data/ENCFF350HNE_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF485XIX fragments.tsv	source_data/ENCFF485XIX_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF683TTX fragments.tsv	source_data/ENCFF683TTX_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF752EBM fragments.tsv	source_data/ENCFF752EBM_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF757OFF fragments.tsv	source_data/ENCFF757OFF_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	ENCFF795HUL fragments.tsv	source_data/ENCFF795HUL_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg direction	source_data/fetal_acceptor_cpg_direction.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg direction	source_data/fetal_acceptor_cpg_direction.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg direction tissues	source_data/fetal_acceptor_cpg_direction_tissues.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg holdout	source_data/fetal_acceptor_cpg_holdout.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg holdout counts	source_data/fetal_acceptor_cpg_holdout_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg holdout sources	source_data/fetal_acceptor_cpg_holdout_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg holdout summary	source_data/fetal_acceptor_cpg_holdout_summary.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor cpg holdout summary	source_data/fetal_acceptor_cpg_holdout_summary.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor partition	source_data/fetal_acceptor_partition.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor partition contrasts	source_data/fetal_acceptor_partition_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal acceptor partition specimens	source_data/fetal_acceptor_partition_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal distal alleles	source_data/fetal_adrenal_distal_alleles.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal distal alleles	source_data/fetal_adrenal_distal_alleles.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal distal blocks	source_data/fetal_adrenal_distal_blocks.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal distal route distances	source_data/fetal_adrenal_distal_route_distances.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal distal routes	source_data/fetal_adrenal_distal_routes.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal end cdf	source_data/fetal_adrenal_end_cdf.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal end distribution	source_data/fetal_adrenal_end_distribution.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal end distribution	source_data/fetal_adrenal_end_distribution.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal end figure	source_data/fetal_adrenal_end_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal end manifest	source_data/fetal_adrenal_end_manifest.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal endpoint shift	source_data/fetal_adrenal_endpoint_shift.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal endpoint shift	source_data/fetal_adrenal_endpoint_shift.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap boundaries	source_data/fetal_adrenal_gap_boundaries.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap boundaries.tsv	source_data/fetal_adrenal_gap_boundaries.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap figure	source_data/fetal_adrenal_gap_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap figure	source_data/fetal_adrenal_gap_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap figure	source_data/fetal_adrenal_gap_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap recurrence	source_data/fetal_adrenal_gap_recurrence.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal gap recurrence	source_data/fetal_adrenal_gap_recurrence.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal haplotype route	source_data/fetal_adrenal_haplotype_route.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal haplotype route counts	source_data/fetal_adrenal_haplotype_route_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal haplotype route estimates	source_data/fetal_adrenal_haplotype_route_estimates.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal haplotype route figure	source_data/fetal_adrenal_haplotype_route_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal haplotype route figure	source_data/fetal_adrenal_haplotype_route_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal haplotype route figure	source_data/fetal_adrenal_haplotype_route_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal missing phase bounds	source_data/fetal_adrenal_missing_phase_bounds.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal missing phase bounds	source_data/fetal_adrenal_missing_phase_bounds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal raw ends	source_data/fetal_adrenal_raw_ends.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal raw ends.tsv	source_data/fetal_adrenal_raw_ends.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal regional junctions	source_data/fetal_adrenal_regional_junctions.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal regional junctions	source_data/fetal_adrenal_regional_junctions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal site counts	source_data/fetal_adrenal_site_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal site estimates	source_data/fetal_adrenal_site_estimates.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal site heterogeneity	source_data/fetal_adrenal_site_heterogeneity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal adrenal site tests	source_data/fetal_adrenal_site_tests.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal atlas patch	source_data/fetal_atlas_patch.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal atlas patch	source_data/fetal_atlas_patch.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair donor figure	source_data/fetal_auclair_donor_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair donor figure	source_data/fetal_auclair_donor_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair donor figure	source_data/fetal_auclair_donor_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair embryo dmr	source_data/fetal_auclair_embryo_dmr.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair embryo dmr	source_data/fetal_auclair_embryo_dmr.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair embryo domain rna	source_data/fetal_auclair_embryo_domain_rna.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair embryo junctions	source_data/fetal_auclair_embryo_junctions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair embryo rna	source_data/fetal_auclair_embryo_rna.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair encode donor	source_data/fetal_auclair_encode_donor.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair encode donor pairs	source_data/fetal_auclair_encode_donor_pairs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal auclair encode donor specimens	source_data/fetal_auclair_encode_donor_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal boundary classes	source_data/fetal_boundary_classes.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal boundary classes bins	source_data/fetal_boundary_classes_bins.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal boundary classes scores	source_data/fetal_boundary_classes_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal boundary transfer	source_data/fetal_boundary_transfer.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal boundary transfer	source_data/fetal_boundary_transfer.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal c2 coexistence	source_data/fetal_c2_coexistence.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal c2 coexistence end model folds	source_data/fetal_c2_coexistence_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal c2 coexistence end model test	source_data/fetal_c2_coexistence_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal c2 coexistence figure	source_data/fetal_c2_coexistence_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal c2 coexistence figure	source_data/fetal_c2_coexistence_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal c2 coexistence figure	source_data/fetal_c2_coexistence_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline audit	source_data/fetal_C_decline_audit.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline audit	source_data/fetal_C_decline_audit.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline cpg calendar	source_data/fetal_C_decline_cpg_calendar.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline cpg intervals	source_data/fetal_C_decline_cpg_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline cpg specimens.tsv	source_data/fetal_C_decline_cpg_specimens.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline cpg transfer	source_data/fetal_C_decline_cpg_transfer.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline cpg transfer	source_data/fetal_C_decline_cpg_transfer.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline figure	source_data/fetal_C_decline_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline figure	source_data/fetal_C_decline_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal C decline figure	source_data/fetal_C_decline_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal cell direction	source_data/fetal_cell_direction.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal cell direction votes	source_data/fetal_cell_direction_votes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone all est	source_data/fetal_clone_all_est.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone all mrna	source_data/fetal_clone_all_mrna.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone audit	source_data/fetal_clone_audit.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone cortex	source_data/fetal_clone_cortex.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone cortex hits	source_data/fetal_clone_cortex_hits.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone end model folds	source_data/fetal_clone_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone end model test	source_data/fetal_clone_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone models	source_data/fetal_clone_models.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone molecules	source_data/fetal_clone_molecules.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone polyasite	source_data/fetal_clone_polyasite.bed
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone records.xml	source_data/fetal_clone_records.xml.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone reference	source_data/fetal_clone_reference.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal clone sources	source_data/fetal_clone_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal cpg fragment rna transfer	source_data/fetal_cpg_fragment_rna_transfer.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal cpg fragment rna transfer	source_data/fetal_cpg_fragment_rna_transfer.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo dmr	source_data/fetal_dahlet_embryo_dmr.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo domain	source_data/fetal_dahlet_embryo_domain.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo domain rna	source_data/fetal_dahlet_embryo_domain_rna.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo figure	source_data/fetal_dahlet_embryo_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo figure	source_data/fetal_dahlet_embryo_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo figure	source_data/fetal_dahlet_embryo_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet embryo sources	source_data/fetal_dahlet_embryo_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 catalogues	source_data/fetal_dahlet_rtl1_catalogues.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 catalogues	source_data/fetal_dahlet_rtl1_catalogues.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 exons	source_data/fetal_dahlet_rtl1_exons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 independent junctions	source_data/fetal_dahlet_rtl1_independent_junctions.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 independent junctions	source_data/fetal_dahlet_rtl1_independent_junctions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 reference exons	source_data/fetal_dahlet_rtl1_reference_exons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 strand	source_data/fetal_dahlet_rtl1_strand.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dahlet rtl1 strand background	source_data/fetal_dahlet_rtl1_strand_background.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 alphafold figure	source_data/fetal_dlk1_alphafold_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 alphafold figure	source_data/fetal_dlk1_alphafold_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 alphafold figure	source_data/fetal_dlk1_alphafold_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 ferron amplicons	source_data/fetal_dlk1_ferron_amplicons.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 ferron amplicons	source_data/fetal_dlk1_ferron_amplicons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 fine acceptor cpg	source_data/fetal_dlk1_fine_acceptor_cpg.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 fine acceptor cpg pairs	source_data/fetal_dlk1_fine_acceptor_cpg_pairs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 fine acceptor cpg summary	source_data/fetal_dlk1_fine_acceptor_cpg_summary.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 gtex membrane	source_data/fetal_dlk1_gtex_membrane.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 gtex membrane donors.tsv	source_data/fetal_dlk1_gtex_membrane_donors.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 gtex membrane paired	source_data/fetal_dlk1_gtex_membrane_paired.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 gtex membrane tissues	source_data/fetal_dlk1_gtex_membrane_tissues.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 gtex sample rin	source_data/fetal_dlk1_gtex_sample_rin.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human adrenal fragments	source_data/fetal_dlk1_human_adrenal_fragments.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human adrenal fragments	source_data/fetal_dlk1_human_adrenal_fragments.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human cdna	source_data/fetal_dlk1_human_cdna.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human cdna candidates	source_data/fetal_dlk1_human_cdna_candidates.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human cdna verified	source_data/fetal_dlk1_human_cdna_verified.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human coding projection	source_data/fetal_dlk1_human_coding_projection.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human coding projection	source_data/fetal_dlk1_human_coding_projection.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human compilations	source_data/fetal_dlk1_human_compilations.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human compilations	source_data/fetal_dlk1_human_compilations.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human libraries	source_data/fetal_dlk1_human_libraries.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human liver cls reads	source_data/fetal_dlk1_human_liver_cls_reads.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human liver cls reads.tsv	source_data/fetal_dlk1_human_liver_cls_reads.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human local junctions	source_data/fetal_dlk1_human_local_junctions.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human local junctions.tsv	source_data/fetal_dlk1_human_local_junctions.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 human reference junctions	source_data/fetal_dlk1_human_reference_junctions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 limb internal choices	source_data/fetal_dlk1_limb_internal_choices.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 liver longread support	source_data/fetal_dlk1_liver_longread_support.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 liver longread support	source_data/fetal_dlk1_liver_longread_support.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 main figures	source_data/fetal_dlk1_main_figures.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 mechanism figure	source_data/fetal_dlk1_mechanism_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 mechanism figure	source_data/fetal_dlk1_mechanism_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 mechanism figure	source_data/fetal_dlk1_mechanism_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 mechanism text	source_data/fetal_dlk1_mechanism_text.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 membrane paired figure	source_data/fetal_dlk1_membrane_paired_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 membrane paired figure	source_data/fetal_dlk1_membrane_paired_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 membrane paired figure	source_data/fetal_dlk1_membrane_paired_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 mouse coding projection	source_data/fetal_dlk1_mouse_coding_projection.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 mouse coding projection	source_data/fetal_dlk1_mouse_coding_projection.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 orthologous motif scores	source_data/fetal_dlk1_orthologous_motif_scores.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 orthologous motif scores	source_data/fetal_dlk1_orthologous_motif_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 orthologous splice motifs	source_data/fetal_dlk1_orthologous_splice_motifs.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 orthologous splice motifs	source_data/fetal_dlk1_orthologous_splice_motifs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 prenatal species	source_data/fetal_dlk1_prenatal_species.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 prenatal species counts.tsv	source_data/fetal_dlk1_prenatal_species_counts.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 receptor contacts	source_data/fetal_dlk1_receptor_contacts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 receptor disulfides	source_data/fetal_dlk1_receptor_disulfides.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 receptor structure	source_data/fetal_dlk1_receptor_structure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 upstream contrasts	source_data/fetal_dlk1_upstream_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 upstream coordinates	source_data/fetal_dlk1_upstream_coordinates.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 upstream counts.tsv	source_data/fetal_dlk1_upstream_counts.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 upstream quality	source_data/fetal_dlk1_upstream_quality.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 upstream quality	source_data/fetal_dlk1_upstream_quality.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dlk1 upstream test	source_data/fetal_dlk1_upstream_test.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b acceptor proxy	source_data/fetal_dnmt3b_acceptor_proxy.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b donor	source_data/fetal_dnmt3b_donor.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b donor contrasts	source_data/fetal_dnmt3b_donor_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b donor specimens	source_data/fetal_dnmt3b_donor_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b pair usage	source_data/fetal_dnmt3b_pair_usage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b pair usage	source_data/fetal_dnmt3b_pair_usage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b proxy contrasts	source_data/fetal_dnmt3b_proxy_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b proxy specimens	source_data/fetal_dnmt3b_proxy_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal dnmt3b rrbs source	source_data/fetal_dnmt3b_rrbs_source.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor depth	source_data/fetal_donor_acceptor_depth.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor figure	source_data/fetal_donor_acceptor_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor figure	source_data/fetal_donor_acceptor_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor figure	source_data/fetal_donor_acceptor_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor liver	source_data/fetal_donor_acceptor_liver.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor pairs	source_data/fetal_donor_acceptor_pairs.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor pairs	source_data/fetal_donor_acceptor_pairs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor pairs cells	source_data/fetal_donor_acceptor_pairs_cells.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor pairs figure	source_data/fetal_donor_acceptor_pairs_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor pairs figure	source_data/fetal_donor_acceptor_pairs_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor pairs figure	source_data/fetal_donor_acceptor_pairs_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor run counts.tsv	source_data/fetal_donor_acceptor_run_counts.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor acceptor shared ends	source_data/fetal_donor_acceptor_shared_ends.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor balance	source_data/fetal_donor_balance.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor balance intervals	source_data/fetal_donor_balance_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor balance specimens	source_data/fetal_donor_balance_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor mixture	source_data/fetal_donor_mixture.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor mixture figure	source_data/fetal_donor_mixture_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor mixture figure	source_data/fetal_donor_mixture_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor mixture figure	source_data/fetal_donor_mixture_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor mixture intervals	source_data/fetal_donor_mixture_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor mixture specimens	source_data/fetal_donor_mixture_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor original alignments	source_data/fetal_donor_original_alignments.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal donor original alignments	source_data/fetal_donor_original_alignments.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor	source_data/fetal_e135_tissue_donor.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor contrasts	source_data/fetal_e135_tissue_donor_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor extract	source_data/fetal_e135_tissue_donor_extract.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor figure	source_data/fetal_e135_tissue_donor_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor figure	source_data/fetal_e135_tissue_donor_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor figure	source_data/fetal_e135_tissue_donor_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor reads	source_data/fetal_e135_tissue_donor_reads.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor runs	source_data/fetal_e135_tissue_donor_runs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal e135 tissue donor specimens	source_data/fetal_e135_tissue_donor_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg detection	source_data/fetal_early_donor_cpg_detection.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg detection.tsv	source_data/fetal_early_donor_cpg_detection.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg figure	source_data/fetal_early_donor_cpg_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg figure	source_data/fetal_early_donor_cpg_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg figure	source_data/fetal_early_donor_cpg_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg floor controls	source_data/fetal_early_donor_cpg_floor_controls.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg floor controls	source_data/fetal_early_donor_cpg_floor_controls.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg sensitivity	source_data/fetal_early_donor_cpg_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg usage	source_data/fetal_early_donor_cpg_usage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal early donor cpg usage.tsv	source_data/fetal_early_donor_cpg_usage.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo amplicons	source_data/fetal_embryo_amplicons.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo amplicons	source_data/fetal_embryo_amplicons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor acceptor geometry	source_data/fetal_embryo_donor_acceptor_geometry.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor acceptor geometry	source_data/fetal_embryo_donor_acceptor_geometry.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth	source_data/fetal_embryo_donor_depth.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth figure	source_data/fetal_embryo_donor_depth_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth figure	source_data/fetal_embryo_donor_depth_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth figure	source_data/fetal_embryo_donor_depth_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth rarefaction	source_data/fetal_embryo_donor_depth_rarefaction.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth specimens	source_data/fetal_embryo_donor_depth_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor depth tests	source_data/fetal_embryo_donor_depth_tests.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry observed edges.tsv	source_data/fetal_embryo_donor_geometry_observed_edges.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry rank	source_data/fetal_embryo_donor_geometry_rank.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry rank	source_data/fetal_embryo_donor_geometry_rank.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry sorted	source_data/fetal_embryo_donor_geometry_sorted.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry sorted samples.tsv	source_data/fetal_embryo_donor_geometry_sorted_samples.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry sorted summary	source_data/fetal_embryo_donor_geometry_sorted_summary.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry specificity	source_data/fetal_embryo_donor_geometry_specificity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry specificity	source_data/fetal_embryo_donor_geometry_specificity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry validation	source_data/fetal_embryo_donor_geometry_validation.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor geometry validation.tsv	source_data/fetal_embryo_donor_geometry_validation.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor spacing controls	source_data/fetal_embryo_donor_spacing_controls.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo donor spacing controls.tsv	source_data/fetal_embryo_donor_spacing_controls.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo full read geometry specificity	source_data/fetal_embryo_full_read_geometry_specificity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo full read geometry specificity.tsv	source_data/fetal_embryo_full_read_geometry_specificity.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo geometry figure	source_data/fetal_embryo_geometry_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo geometry figure	source_data/fetal_embryo_geometry_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo geometry figure	source_data/fetal_embryo_geometry_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo geometry rarefaction	source_data/fetal_embryo_geometry_rarefaction.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo geometry rarefaction	source_data/fetal_embryo_geometry_rarefaction.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo ubb raw sources	source_data/fetal_embryo_ubb_raw_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo ubb raw specificity	source_data/fetal_embryo_ubb_raw_specificity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo ubb raw specificity.tsv	source_data/fetal_embryo_ubb_raw_specificity.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo ubb read specificity.tsv	source_data/fetal_embryo_ubb_read_specificity.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo ubb routes	source_data/fetal_embryo_ubb_routes.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal embryo ubb routes	source_data/fetal_embryo_ubb_routes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal end model folds	source_data/fetal_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal end model test	source_data/fetal_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal end models	source_data/fetal_end_models.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal external tissue contrasts	source_data/fetal_external_tissue_contrasts.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal external tissue contrasts	source_data/fetal_external_tissue_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal external tissue figure	source_data/fetal_external_tissue_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal external tissue figure	source_data/fetal_external_tissue_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal external tissue figure	source_data/fetal_external_tissue_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal ferron splice assay	source_data/fetal_ferron_splice_assay.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal ferron splice assay	source_data/fetal_ferron_splice_assay.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fixed cpg	source_data/fetal_fixed_cpg.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fixed cpg external heart	source_data/fetal_fixed_cpg_external_heart.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fixed cpg intervals	source_data/fetal_fixed_cpg_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fixed cpg specimens	source_data/fetal_fixed_cpg_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fixed cpg stages	source_data/fetal_fixed_cpg_stages.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragment score components	source_data/fetal_fragment_score_components.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragment scores	source_data/fetal_fragment_scores.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragment scores	source_data/fetal_fragment_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragment scores figure	source_data/fetal_fragment_scores_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragment scores figure	source_data/fetal_fragment_scores_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragment scores figure	source_data/fetal_fragment_scores_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal fragments	source_data/fetal_fragments.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna allele counts	source_data/fetal_limb_dnmt3b_dna_allele_counts.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna allele counts	source_data/fetal_limb_dnmt3b_dna_allele_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna anchor specificity	source_data/fetal_limb_dnmt3b_dna_anchor_specificity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna anchor specificity	source_data/fetal_limb_dnmt3b_dna_anchor_specificity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna depth controls	source_data/fetal_limb_dnmt3b_dna_depth_controls.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna depth controls 4096MiB	source_data/fetal_limb_dnmt3b_dna_depth_controls_4096MiB.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna depth controls 512MiB	source_data/fetal_limb_dnmt3b_dna_depth_controls_512MiB.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna parallel	source_data/fetal_limb_dnmt3b_dna_parallel.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b dna sampling	source_data/fetal_limb_dnmt3b_dna_sampling.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b figure	source_data/fetal_limb_dnmt3b_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b figure	source_data/fetal_limb_dnmt3b_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b figure	source_data/fetal_limb_dnmt3b_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b forelimb marker sites	source_data/fetal_limb_dnmt3b_forelimb_marker_sites.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b forelimb marker windows	source_data/fetal_limb_dnmt3b_forelimb_marker_windows.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b forelimb markers	source_data/fetal_limb_dnmt3b_forelimb_markers.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b frozen rrbs markers	source_data/fetal_limb_dnmt3b_frozen_rrbs_markers.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b haplotype counts	source_data/fetal_limb_dnmt3b_haplotype_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b haplotype sampling	source_data/fetal_limb_dnmt3b_haplotype_sampling.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b haplotype specificity	source_data/fetal_limb_dnmt3b_haplotype_specificity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b haplotype specificity	source_data/fetal_limb_dnmt3b_haplotype_specificity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b marker figure	source_data/fetal_limb_dnmt3b_marker_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b marker figure	source_data/fetal_limb_dnmt3b_marker_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b marker figure	source_data/fetal_limb_dnmt3b_marker_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b marker reprocessed windows	source_data/fetal_limb_dnmt3b_marker_reprocessed_windows.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b marker reprocessing	source_data/fetal_limb_dnmt3b_marker_reprocessing.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b marker reprocessing.tsv	source_data/fetal_limb_dnmt3b_marker_reprocessing.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b range overlap	source_data/fetal_limb_dnmt3b_range_overlap.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b reprocessed	source_data/fetal_limb_dnmt3b_reprocessed.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b reprocessed	source_data/fetal_limb_dnmt3b_reprocessed.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target coverage	source_data/fetal_limb_dnmt3b_target_coverage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target coverage	source_data/fetal_limb_dnmt3b_target_coverage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target dna	source_data/fetal_limb_dnmt3b_target_dna.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target dna hits	source_data/fetal_limb_dnmt3b_target_dna_hits.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target dna sources	source_data/fetal_limb_dnmt3b_target_dna_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target haplotypes	source_data/fetal_limb_dnmt3b_target_haplotypes.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target positions	source_data/fetal_limb_dnmt3b_target_positions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target rna	source_data/fetal_limb_dnmt3b_target_rna.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b target rna.tsv	source_data/fetal_limb_dnmt3b_target_rna.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b tracks	source_data/fetal_limb_dnmt3b_tracks.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b tracks	source_data/fetal_limb_dnmt3b_tracks.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b Zfp42 control	source_data/fetal_limb_dnmt3b_Zfp42_control.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb dnmt3b Zfp42 control	source_data/fetal_limb_dnmt3b_Zfp42_control.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb domain exons	source_data/fetal_limb_domain_exons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb domain figure	source_data/fetal_limb_domain_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb domain figure	source_data/fetal_limb_domain_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb domain figure	source_data/fetal_limb_domain_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb domain rna	source_data/fetal_limb_domain_rna.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb domain rna	source_data/fetal_limb_domain_rna.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb donor boundary genes	source_data/fetal_limb_donor_boundary_genes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb donor boundary independent panel	source_data/fetal_limb_donor_boundary_independent_panel.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb donor boundary independent panel	source_data/fetal_limb_donor_boundary_independent_panel.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb donor boundary rrbs	source_data/fetal_limb_donor_boundary_rrbs.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb donor boundary rrbs.tsv	source_data/fetal_limb_donor_boundary_rrbs.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb donor boundary rrbs controls	source_data/fetal_limb_donor_boundary_rrbs_controls.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb other perturbations	source_data/fetal_limb_other_perturbations.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb other perturbations	source_data/fetal_limb_other_perturbations.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb raw splice figure	source_data/fetal_limb_raw_splice_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb raw splice figure	source_data/fetal_limb_raw_splice_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb raw splice figure	source_data/fetal_limb_raw_splice_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna capture audit	source_data/fetal_limb_rna_capture_audit.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna capture audit	source_data/fetal_limb_rna_capture_audit.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna control sensitivity	source_data/fetal_limb_rna_control_sensitivity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna control sensitivity	source_data/fetal_limb_rna_control_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna coverage	source_data/fetal_limb_rna_coverage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna coverage	source_data/fetal_limb_rna_coverage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna domain methylation	source_data/fetal_limb_rna_domain_methylation.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna domain methylation	source_data/fetal_limb_rna_domain_methylation.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna exons	source_data/fetal_limb_rna_exons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna genotype contrasts	source_data/fetal_limb_rna_genotype_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna hits.tsv	source_data/fetal_limb_rna_hits.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna junction counts	source_data/fetal_limb_rna_junction_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna range recovery	source_data/fetal_limb_rna_range_recovery.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna scan	source_data/fetal_limb_rna_scan.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna shared cds	source_data/fetal_limb_rna_shared_cds.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna shared cds	source_data/fetal_limb_rna_shared_cds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna shared cds coverage	source_data/fetal_limb_rna_shared_cds_coverage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna sources	source_data/fetal_limb_rna_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna specificity	source_data/fetal_limb_rna_specificity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna summary	source_data/fetal_limb_rna_summary.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna word hits	source_data/fetal_limb_rna_word_hits.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb rna words	source_data/fetal_limb_rna_words.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal limb sex marker exons	source_data/fetal_limb_sex_marker_exons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark	source_data/fetal_liver_cls_benchmark.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark brier	source_data/fetal_liver_cls_benchmark_brier.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark end model folds	source_data/fetal_liver_cls_benchmark_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark end model test	source_data/fetal_liver_cls_benchmark_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark figure	source_data/fetal_liver_cls_benchmark_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark figure	source_data/fetal_liver_cls_benchmark_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark figure	source_data/fetal_liver_cls_benchmark_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark specimen transfer	source_data/fetal_liver_cls_benchmark_specimen_transfer.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls benchmark target depth transfer	source_data/fetal_liver_cls_benchmark_target_depth_transfer.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls catalog	source_data/fetal_liver_cls_catalog.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls catalog comparison	source_data/fetal_liver_cls_catalog_comparison.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls catalog sources	source_data/fetal_liver_cls_catalog_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls confirm	source_data/fetal_liver_cls_confirm.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls confirmed	source_data/fetal_liver_cls_confirmed.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls counts	source_data/fetal_liver_cls_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls figure	source_data/fetal_liver_cls_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls figure	source_data/fetal_liver_cls_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls figure	source_data/fetal_liver_cls_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls full chain	source_data/fetal_liver_cls_full_chain.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls full chain counts	source_data/fetal_liver_cls_full_chain_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls full chain reads	source_data/fetal_liver_cls_full_chain_reads.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls length steps	source_data/fetal_liver_cls_length_steps.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls length steps	source_data/fetal_liver_cls_length_steps.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls length steps folds	source_data/fetal_liver_cls_length_steps_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls length steps start support	source_data/fetal_liver_cls_length_steps_start_support.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls local models	source_data/fetal_liver_cls_local_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls mm10 sequence	source_data/fetal_liver_cls_mm10_sequence.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls reads	source_data/fetal_liver_cls_reads.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls reads.tsv	source_data/fetal_liver_cls_reads.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls subsets	source_data/fetal_liver_cls_subsets.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls subsets	source_data/fetal_liver_cls_subsets.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls subsets figure	source_data/fetal_liver_cls_subsets_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls subsets figure	source_data/fetal_liver_cls_subsets_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls subsets figure	source_data/fetal_liver_cls_subsets_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver cls subsets length controls	source_data/fetal_liver_cls_subsets_length_controls.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver endpoint ambiguity	source_data/fetal_liver_endpoint_ambiguity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver endpoint ambiguity	source_data/fetal_liver_endpoint_ambiguity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal liver long read archive screen	source_data/fetal_liver_long_read_archive_screen.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint	source_data/fetal_M39_joint.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint benchmark end model folds	source_data/fetal_M39_joint_benchmark_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint benchmark end model test	source_data/fetal_M39_joint_benchmark_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint bins	source_data/fetal_M39_joint_bins.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint figure	source_data/fetal_M39_joint_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint figure	source_data/fetal_M39_joint_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint figure	source_data/fetal_M39_joint_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint fold weights	source_data/fetal_M39_joint_fold_weights.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint masked	source_data/fetal_M39_joint_masked.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint masked	source_data/fetal_M39_joint_masked.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 joint scores	source_data/fetal_M39_joint_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 junction benchmark	source_data/fetal_M39_junction_benchmark.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 junction benchmark figure	source_data/fetal_M39_junction_benchmark_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 junction benchmark figure	source_data/fetal_M39_junction_benchmark_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 junction benchmark figure	source_data/fetal_M39_junction_benchmark_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 junction benchmark folds	source_data/fetal_M39_junction_benchmark_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 junction benchmark scores	source_data/fetal_M39_junction_benchmark_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 position	source_data/fetal_M39_position.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 position bins	source_data/fetal_M39_position_bins.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 position figure	source_data/fetal_M39_position_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 position figure	source_data/fetal_M39_position_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 position figure	source_data/fetal_M39_position_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 position scores	source_data/fetal_M39_position_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 tissue contrasts	source_data/fetal_M39_tissue_contrasts.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal M39 tissue contrasts	source_data/fetal_M39_tissue_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal masked junction sensitivity	source_data/fetal_masked_junction_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 allocation figure	source_data/fetal_mier2_allocation_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 allocation figure	source_data/fetal_mier2_allocation_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 allocation figure	source_data/fetal_mier2_allocation_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 model sensitivity	source_data/fetal_mier2_model_sensitivity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 model sensitivity	source_data/fetal_mier2_model_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 route allocations	source_data/fetal_mier2_route_allocations.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 share partition	source_data/fetal_mier2_share_partition.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 share partition	source_data/fetal_mier2_share_partition.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 upstream support	source_data/fetal_mier2_upstream_support.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal mier2 upstream support	source_data/fetal_mier2_upstream_support.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary	source_data/fetal_neural_boundary.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary end model folds	source_data/fetal_neural_boundary_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary end model test	source_data/fetal_neural_boundary_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary figure	source_data/fetal_neural_boundary_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary figure	source_data/fetal_neural_boundary_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary figure	source_data/fetal_neural_boundary_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary score components	source_data/fetal_neural_boundary_score_components.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal neural boundary scores	source_data/fetal_neural_boundary_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment comparisons	source_data/fetal_pair_cpg_fragment_comparisons.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment extract	source_data/fetal_pair_cpg_fragment_extract.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment figure	source_data/fetal_pair_cpg_fragment_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment figure	source_data/fetal_pair_cpg_fragment_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment figure	source_data/fetal_pair_cpg_fragment_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment joint	source_data/fetal_pair_cpg_fragment_joint.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment joint	source_data/fetal_pair_cpg_fragment_joint.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment patterns	source_data/fetal_pair_cpg_fragment_patterns.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg fragment sources	source_data/fetal_pair_cpg_fragment_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg local controls	source_data/fetal_pair_cpg_local_controls.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg local controls	source_data/fetal_pair_cpg_local_controls.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg local counts	source_data/fetal_pair_cpg_local_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg matched	source_data/fetal_pair_cpg_matched.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg matched	source_data/fetal_pair_cpg_matched.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg transfer	source_data/fetal_pair_cpg_transfer.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair cpg transfer predictions	source_data/fetal_pair_cpg_transfer_predictions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair tissue votes	source_data/fetal_pair_tissue_votes.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair tissue votes	source_data/fetal_pair_tissue_votes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair usage tissue tests	source_data/fetal_pair_usage_tissue_tests.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair usage tissues	source_data/fetal_pair_usage_tissues.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal pair usage tissues	source_data/fetal_pair_usage_tissues.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired benchmark	source_data/fetal_paired_benchmark.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired control comparison	source_data/fetal_paired_control_comparison.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired control reference	source_data/fetal_paired_control_reference.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired control spans.tsv	source_data/fetal_paired_control_spans.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired control survival	source_data/fetal_paired_control_survival.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired controls	source_data/fetal_paired_controls.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired controls fetch	source_data/fetal_paired_controls_fetch.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired controls figure	source_data/fetal_paired_controls_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired controls figure	source_data/fetal_paired_controls_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired controls figure	source_data/fetal_paired_controls_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired coordinate limits	source_data/fetal_paired_coordinate_limits.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired coordinate reach	source_data/fetal_paired_coordinate_reach.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired coordinate reach.tsv	source_data/fetal_paired_coordinate_reach.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired fetch	source_data/fetal_paired_fetch.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired figure	source_data/fetal_paired_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired figure	source_data/fetal_paired_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired figure	source_data/fetal_paired_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired fragments.tsv	source_data/fetal_paired_fragments.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired linkage	source_data/fetal_paired_linkage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired manifest	source_data/fetal_paired_manifest.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired mm10 terminal	source_data/fetal_paired_mm10_terminal.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired reach benchmark	source_data/fetal_paired_reach_benchmark.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired span	source_data/fetal_paired_span.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired span comparison	source_data/fetal_paired_span_comparison.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired span histogram.tsv	source_data/fetal_paired_span_histogram.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired support	source_data/fetal_paired_support.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal paired verify	source_data/fetal_paired_verify.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position A alignments	source_data/fetal_position_A_alignments.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position A records.xml	source_data/fetal_position_A_records.xml.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position bins	source_data/fetal_position_bins.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position clones	source_data/fetal_position_clones.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position figure	source_data/fetal_position_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position scores	source_data/fetal_position_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal position test	source_data/fetal_position_test.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal allinfo	source_data/fetal_postnatal_allinfo.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal allinfo manifest	source_data/fetal_postnatal_allinfo_manifest.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal allinfo reads.tsv	source_data/fetal_postnatal_allinfo_reads.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bambu	source_data/fetal_postnatal_bambu.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bambu counts	source_data/fetal_postnatal_bambu_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bambu models	source_data/fetal_postnatal_bambu_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal barcode bed P21 SC M1 HIPP	source_data/fetal_postnatal_barcode_bed_P21_SC_M1_HIPP.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal barcode bed P56 SC M1 STRI	source_data/fetal_postnatal_barcode_bed_P56_SC_M1_STRI.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bed	source_data/fetal_postnatal_bed.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bed bracket	source_data/fetal_postnatal_bed_bracket.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bed check	source_data/fetal_postnatal_bed_check.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal bed full	source_data/fetal_postnatal_bed_full.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal C2 first exon	source_data/fetal_postnatal_C2_first_exon.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cage	source_data/fetal_postnatal_cage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cage chip	source_data/fetal_postnatal_cage_chip.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cast	source_data/fetal_postnatal_cast.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cast variants	source_data/fetal_postnatal_cast_variants.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cell pair	source_data/fetal_postnatal_cell_pair.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cell pairs	source_data/fetal_postnatal_cell_pairs.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal cell pairs	source_data/fetal_postnatal_cell_pairs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal chain audit.tsv	source_data/fetal_postnatal_chain_audit.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal chains	source_data/fetal_postnatal_chains.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal encode	source_data/fetal_postnatal_encode.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal encode alleles.tsv	source_data/fetal_postnatal_encode_alleles.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal encode linkage.tsv	source_data/fetal_postnatal_encode_linkage.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal encode manifest	source_data/fetal_postnatal_encode_manifest.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal encode reads.tsv	source_data/fetal_postnatal_encode_reads.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal fantom.json	source_data/fetal_postnatal_fantom.json.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal fantom tpm.tsv	source_data/fetal_postnatal_fantom_tpm.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal figure	source_data/fetal_postnatal_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal fragment benchmark	source_data/fetal_postnatal_fragment_benchmark.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal fragment benchmark	source_data/fetal_postnatal_fragment_benchmark.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal hagan.xml	source_data/fetal_postnatal_hagan.xml.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal hagan routes	source_data/fetal_postnatal_hagan_routes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal length sensitivity	source_data/fetal_postnatal_length_sensitivity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal length sensitivity	source_data/fetal_postnatal_length_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal linkage	source_data/fetal_postnatal_linkage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal M39	source_data/fetal_postnatal_M39.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal M39 end model folds	source_data/fetal_postnatal_M39_end_model_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal M39 end model test	source_data/fetal_postnatal_M39_end_model_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal M39 locus	source_data/fetal_postnatal_M39_locus.gtf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal M39 models	source_data/fetal_postnatal_M39_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal p7	source_data/fetal_postnatal_p7.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal p7 manifest	source_data/fetal_postnatal_p7_manifest.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal p7 reads	source_data/fetal_postnatal_p7_reads.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal phase	source_data/fetal_postnatal_phase.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal site choice	source_data/fetal_postnatal_site_choice.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal site choice figure	source_data/fetal_postnatal_site_choice_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal site choice figure	source_data/fetal_postnatal_site_choice_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal site choice test	source_data/fetal_postnatal_site_choice_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Supplementary Figure S1. First-exon support and reciprocal start substitutions (PDF)	source_data/fetal_postnatal_start_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal start figure	source_data/fetal_postnatal_start_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Supplementary Figure S1. First-exon support and reciprocal start substitutions (SVG)	source_data/fetal_postnatal_start_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal starts	source_data/fetal_postnatal_starts.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal postnatal wgEncodeGencodeCompVM39	source_data/fetal_postnatal_wgEncodeGencodeCompVM39.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal prenatal tissue donor	source_data/fetal_prenatal_tissue_donor.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal prenatal tissue donor contrasts	source_data/fetal_prenatal_tissue_donor_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal prenatal tissue donor reads	source_data/fetal_prenatal_tissue_donor_reads.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal prenatal tissue donor runs	source_data/fetal_prenatal_tissue_donor_runs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg	source_data/fetal_region_cpg.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg figure	source_data/fetal_region_cpg_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg figure	source_data/fetal_region_cpg_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg figure	source_data/fetal_region_cpg_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg focal profiles	source_data/fetal_region_cpg_focal_profiles.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg similarity	source_data/fetal_region_cpg_similarity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal region cpg specimens.tsv	source_data/fetal_region_cpg_specimens.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance	source_data/fetal_route_balance.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance counts	source_data/fetal_route_balance_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance extract	source_data/fetal_route_balance_extract.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance figure	source_data/fetal_route_balance_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance figure	source_data/fetal_route_balance_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance figure	source_data/fetal_route_balance_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance intervals	source_data/fetal_route_balance_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal route balance runs	source_data/fetal_route_balance_runs.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal rsem realignment figure	source_data/fetal_rsem_realignment_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal rsem realignment figure	source_data/fetal_rsem_realignment_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal rsem realignment figure	source_data/fetal_rsem_realignment_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal single end provenance	source_data/fetal_single_end_provenance.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base candidates	source_data/fetal_six_base_candidates.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base candidates	source_data/fetal_six_base_candidates.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base expanded	source_data/fetal_six_base_expanded.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base expanded figure	source_data/fetal_six_base_expanded_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base expanded figure	source_data/fetal_six_base_expanded_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base expanded figure	source_data/fetal_six_base_expanded_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base expanded summary	source_data/fetal_six_base_expanded_summary.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base figure	source_data/fetal_six_base_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base figure	source_data/fetal_six_base_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base figure	source_data/fetal_six_base_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base panel	source_data/fetal_six_base_panel.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base panel	source_data/fetal_six_base_panel.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base panel routes	source_data/fetal_six_base_panel_routes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base recount	source_data/fetal_six_base_recount.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base validation	source_data/fetal_six_base_validation.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base validation	source_data/fetal_six_base_validation.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal six base validation Mier2	source_data/fetal_six_base_validation_Mier2.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver cell distributions	source_data/fetal_sorted_liver_cell_distributions.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver cell sensitivity	source_data/fetal_sorted_liver_cell_sensitivity.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver cell sensitivity	source_data/fetal_sorted_liver_cell_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver cell test	source_data/fetal_sorted_liver_cell_test.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver counts	source_data/fetal_sorted_liver_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver extract	source_data/fetal_sorted_liver_extract.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver figure	source_data/fetal_sorted_liver_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver figure	source_data/fetal_sorted_liver_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver figure	source_data/fetal_sorted_liver_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal sorted liver population	source_data/fetal_sorted_liver_population.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal concordance	source_data/fetal_temporal_concordance.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal concordance figure	source_data/fetal_temporal_concordance_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal concordance figure	source_data/fetal_temporal_concordance_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal concordance figure	source_data/fetal_temporal_concordance_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal concordance intervals	source_data/fetal_temporal_concordance_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal concordance summary	source_data/fetal_temporal_concordance_summary.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal external counts	source_data/fetal_temporal_external_counts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal external extract	source_data/fetal_temporal_external_extract.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal temporal external intervals	source_data/fetal_temporal_external_intervals.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal bias	source_data/fetal_terminal_bias.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal bias contrasts	source_data/fetal_terminal_bias_contrasts.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal bias panel	source_data/fetal_terminal_bias_panel.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal bias profile	source_data/fetal_terminal_bias_profile.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal cerebellar	source_data/fetal_terminal_cerebellar.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal cerebellar samples	source_data/fetal_terminal_cerebellar_samples.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal external	source_data/fetal_terminal_external.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal external bins.tsv	source_data/fetal_terminal_external_bins.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal external samples	source_data/fetal_terminal_external_samples.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal figure	source_data/fetal_terminal_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal transfer	source_data/fetal_terminal_transfer.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal transfer bins.tsv	source_data/fetal_terminal_transfer_bins.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal transfer scores	source_data/fetal_terminal_transfer_scores.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal window sensitivity	source_data/fetal_terminal_window_sensitivity.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal terminal windows	source_data/fetal_terminal_windows.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 bam	source_data/fetal_tjp2_bam.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 bam	source_data/fetal_tjp2_bam.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 catalogues	source_data/fetal_tjp2_catalogues.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 catalogues	source_data/fetal_tjp2_catalogues.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 figure	source_data/fetal_tjp2_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 figure	source_data/fetal_tjp2_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 figure	source_data/fetal_tjp2_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 linkage	source_data/fetal_tjp2_linkage.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 linkage	source_data/fetal_tjp2_linkage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 linkage edges.tsv	source_data/fetal_tjp2_linkage_edges.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread	source_data/fetal_tjp2_longread.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread alignment manifest	source_data/fetal_tjp2_longread_alignment_manifest.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread calls.tsv	source_data/fetal_tjp2_longread_calls.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread candidates	source_data/fetal_tjp2_longread_candidates.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread comparison	source_data/fetal_tjp2_longread_comparison.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread fastq	source_data/fetal_tjp2_longread_fastq.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread fastq.tsv	source_data/fetal_tjp2_longread_fastq.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread figure	source_data/fetal_tjp2_longread_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread figure	source_data/fetal_tjp2_longread_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 longread figure	source_data/fetal_tjp2_longread_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 mm10 locus	source_data/fetal_tjp2_mm10_locus.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 ncbiRefSeq	source_data/fetal_tjp2_ncbiRefSeq.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 NM 001360392.1	source_data/fetal_tjp2_NM_001360392.1.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 NM 001376368.1	source_data/fetal_tjp2_NM_001376368.1.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit	source_data/fetal_tjp2_refit.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit figure	source_data/fetal_tjp2_refit_figure.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit figure	source_data/fetal_tjp2_refit_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit figure	source_data/fetal_tjp2_refit_figure.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit folds	source_data/fetal_tjp2_refit_folds.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit masked	source_data/fetal_tjp2_refit_masked.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refit reads.tsv	source_data/fetal_tjp2_refit_reads.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refseq evidence	source_data/fetal_tjp2_refseq_evidence.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refseq evidence	source_data/fetal_tjp2_refseq_evidence.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refseq probes	source_data/fetal_tjp2_refseq_probes.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 refseq sequences	source_data/fetal_tjp2_refseq_sequences.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 wgEncodeGencodeCompVM21	source_data/fetal_tjp2_wgEncodeGencodeCompVM21.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal tjp2 wgEncodeGencodeCompVM39	source_data/fetal_tjp2_wgEncodeGencodeCompVM39.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal transfer	source_data/fetal_transfer.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal transfer specimens	source_data/fetal_transfer_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal transfer summary	source_data/fetal_transfer_summary.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	fetal whole dnmt3b methylome sources	source_data/fetal_whole_dnmt3b_methylome_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	lead figures	source_data/lead_figures.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	render article figure	source_data/render_article_figure.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	revision figures	source_data/revision_figures.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	trajectory clone figures	source_data/trajectory_clone_figures.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 mm10 refseq	source_data/dlk1_mm10_refseq.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 annotation	source_data/dlk1_annotation.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 bam sources	source_data/dlk1_bam_sources.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 encode forms	source_data/dlk1_encode_forms.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 encode junctions.tsv	source_data/dlk1_encode_junctions.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 independent forms	source_data/dlk1_independent_forms.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 independent junctions.tsv	source_data/dlk1_independent_junctions.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 model junction comparison	source_data/dlk1_model_junction_comparison.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	dlk1 perturbation junctions.tsv	source_data/dlk1_perturbation_junctions.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	mm39ToMm10.over.chain	source_data/mm39ToMm10.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	lead dlk1 exon chains	source_data/lead_dlk1_exon_chains.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	lead dlk1 fetal models	source_data/lead_dlk1_fetal_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	lead dlk1 low depth	source_data/lead_dlk1_low_depth.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	lead dlk1 neural coverage	source_data/lead_dlk1_neural_coverage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	lead dlk1 specimens	source_data/lead_dlk1_specimens.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	original figure 1	source_data/original_figure_1.pdf
+S3	Allowing a short C2 transcript reverses the fetal ranking	original figure 1	source_data/original_figure_1.svg
+S3	Allowing a short C2 transcript reverses the fetal ranking	original figure 1 caption	source_data/original_figure_1_caption.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, benchmark.tsv	source_data/dlk1_rsem_check/benchmark.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, build_refs.py	source_data/dlk1_rsem_check/build_refs.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF050HMO.fq.gz	source_data/dlk1_rsem_check/ENCFF050HMO.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF050HMO_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF050HMO_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF050HMO_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF050HMO_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF050HMO_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF050HMO_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF050HMO_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF050HMO_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF133CSN.fq.gz	source_data/dlk1_rsem_check/ENCFF133CSN.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF133CSN_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF133CSN_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF133CSN_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF133CSN_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF133CSN_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF133CSN_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF133CSN_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF133CSN_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF350HNE.fq.gz	source_data/dlk1_rsem_check/ENCFF350HNE.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF350HNE_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF350HNE_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF350HNE_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF350HNE_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF350HNE_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF350HNE_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF350HNE_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF350HNE_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF485XIX.fq.gz	source_data/dlk1_rsem_check/ENCFF485XIX.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF485XIX_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF485XIX_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF485XIX_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF485XIX_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF485XIX_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF485XIX_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF485XIX_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF485XIX_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF683TTX.fq.gz	source_data/dlk1_rsem_check/ENCFF683TTX.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF683TTX_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF683TTX_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF683TTX_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF683TTX_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF683TTX_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF683TTX_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF683TTX_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF683TTX_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF752EBM.fq.gz	source_data/dlk1_rsem_check/ENCFF752EBM.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF752EBM_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF752EBM_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF752EBM_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF752EBM_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF752EBM_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF752EBM_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF752EBM_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF752EBM_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF757OFF.fq.gz	source_data/dlk1_rsem_check/ENCFF757OFF.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF757OFF_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF757OFF_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF757OFF_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF757OFF_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF757OFF_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF757OFF_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF757OFF_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF757OFF_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF795HUL.fq.gz	source_data/dlk1_rsem_check/ENCFF795HUL.fq.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF795HUL_M21.isoforms.results	source_data/dlk1_rsem_check/ENCFF795HUL_M21.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF795HUL_M21_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF795HUL_M21_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF795HUL_M39.isoforms.results	source_data/dlk1_rsem_check/ENCFF795HUL_M39.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, ENCFF795HUL_M39_plus6.isoforms.results	source_data/dlk1_rsem_check/ENCFF795HUL_M39_plus6.isoforms.results
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, extract_reads.py	source_data/dlk1_rsem_check/extract_reads.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M21.fa	source_data/dlk1_rsem_check/M21.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M21_models.tsv	source_data/dlk1_rsem_check/M21_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M21_plus6.fa	source_data/dlk1_rsem_check/M21_plus6.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M21_plus6_models.tsv	source_data/dlk1_rsem_check/M21_plus6_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M39.fa	source_data/dlk1_rsem_check/M39.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M39_models.tsv	source_data/dlk1_rsem_check/M39_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M39_plus6.fa	source_data/dlk1_rsem_check/M39_plus6.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, M39_plus6_models.tsv	source_data/dlk1_rsem_check/M39_plus6_models.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, mm10_chr12_109440000_109470000.fa	source_data/dlk1_rsem_check/mm10_chr12_109440000_109470000.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, mm10_reader.py	source_data/dlk1_rsem_check/mm10_reader.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, paired_contrasts.py	source_data/dlk1_rsem_check/paired_contrasts.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, paired_error_reduction.tsv	source_data/dlk1_rsem_check/paired_error_reduction.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, hg38ToMm10.over.chain.gz	source_data/dlk1_rsem_check/reference_tables/hg38ToMm10.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, mm10ToHg38.over.chain.gz	source_data/dlk1_rsem_check/reference_tables/mm10ToHg38.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, mm10ToRn5.over.chain.gz	source_data/dlk1_rsem_check/reference_tables/mm10ToRn5.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, rn5ToMm10.over.chain.gz	source_data/dlk1_rsem_check/reference_tables/rn5ToMm10.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, run.sh	source_data/dlk1_rsem_check/run.sh
+S3	Allowing a short C2 transcript reverses the fetal ranking	Controlled locus RSEM comparison, summarize.py	source_data/dlk1_rsem_check/summarize.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse reference input, mm10_reader.py	source_data/p39_responder_branches.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse reference input, mm10_chr12_109440000_109470000.fa	source_data/mm10_chr12_109440000_109470000.fa
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse reference input, hg38ToMm10.over.chain.gz	source_data/reference_tables/hg38ToMm10.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse reference input, mm10ToHg38.over.chain.gz	source_data/reference_tables/mm10ToHg38.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse reference input, mm10ToRn5.over.chain.gz	source_data/reference_tables/mm10ToRn5.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse reference input, rn5ToMm10.over.chain.gz	source_data/reference_tables/rn5ToMm10.over.chain.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, compare.py	source_data/dlk1_alphafold/compare.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, input_sequences.tsv	source_data/dlk1_alphafold/input_sequences.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, mature.sh	source_data/dlk1_alphafold/mature.sh
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219.a3m	source_data/dlk1_alphafold/mature_msa/del219.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.a3m	source_data/dlk1_alphafold/mature_msa/del303.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, config.json	source_data/dlk1_alphafold/mature_predictions/config.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219.a3m	source_data/dlk1_alphafold/mature_predictions/del219.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219.done.txt	source_data/dlk1_alphafold/mature_predictions/del219.done.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_predicted_aligned_error_v1.json	source_data/dlk1_alphafold/mature_predictions/del219_predicted_aligned_error_v1.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_scores_rank_001_alphafold2_ptm_model_3_seed_000.json	source_data/dlk1_alphafold/mature_predictions/del219_scores_rank_001_alphafold2_ptm_model_3_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_scores_rank_002_alphafold2_ptm_model_2_seed_000.json	source_data/dlk1_alphafold/mature_predictions/del219_scores_rank_002_alphafold2_ptm_model_2_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_scores_rank_003_alphafold2_ptm_model_1_seed_000.json	source_data/dlk1_alphafold/mature_predictions/del219_scores_rank_003_alphafold2_ptm_model_1_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb	source_data/dlk1_alphafold/mature_predictions/del219_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_unrelaxed_rank_002_alphafold2_ptm_model_2_seed_000.pdb	source_data/dlk1_alphafold/mature_predictions/del219_unrelaxed_rank_002_alphafold2_ptm_model_2_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_unrelaxed_rank_003_alphafold2_ptm_model_1_seed_000.pdb	source_data/dlk1_alphafold/mature_predictions/del219_unrelaxed_rank_003_alphafold2_ptm_model_1_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.a3m	source_data/dlk1_alphafold/mature_predictions/del303.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.done.txt	source_data/dlk1_alphafold/mature_predictions/del303.done.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_predicted_aligned_error_v1.json	source_data/dlk1_alphafold/mature_predictions/del303_predicted_aligned_error_v1.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_scores_rank_001_alphafold2_ptm_model_1_seed_000.json	source_data/dlk1_alphafold/mature_predictions/del303_scores_rank_001_alphafold2_ptm_model_1_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_scores_rank_002_alphafold2_ptm_model_3_seed_000.json	source_data/dlk1_alphafold/mature_predictions/del303_scores_rank_002_alphafold2_ptm_model_3_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_scores_rank_003_alphafold2_ptm_model_2_seed_000.json	source_data/dlk1_alphafold/mature_predictions/del303_scores_rank_003_alphafold2_ptm_model_2_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_unrelaxed_rank_001_alphafold2_ptm_model_1_seed_000.pdb	source_data/dlk1_alphafold/mature_predictions/del303_unrelaxed_rank_001_alphafold2_ptm_model_1_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_unrelaxed_rank_002_alphafold2_ptm_model_3_seed_000.pdb	source_data/dlk1_alphafold/mature_predictions/del303_unrelaxed_rank_002_alphafold2_ptm_model_3_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_unrelaxed_rank_003_alphafold2_ptm_model_2_seed_000.pdb	source_data/dlk1_alphafold/mature_predictions/del303_unrelaxed_rank_003_alphafold2_ptm_model_2_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, log.txt	source_data/dlk1_alphafold/mature_predictions/log.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219.a3m	source_data/dlk1_alphafold/msa/del219.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225.a3m	source_data/dlk1_alphafold/msa/del225.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.a3m	source_data/dlk1_alphafold/msa/del303.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference.a3m	source_data/dlk1_alphafold/msa/reference.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, config.json	source_data/dlk1_alphafold/predictions/config.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219.a3m	source_data/dlk1_alphafold/predictions/del219.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219.done.txt	source_data/dlk1_alphafold/predictions/del219.done.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_predicted_aligned_error_v1.json	source_data/dlk1_alphafold/predictions/del219_predicted_aligned_error_v1.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_scores_rank_001_alphafold2_ptm_model_3_seed_000.json	source_data/dlk1_alphafold/predictions/del219_scores_rank_001_alphafold2_ptm_model_3_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_scores_rank_002_alphafold2_ptm_model_2_seed_000.json	source_data/dlk1_alphafold/predictions/del219_scores_rank_002_alphafold2_ptm_model_2_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_scores_rank_003_alphafold2_ptm_model_1_seed_000.json	source_data/dlk1_alphafold/predictions/del219_scores_rank_003_alphafold2_ptm_model_1_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb	source_data/dlk1_alphafold/predictions/del219_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_unrelaxed_rank_002_alphafold2_ptm_model_2_seed_000.pdb	source_data/dlk1_alphafold/predictions/del219_unrelaxed_rank_002_alphafold2_ptm_model_2_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del219_unrelaxed_rank_003_alphafold2_ptm_model_1_seed_000.pdb	source_data/dlk1_alphafold/predictions/del219_unrelaxed_rank_003_alphafold2_ptm_model_1_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225.a3m	source_data/dlk1_alphafold/predictions/del225.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225.done.txt	source_data/dlk1_alphafold/predictions/del225.done.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_predicted_aligned_error_v1.json	source_data/dlk1_alphafold/predictions/del225_predicted_aligned_error_v1.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_scores_rank_001_alphafold2_ptm_model_3_seed_000.json	source_data/dlk1_alphafold/predictions/del225_scores_rank_001_alphafold2_ptm_model_3_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_scores_rank_002_alphafold2_ptm_model_1_seed_000.json	source_data/dlk1_alphafold/predictions/del225_scores_rank_002_alphafold2_ptm_model_1_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_scores_rank_003_alphafold2_ptm_model_2_seed_000.json	source_data/dlk1_alphafold/predictions/del225_scores_rank_003_alphafold2_ptm_model_2_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb	source_data/dlk1_alphafold/predictions/del225_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_unrelaxed_rank_002_alphafold2_ptm_model_1_seed_000.pdb	source_data/dlk1_alphafold/predictions/del225_unrelaxed_rank_002_alphafold2_ptm_model_1_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del225_unrelaxed_rank_003_alphafold2_ptm_model_2_seed_000.pdb	source_data/dlk1_alphafold/predictions/del225_unrelaxed_rank_003_alphafold2_ptm_model_2_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.a3m	source_data/dlk1_alphafold/predictions/del303.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.done.txt	source_data/dlk1_alphafold/predictions/del303.done.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_predicted_aligned_error_v1.json	source_data/dlk1_alphafold/predictions/del303_predicted_aligned_error_v1.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_scores_rank_001_alphafold2_ptm_model_3_seed_000.json	source_data/dlk1_alphafold/predictions/del303_scores_rank_001_alphafold2_ptm_model_3_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_scores_rank_002_alphafold2_ptm_model_2_seed_000.json	source_data/dlk1_alphafold/predictions/del303_scores_rank_002_alphafold2_ptm_model_2_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_scores_rank_003_alphafold2_ptm_model_1_seed_000.json	source_data/dlk1_alphafold/predictions/del303_scores_rank_003_alphafold2_ptm_model_1_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb	source_data/dlk1_alphafold/predictions/del303_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_unrelaxed_rank_002_alphafold2_ptm_model_2_seed_000.pdb	source_data/dlk1_alphafold/predictions/del303_unrelaxed_rank_002_alphafold2_ptm_model_2_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303_unrelaxed_rank_003_alphafold2_ptm_model_1_seed_000.pdb	source_data/dlk1_alphafold/predictions/del303_unrelaxed_rank_003_alphafold2_ptm_model_1_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, log.txt	source_data/dlk1_alphafold/predictions/log.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference.a3m	source_data/dlk1_alphafold/predictions/reference.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference.done.txt	source_data/dlk1_alphafold/predictions/reference.done.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_predicted_aligned_error_v1.json	source_data/dlk1_alphafold/predictions/reference_predicted_aligned_error_v1.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_scores_rank_001_alphafold2_ptm_model_1_seed_000.json	source_data/dlk1_alphafold/predictions/reference_scores_rank_001_alphafold2_ptm_model_1_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_scores_rank_002_alphafold2_ptm_model_3_seed_000.json	source_data/dlk1_alphafold/predictions/reference_scores_rank_002_alphafold2_ptm_model_3_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_scores_rank_003_alphafold2_ptm_model_2_seed_000.json	source_data/dlk1_alphafold/predictions/reference_scores_rank_003_alphafold2_ptm_model_2_seed_000.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_unrelaxed_rank_001_alphafold2_ptm_model_1_seed_000.pdb	source_data/dlk1_alphafold/predictions/reference_unrelaxed_rank_001_alphafold2_ptm_model_1_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_unrelaxed_rank_002_alphafold2_ptm_model_3_seed_000.pdb	source_data/dlk1_alphafold/predictions/reference_unrelaxed_rank_002_alphafold2_ptm_model_3_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, reference_unrelaxed_rank_003_alphafold2_ptm_model_2_seed_000.pdb	source_data/dlk1_alphafold/predictions/reference_unrelaxed_rank_003_alphafold2_ptm_model_2_seed_000.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, config.json	source_data/dlk1_alphafold/predictions/config.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, del303.a3m	source_data/dlk1_alphafold/predictions/del303.a3m
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, log.txt	source_data/dlk1_alphafold/predictions/log.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, prepare.py	source_data/dlk1_alphafold/prepare.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, 9D20.pdb	source_data/dlk1_alphafold/reference_structures/9D20.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, AF-P80370-2-F1-model_v6.pdb	source_data/dlk1_alphafold/reference_structures/AF-P80370-2-F1-model_v6.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, AF-P80370-2-F1-predicted_aligned_error_v6.json	source_data/dlk1_alphafold/reference_structures/AF-P80370-2-F1-predicted_aligned_error_v6.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, AF-P80370-F1-model_v6.pdb	source_data/dlk1_alphafold/reference_structures/AF-P80370-F1-model_v6.pdb
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, AF-P80370-F1-predicted_aligned_error_v6.json	source_data/dlk1_alphafold/reference_structures/AF-P80370-F1-predicted_aligned_error_v6.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, AFDB_P80370.json	source_data/dlk1_alphafold/reference_structures/AFDB_P80370.json
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, run.sh	source_data/dlk1_alphafold/run.sh
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, structure_comparison.tsv	source_data/dlk1_alphafold/structure_comparison.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, uniprot_DLK1.fasta	source_data/dlk1_alphafold/uniprot_DLK1.fasta
+S3	Allowing a short C2 transcript reverses the fetal ranking	DLK1 structure comparison, versions.txt	source_data/dlk1_alphafold/versions.txt
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF122PGZ	source_data/ENCFF122PGZ_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF141ZHE	source_data/ENCFF141ZHE_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF177RGM	source_data/ENCFF177RGM_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF387GTW	source_data/ENCFF387GTW_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF429RCV	source_data/ENCFF429RCV_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF626SLN	source_data/ENCFF626SLN_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF916NVH	source_data/ENCFF916NVH_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Adrenal PacBio sequence and splice anchors, ENCFF977AQV	source_data/ENCFF977AQV_phase_molecules.tsv.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF033LYP	source_data/fetal_paired_slices/ENCFF033LYP.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF387WVT	source_data/fetal_paired_slices/ENCFF387WVT.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF562NCC	source_data/fetal_paired_slices/ENCFF562NCC.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF657JSS	source_data/fetal_paired_slices/ENCFF657JSS.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF819GNG	source_data/fetal_paired_slices/ENCFF819GNG.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF857IHR	source_data/fetal_paired_slices/ENCFF857IHR.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF906NWM	source_data/fetal_paired_slices/ENCFF906NWM.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF975MMK	source_data/fetal_paired_slices/ENCFF975MMK.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF657JSS_Actb	source_data/fetal_paired_control_slices/ENCFF657JSS_Actb.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF657JSS_Pabpc1	source_data/fetal_paired_control_slices/ENCFF657JSS_Pabpc1.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF857IHR_Actb	source_data/fetal_paired_control_slices/ENCFF857IHR_Actb.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF857IHR_Pabpc1	source_data/fetal_paired_control_slices/ENCFF857IHR_Pabpc1.bam.gz
+S3	Allowing a short C2 transcript reverses the fetal ranking	Coordinate-sorted remote BAM range reader	source_data/wgbs_fragments.py

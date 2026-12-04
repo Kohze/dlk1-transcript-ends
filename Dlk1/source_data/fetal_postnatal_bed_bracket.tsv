@@ -1,0 +1,3 @@
+sample	source	source_bytes	file_records	overlapping	method
+P21_SC_M1_HIPP	https://data.nemoarchive.org/biccn/grant/rf1_tilgner/tilgner/transcriptome/scell/oxford_nanopore/mouse/processed/other/P21_SC_M1_HIPP_corrected_reads.bed	2651707148	22772584	5	full scan
+P14_SC_M5_VIS	https://data.nemoarchive.org/biccn/grant/rf1_tilgner/tilgner/transcriptome/scell/oxford_nanopore/mouse/processed/other/P14_SC_M5_VIS_corrected_reads.bed	1132103331	9764744	3	full scan

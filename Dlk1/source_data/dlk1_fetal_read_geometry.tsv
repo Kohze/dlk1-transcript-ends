@@ -1,0 +1,17 @@
+bam	tissue	age	route	mapped_run_type	max_input_read_length	min_read_length_required	can_assess_with_one_read	raw_accessions
+ENCFF485XIX	liver	15.5	C	single-ended	100	290	False	ENCFF276ENR
+ENCFF485XIX	liver	15.5	C2	single-ended	100	284	False	ENCFF276ENR
+ENCFF683TTX	liver	15.5	C	single-ended	100	290	False	ENCFF085URY
+ENCFF683TTX	liver	15.5	C2	single-ended	100	284	False	ENCFF085URY
+ENCFF795HUL	forebrain	12.5	C	single-ended	100	290	False	ENCFF203BWA,ENCFF700OLU
+ENCFF795HUL	forebrain	12.5	C2	single-ended	100	284	False	ENCFF203BWA,ENCFF700OLU
+ENCFF752EBM	forebrain	12.5	C	single-ended	100	290	False	ENCFF920QAY,ENCFF294JRP
+ENCFF752EBM	forebrain	12.5	C2	single-ended	100	284	False	ENCFF920QAY,ENCFF294JRP
+ENCFF133CSN	liver	12.5	C	single-ended	100	290	False	ENCFF377KCE,ENCFF854WTE
+ENCFF133CSN	liver	12.5	C2	single-ended	100	284	False	ENCFF377KCE,ENCFF854WTE
+ENCFF350HNE	liver	12.5	C	single-ended	100	290	False	ENCFF473WMT,ENCFF155LJD
+ENCFF350HNE	liver	12.5	C2	single-ended	100	284	False	ENCFF473WMT,ENCFF155LJD
+ENCFF757OFF	forebrain	15.5	C	single-ended	100	290	False	ENCFF179JEC
+ENCFF757OFF	forebrain	15.5	C2	single-ended	100	284	False	ENCFF179JEC
+ENCFF050HMO	forebrain	15.5	C	single-ended	100	290	False	ENCFF891HIX
+ENCFF050HMO	forebrain	15.5	C2	single-ended	100	284	False	ENCFF891HIX

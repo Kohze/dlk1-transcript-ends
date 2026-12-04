@@ -1,0 +1,6 @@
+transcript	strand	start	end	url
+XM_030246797.1	-	109564899	109595488	https://api.genome.ucsc.edu/getData/track?genome=mm10&track=ncbiRefSeq&chrom=chr12&start=109589190&end=109610000
+XM_030246797.1	-	109603181	109603246	https://api.genome.ucsc.edu/getData/track?genome=mm10&track=ncbiRefSeq&chrom=chr12&start=109589190&end=109610000
+XM_030246797.1	-	109604372	109604418	https://api.genome.ucsc.edu/getData/track?genome=mm10&track=ncbiRefSeq&chrom=chr12&start=109589190&end=109610000
+NM_184109.2	-	109589192	109595488	https://api.genome.ucsc.edu/getData/track?genome=mm10&track=ncbiRefSeq&chrom=chr12&start=109589190&end=109610000
+NM_184109.2	-	109600268	109600330	https://api.genome.ucsc.edu/getData/track?genome=mm10&track=ncbiRefSeq&chrom=chr12&start=109589190&end=109610000

@@ -1,0 +1,7 @@
+﻿resource	record_or_query	source
+Genomic reference	mm10 chr12 109452800-109463800 zero-based half-open	https://api.genome.ucsc.edu/getData/sequence?genome=mm10;chrom=chr12;start=109452800;end=109463800
+mRNA alignments	mm10 chr12 exact regional query	https://api.genome.ucsc.edu/getData/track?genome=mm10;track=all_mrna;chrom=chr12;start=109459890;end=109460120
+EST alignments	mm10 chr12 exact regional query	https://api.genome.ucsc.edu/getData/track?genome=mm10;track=all_est;chrom=chr12;start=109459890;end=109460120
+Underlying clone sequences and metadata	GBSeq XML	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=EU434915,CK031955,CB056294,CB196529,CB059208,BQ128760,CB590253,CJ315836&rettype=gb&retmode=xml
+Cleavage atlas	Plus strand; starts between 109459000 and 109464000 on chromosome 12; original BED11 columns	https://polyasite.unibas.ch/download/atlas/2.0/GRCm38.96/atlas.clusters.2.0.GRCm38.96.bed.gz
+Cortical long reads	SRR31592091; SRR31592092; SRR31592093	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283469

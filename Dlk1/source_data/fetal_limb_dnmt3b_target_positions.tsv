@@ -1,0 +1,3 @@
+target	chrom	start	end	strand	reported	source
+1	chr2	153677547	153677567	+	chr2:153661525-153661544 + chr2:153661525-153661544	https://ars.els-cdn.com/content/image/1-s2.0-S009286742201128X-mmc1.xlsx
+2	chr2	153661524	153661544	-	chr2:153661525-153661544 + chr2:153661525-153661544	https://ars.els-cdn.com/content/image/1-s2.0-S009286742201128X-mmc1.xlsx

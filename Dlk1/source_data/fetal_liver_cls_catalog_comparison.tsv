@@ -1,0 +1,20 @@
+track	model	route	complete_chain	start	end	start_difference	end_difference	source_labels	source_library_ids
+cls-models-EmbLiver	anchTM_000000343634	C	True	109453446	109460625	-44	3	Embryonic Brain ONT post-capture,Embryonic Heart ONT pre-capture,Embryonic Heart PacBio pre-capture,Embryonic Liver ONT post-capture,Embryonic Liver PacBio pre-capture,	SIDMBrEOC0101,SIDMHeEOP0101,SIDMHeEPP0101,SIDMLiEOC0101,SIDMLiEPP0101,
+cls-models-EmbLiver	anchTM_000000343640	C	True	109453454	109460625	-36	3	Embryonic Liver PacBio pre-capture,	SIDMLiEPP0101,
+cls-models-EmbLiver	anchTM_000000343636	C2	True	109453454	109460635	-36	13	Embryonic Heart ONT pre-capture,Embryonic Liver ONT pre-capture,	SIDMHeEOP0101,SIDMLiEOP0101,
+cls-models-EmbLiver	anchTM_000000343639	C2	True	109453454	109460700	-36	78	Embryonic Liver PacBio pre-capture,	SIDMLiEPP0101,
+cls-models-EmbLiver	anchTM_000000343650	C	True	109453488	109460625	-2	3	Embryonic Liver ONT pre-capture,	SIDMLiEOP0101,
+cls-models-EmbLiver	anchTM_000000343661	C2	True	109453490	109460623	0	1	Embryonic Liver ONT post-capture,Embryonic Liver PacBio post-capture,	SIDMLiEOC0101,SIDMLiEPC0101,
+cls-models	anchTM_000000343634	C	True	109453446	109460625	-44	3	Embryonic Brain ONT post-capture,Embryonic Heart ONT pre-capture,Embryonic Heart PacBio pre-capture,Embryonic Liver ONT post-capture,Embryonic Liver PacBio pre-capture,	SIDMBrEOC0101,SIDMHeEOP0101,SIDMHeEPP0101,SIDMLiEOC0101,SIDMLiEPP0101,
+cls-models	anchTM_000000343640	C	True	109453454	109460625	-36	3	Embryonic Liver PacBio pre-capture,	SIDMLiEPP0101,
+cls-models	anchTM_000000343636	C2	True	109453454	109460635	-36	13	Embryonic Heart ONT pre-capture,Embryonic Liver ONT pre-capture,	SIDMHeEOP0101,SIDMLiEOP0101,
+cls-models	anchTM_000000343639	C2	True	109453454	109460700	-36	78	Embryonic Liver PacBio pre-capture,	SIDMLiEPP0101,
+cls-models	anchTM_000000343645	C2	True	109453484	109460700	-6	78	Embryonic Heart PacBio pre-capture,	SIDMHeEPP0101,
+cls-models	anchTM_000000343646	C2	True	109453486	109460625	-4	3	Embryonic Brain PacBio pre-capture,	SIDMBrEPP0101,
+cls-models	anchTM_000000343647	C	True	109453486	109460635	-4	13	Embryonic Heart PacBio pre-capture,	SIDMHeEPP0101,
+cls-models	anchTM_000000343650	C	True	109453488	109460625	-2	3	Embryonic Liver ONT pre-capture,	SIDMLiEOP0101,
+cls-models	anchTM_000000343654	C2	True	109453490	109460622	0	0	Adult Brain PacBio pre-capture,Embryonic Brain ONT pre-capture,	SIDMBrAPP0101,SIDMBrEOP0101,
+cls-models	anchTM_000000343661	C2	True	109453490	109460623	0	1	Embryonic Liver ONT post-capture,Embryonic Liver PacBio post-capture,	SIDMLiEOC0101,SIDMLiEPC0101,
+cls-models	anchTM_000000343660	C2	True	109453490	109460635	0	13	Tissue Pool ONT pre-capture,	SIDMTpAOP0101,
+GENCODE M39	ENSMUST00000109842.10	C	True	109453308	109460381	-182	-241		
+GENCODE M39	ENSMUST00000173539.9	C2	True	109453308	109463336	-182	2714		

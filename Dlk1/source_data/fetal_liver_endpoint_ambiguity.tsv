@@ -1,0 +1,6 @@
+selection	platform	reads	endpoint_pairs	mixed_pairs	reads_in_mixed_pairs	minimum_errors
+all C/C2 calls	ont-Crg	59	18	3	39	5
+all C/C2 calls	pacBioSII-Cshl	53	9	4	47	12
+matched chain	ont-Crg	31	1	1	31	3
+matched chain	pacBioSII-Cshl	39	1	1	39	9
+exact sequence and tail	pacBioSII-Cshl	11	1	1	11	3
