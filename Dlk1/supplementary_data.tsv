@@ -882,3 +882,7 @@ S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end re
 S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF857IHR_Actb	source_data/fetal_paired_control_slices/ENCFF857IHR_Actb.bam.gz
 S3	Allowing a short C2 transcript reverses the fetal ranking	Fetal paired-end regional alignments, ENCFF857IHR_Pabpc1	source_data/fetal_paired_control_slices/ENCFF857IHR_Pabpc1.bam.gz
 S3	Allowing a short C2 transcript reverses the fetal ranking	Coordinate-sorted remote BAM range reader	source_data/wgbs_fragments.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Distal expression-primer coverage across 38 fetal liver libraries	source_data/distal_primer_coverage.tsv
+S3	Allowing a short C2 transcript reverses the fetal ranking	Distal expression-primer and fetal Argonaute checks	source_data/verify_hepatic_end_assays.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Mouse and human reporter coordinates and qualifying liver reads for Figure 4e	source_data/verify_reporter_ends.py
+S3	Allowing a short C2 transcript reverses the fetal ranking	Human hg38 reference window for the terminal-exon checks	source_data/reporter_hg38_reference.fa

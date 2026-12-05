@@ -2,21 +2,23 @@
 
 The lead manuscript is [article.pdf](article.pdf). Its [40 supplementary figures](article_supplement.pdf) follow the numbering in the lead article. The [crosswalk](lead_supplement_crosswalk.tsv) maps these to the original research edition. The full research edition and its 45-figure supplement preserve the earlier combined analysis.
 
+The Methods subsection “Distal expression primers and Argonaute occupancy” accompanies Figure 4e. The [coverage table](source_data/distal_primer_coverage.tsv) gives the underlying measurements for 38 fetal liver libraries. From this folder, run `python source_data/verify_hepatic_end_assays.py` to map the published primer pair and reproduce the E12.5 and E16.5 medians. Add `--fetch` to compare the table with the recount3 coverage tracks and query all six fetal-liver Argonaute interaction tables in GSE153876. The optional lookup uses requests, fsspec, numpy and pybigtools. The [Figure 4e check](source_data/verify_reporter_ends.py) reproduces the eligible mouse and human read counts, the reporter cores and the positions plotted on the UTR axes. The article build uses both [references.bib](references.bib) and [dlk1_reporter_sources.bib](dlk1_reporter_sources.bib).
+
 [Article figure source index](article_figure_sources.html). Each main figure lists the tables read by its rendering code. From a working copy of the manuscript folder, run `python source_data/render_article_figure.py N` with the Article figure number.
 
-[Supplementary figures](supplementary_figures.pdf) and [supplementary data index](supplementary_data.html). Each supplementary figure links to its vector files and plotting code in the index.
+The [supplementary data index](supplementary_data.html) links to the vector files and plotting code. It uses the original numbering in the [45-figure research-edition supplement](supplementary_figures.pdf).
 
 [Article edition](article.pdf) and [LaTeX source](article.tex). This edition contains eight main figures, with additional analyses, figures and tables after the main text. The source-data index uses the full research edition figure numbers. The Article data availability section maps both sets of figure numbers.
 
-Open [the compiled paper](manuscript.pdf) or edit [the LaTeX source](manuscript.tex) and [BibTeX bibliography](references.bib). The thirteen figure PDFs are the vector originals used by LaTeX. Editable SVG copies and tab-separated source data accompany them. The source_data folder contains additional compact files linked by the paper.
+The archived research edition has its own [compiled paper](manuscript.pdf) and [LaTeX source](manuscript.tex). The [BibTeX bibliography](references.bib), vector figures, editable SVG copies and tab-separated source data accompany the manuscript editions.
 
-To build in this folder, run `latexmk -lualatex manuscript.tex`. With a minimal TeX installation, run LuaLaTeX, BibTeX, then LuaLaTeX twice. The article uses the standard article class, natbib and unsrtnat.
+Build the lead paper with `latexmk -lualatex article.tex` and its supplement with `latexmk -lualatex article_supplement.tex`. Build the archived research edition with `latexmk -lualatex manuscript.tex`. With a minimal TeX installation, run LuaLaTeX, BibTeX, then LuaLaTeX twice. The article uses the standard article class, natbib and unsrtnat.
 
 To regenerate Figure 1 from the accompanying source tables, run `python source_data/lead_figures.py` in this manuscript directory with Matplotlib, NumPy and pandas installed. The script writes the vector PDF and SVG into this directory.
 
 Figure rendering was checked with Python 3.11.5, Matplotlib 3.7.2, NumPy 1.26.4 and pandas 2.0.3. The Dlk1 scripts also use SciPy 1.11.1. To regenerate a supplementary figure, open its plotting code from the supplementary data index and run that script with Python from the source_data directory in a working copy. Some scripts also regenerate intermediate tables.
 
-For a pixel-identical rendering with the software versions above, set the Matplotlib backend to QtAgg for supplementary figures S20, S21, S23, S27. The remaining supplementary figures reproduced with Agg. Set the backend before starting Python, for example with `$env:MPLBACKEND = "QtAgg"` in PowerShell.
+For a pixel-identical rendering with the software versions above, use QtAgg for research-edition supplementary figures S20, S21, S23, S27 and S32. Use the figure crosswalk for the lead supplement. The remaining supplementary figures reproduced with Agg. Set the backend before starting Python, for example with `$env:MPLBACKEND = "QtAgg"` in PowerShell.
 
 ## Reproducing the annotation comparison
 
@@ -27,7 +29,7 @@ Work in a copy of this folder; the analysis scripts write result tables beside t
 3. For the reference-sequence checks, the mm10 chr12 interval 109440000 to 109470000 (zero-based, end exclusive) is supplied locally. Other intervals can use an indexed mm10 FASTA via DLK1_MM10_FASTA or the public UCSC sequence API. The four chain subsets contain complete original chain records overlapping the tested locus; whole-genome chain files are available from the UCSC liftOver downloads. Five supporting analyses were rerun in an isolated copy covering the published primer amplicons, prenatal species comparison, matched CpG analysis, orthologous splice sites and motif scores. Some source retrieval and ortholog analyses require internet access.
 4. The article figure source index supplies regeneration commands. All eight main figures regenerated with the same rendered pixels. All thirteen embedded vector drawings in each manuscript edition and all 45 supplementary plates matched their distributed PDFs.
 
-The four RSEM references contain 10 and 16 M21 models and 13 and 19 M39 models, respectively. Within each reference generation the only change is the addition of the six published proximal C/C2 models. The diagnostic junction counts share fragments with the quantifier; this benchmark measures within-library concordance on a locus-selected dataset.
+The four RSEM references contain 10 and 16 M21 models and 13 and 19 M39 models, respectively. Within each reference generation the only change is the addition of the six published proximal C/C2 models. In the full-library RSEM analysis, diagnostic junction counts share fragments with the quantifier. In the five-fold fixed-estimator analysis each fragment is held out of its own prediction. Both comparisons use libraries selected at this locus.
 
 ### Figure 1 heart E14.5 correction
 
