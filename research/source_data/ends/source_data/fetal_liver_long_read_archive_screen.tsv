@@ -1,0 +1,442 @@
+run_accession	study_accession	sample_title	tissue_type	library_strategy	instrument_platform	study_title
+SRR20187068	PRJNA858664	Liver mitochondria, 12 week, bio rep 2	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR28780724	PRJNA1103776	Newborn_liver_rep1	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR31092719	PRJNA1176520	CMC_adult_liver_untreated_rep2	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR31092722	PRJNA1176520	CMC_adult_liver_treated_rep1	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR31092739	PRJNA1176520	adult_liver_rep2	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR31092744	PRJNA1176520	E15.5_liver_embryo_rep1	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR14602128	PRJNA731473	LiverA_WT_ONT	liver tissue	OTHER	OXFORD_NANOPORE	Phospho-RNA sequencing with CircAID-p-seq
+SRR14602130	PRJNA731473	LiverB_WT_ONT	liver tissue	OTHER	OXFORD_NANOPORE	Phospho-RNA sequencing with CircAID-p-seq
+SRR22764228	PRJNA913005	Y4_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR22764229	PRJNA913005	Y3_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR22764235	PRJNA913005	O1_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR38356059	PRJNA1429073	Knockdown of Nudt21 in normal mouse liver cells	liver	RNA-Seq	OXFORD_NANOPORE	Nudt21 knockdown induces transcriptomic reprogramming in mouse hepatocytes
+SRR36009597	PRJNA1363157	liver, WT, dTAG 24h, 3	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009599	PRJNA1363157	liver, WT, DRS, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009611	PRJNA1363157	liver, CNOT1, dTAG 24h, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009613	PRJNA1363157	liver, CNOT1, dTAG 2h, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+DRR480962	PRJDB15934	Li-K5-AHA SC2	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+ERR16713940	PRJEB104456	mice injected with LNPs with TENT5D_WT and OVA [1ug of RNA each], livers collected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713968	PRJEB104456	Mice injected with LNPs (1 ug RNA each) with 3xFLAG-TENT5D (template 10, phi 6.5, VCE, moderna UTRs) and EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver colloected after 6h. , nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR23817483	PRJNA941052	NudC+	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817485	PRJNA941052	PM+,replicate3	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817489	PRJNA941052	PM-, replicate2	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR35768329	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768333	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768345	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768351	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768352	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768353	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768355	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768366	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768370	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768379	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768382	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768407	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768410	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768415	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768419	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768420	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768423	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768426	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768429	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768433	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768435	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768442	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768451	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768458	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768459	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768460	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768462	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768468	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768469	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768474	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768478	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768488	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768499	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768501	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768502	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768504	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768512	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768515	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768516	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+ERR10150477	PRJEB55716	newborn_liver_rep1		RNA-Seq	OXFORD_NANOPORE	Direct RNA nanopore sequencing of rRNA from mouse organs and cell lines.
+ERR13885937	PRJEB81685	CapTrap_MpostCap_EmbLiver_GENCODE_ont		FL-cDNA	OXFORD_NANOPORE	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13885957	PRJEB81685	CapTrap_MpreCap_EmbLiver_GENCODE_ont		FL-cDNA	OXFORD_NANOPORE	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR15975310	PRJEB98416	liver, CNOT1, dTAG 2h, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975313	PRJEB98416	liver, CNOT1, dTAG 24h, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975325	PRJEB98416	liver, CNOT1, DMSO, DRS, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+SRR30340055	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR19939439	PRJNA854974	ONT-Model-U2	liver	RNA-Seq	OXFORD_NANOPORE	Mouse liver cancer transcriptome
+ERR18262954	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262955	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262964	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262968	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262969	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262988	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262989	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262993	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262995	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262999	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263003	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18267948	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR23410382	PRJNA933343	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Mus musculus Raw sequence reads
+SRR22764233	PRJNA913005	O3_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR31092721	PRJNA1176520	CMC_adult_liver_untreated_rep1	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR20187063	PRJNA858664	Liver mitochondria, 65 week, bio rep 2	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR20187064	PRJNA858664	Liver mitochondria, 65 week, bio rep 1	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR20187065	PRJNA858664	Liver mitochondria, 65 week, bio rep 4	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR38356060	PRJNA1429073	Knockdown of Nudt21 in normal mouse liver cells	liver	RNA-Seq	OXFORD_NANOPORE	Nudt21 knockdown induces transcriptomic reprogramming in mouse hepatocytes
+SRR38356061	PRJNA1429073	Knockdown of Nudt21 in normal mouse liver cells	liver	RNA-Seq	OXFORD_NANOPORE	Nudt21 knockdown induces transcriptomic reprogramming in mouse hepatocytes
+SRR38356063	PRJNA1429073	Model organism or animal sample from Normal mouse liver cell line	liver	RNA-Seq	OXFORD_NANOPORE	Nudt21 knockdown induces transcriptomic reprogramming in mouse hepatocytes
+SRR36009600	PRJNA1363157	liver, CNOT1, DMSO, DRS, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009601	PRJNA1363157	liver, CNOT1, DMSO, DRS, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009607	PRJNA1363157	liver, WT, dTAG 24h, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009614	PRJNA1363157	liver, CNOT1, dTAG 2h, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+DRR480964	PRJDB15934	Li-K5 Cre	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+ERR13886028	PRJEB81685	SMARTerStranded_MpreCap_Liver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886030	PRJEB81685	SMARTerStranded_MpreCap_Liver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+SRR33648311	PRJNA1265762	Model organism or animal sample from Mus musculus	Liver	AMPLICON	OXFORD_NANOPORE	Development of AAV-NoSTOP (UGA)
+ERR10150470	PRJEB55716	embryo_liver_rep2		RNA-Seq	OXFORD_NANOPORE	Direct RNA nanopore sequencing of rRNA from mouse organs and cell lines.
+ERR10150486	PRJEB55716	adult_liver_rep2		RNA-Seq	OXFORD_NANOPORE	Direct RNA nanopore sequencing of rRNA from mouse organs and cell lines.
+ERR13882513	PRJEB81662	Newborn_liver_rep1		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR13882521	PRJEB81662	Adult_liver_rep1		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR15975324	PRJEB98416	liver, CNOT1, DMSO, DRS, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+SRR23729808	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23729810	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817490	PRJNA941052	PM-, replicate1	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR30340056	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340060	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340062	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR35768328	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768331	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768335	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768338	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768343	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768349	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768358	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768361	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768364	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768373	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768378	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768380	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768384	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768385	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768389	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768391	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768395	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768398	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768404	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768409	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768414	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768421	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768424	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768428	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768434	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768436	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768441	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768443	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768444	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768453	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768457	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768481	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768490	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768494	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768506	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768508	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768509	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768510	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+ERR16713928	PRJEB104456	mice injected with LNPs with OVA [1ug of RNA], livers collected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713930	PRJEB104456	mice injected with LNPs with OVA [1ug of RNA], livers collected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713965	PRJEB104456	Mice injected with LNPs (1 ug RNA each) with 3xFLAG-TENT5D (template 10, phi 6.5, VCE, moderna UTRs) and EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713966	PRJEB104456	Mice injected with LNPs (1 ug RNA each) with 3xFLAG-TENT5D (template 10, phi 6.5, VCE, moderna UTRs) and EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713967	PRJEB104456	Mice injected with LNPs (1 ug RNA each) with 3xFLAG-TENT5D (template 10, phi 6.5, VCE, moderna UTRs) and EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver colloected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262956	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262958	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262960	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262961	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262966	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262971	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262975	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262979	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262981	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262991	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263001	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR19939438	PRJNA854974	ONT-Model-U3	liver	RNA-Seq	OXFORD_NANOPORE	Mouse liver cancer transcriptome
+ERR18267949	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR14602129	PRJNA731473	LiverB_WT_ONT	liver tissue	OTHER	OXFORD_NANOPORE	Phospho-RNA sequencing with CircAID-p-seq
+SRR28780713	PRJNA1103776	Adult_liver_rep2	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR28780714	PRJNA1103776	Adult_liver_rep1	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR29006043	PRJNA1110982	Liver_Fasting [DRS]	Liver	OTHER	OXFORD_NANOPORE	Direct RNA sequencing experiment of major tissues from wild-type mice under fasting and fed treatments
+SRR20187062	PRJNA858664	Liver mitochondria, 65 week, bio rep 3	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR20187067	PRJNA858664	Liver mitochondria, 12 week, bio rep 3	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR22764232	PRJNA913005	O4_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR36009604	PRJNA1363157	liver, CNOT1, DMSO, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009609	PRJNA1363157	liver, CNOT1, dTAG 24h, 3	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+DRR480960	PRJDB15934	Li-K5-AHA Cre	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+ERR13885944	PRJEB81685	CapTrap_MpostCap_Liver_GENCODE_pbSII		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886017	PRJEB81685	SMARTerStranded_MpreCap_EmbLiver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886018	PRJEB81685	SMARTerStranded_MpreCap_EmbLiver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR10150485	PRJEB55716	adult_liver_rep1		RNA-Seq	OXFORD_NANOPORE	Direct RNA nanopore sequencing of rRNA from mouse organs and cell lines.
+ERR13697898	PRJEB80123	PolyA+ RNA from erythroblasts from fetal liver, biological replicate 2, WT mouse in fetal age E14.5. For each biological replicate, 2â2.5 ug of murine cap-enriched RNA mixed with 2â5 ug of cap-enriched Arabidopsis thaliana Col-0 RNA (biological replicate 1), 100â150 ng of Saccharomyces cerevisiae oligo(dT)-enriched RNA, and 50 ng of in vitro-transcribed poly(A) standards. Libraries for nanopore DRS were prepared using SQK-RNA002 sequencing kit (ONT) following the manufacturerâs protocol. Sequencing was performed on the R9 flow cell with the MinION (ONT) device controlled by MinKNOW (ONT) software.		RNA-Seq	OXFORD_NANOPORE	Efficient globin production during terminal erythropoiesis depends on theâ¯synergistic action of TENT5C poly(A) polymerase and LARP4/5
+ERR13882505	PRJEB81662	E15_liver_rep1		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR13882525	PRJEB81662	Adult_liver_rep2		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR13885963	PRJEB81685	CapTrap_MpreCap_Liver_GENCODE_ont		FL-cDNA	OXFORD_NANOPORE	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR15975311	PRJEB98416	liver, CNOT1, dTAG 2h, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975312	PRJEB98416	liver, CNOT1, dTAG 2h, 3		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+SRR24578264	PRJNA971991	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	A Long-Read Tissue Level Transcriptome Atlas For Mouse
+SRR23729809	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23729812	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817487	PRJNA941052	PM+,replicate1	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR30340057	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340058	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR33648308	PRJNA1265762	Model organism or animal sample from Mus musculus	Liver	AMPLICON	OXFORD_NANOPORE	Development of AAV-NoSTOP (UGA)
+SRR33648321	PRJNA1265762	Model organism or animal sample from Mus musculus	Liver	AMPLICON	OXFORD_NANOPORE	Development of AAV-NoSTOP (UGA)
+SRR35768325	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768326	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768327	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768340	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768342	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768346	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768354	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768357	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768363	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768368	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768376	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768381	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768390	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768393	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768397	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768401	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768405	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768411	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768417	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768418	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768425	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768430	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768432	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768445	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768446	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768447	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768448	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768449	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768476	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768487	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768489	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768498	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768503	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768507	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768513	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+ERR16713904	PRJEB104456	Mice injected with LNPs (1 ug RNA ) with EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 12h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713907	PRJEB104456	Mice injected with LNPs (1 ug RNA ) with EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713963	PRJEB104456	Mice injected with LNPs (1 ug RNA each) with 3xFLAG-TENT5D (template 10, phi 6.5, VCE, moderna UTRs) and EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 12h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262952	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262965	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262972	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262977	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262978	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262982	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262990	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262992	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262994	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262997	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262998	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR23410383	PRJNA933343	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Mus musculus Raw sequence reads
+SRR23410384	PRJNA933343	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Mus musculus Raw sequence reads
+SRR14602131	PRJNA731473	LiverC_WT_ONT	liver tissue	OTHER	OXFORD_NANOPORE	Phospho-RNA sequencing with CircAID-p-seq
+SRR22764234	PRJNA913005	O2_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR20187066	PRJNA858664	Liver mitochondria, 12 week, bio rep 4	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR28780723	PRJNA1103776	Newborn_liver_rep2	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR28780731	PRJNA1103776	Embryo_liver_rep2	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR29006044	PRJNA1110982	Liver_Fed [DRS]	Liver	OTHER	OXFORD_NANOPORE	Direct RNA sequencing experiment of major tissues from wild-type mice under fasting and fed treatments
+SRR31092720	PRJNA1176520	CMC_adult_liver_treated_rep2	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR31092740	PRJNA1176520	adult_liver_rep1	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR36009598	PRJNA1363157	liver, WT, DRS, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009602	PRJNA1363157	liver, CNOT1, dTAG, DRS, 1	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009603	PRJNA1363157	liver, CNOT1, dTAG, DRS, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009606	PRJNA1363157	liver, CNOT1, DMSO, 3	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009608	PRJNA1363157	liver, WT, dTAG 24h, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009610	PRJNA1363157	liver, CNOT1, dTAG 24h, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR36009612	PRJNA1363157	liver, CNOT1, dTAG 2h, 3	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+SRR8234775	PRJNA506406	Model organism or animal sample from Mus musculus	tumor liver	RNA-Seq	PACBIO_SMRT	mRNA sequence of gene-targeted tumors and normal liver tissue in CBA mouse
+SRR8234776	PRJNA506406	Model organism or animal sample from Mus musculus	Normal liver	RNA-Seq	PACBIO_SMRT	mRNA sequence of gene-targeted tumors and normal liver tissue in CBA mouse
+DRR480963	PRJDB15934	Li-K5 pLKO	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+ERR13885958	PRJEB81685	CapTrap_MpreCap_EmbLiver_GENCODE_pbSII		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13885964	PRJEB81685	CapTrap_MpreCap_Liver_GENCODE_pbSII		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886015	PRJEB81685	SMARTerStranded_MpreCap_EmbLiver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886027	PRJEB81685	SMARTerStranded_MpreCap_Liver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR10150469	PRJEB55716	embryo_liver_rep1		RNA-Seq	OXFORD_NANOPORE	Direct RNA nanopore sequencing of rRNA from mouse organs and cell lines.
+ERR13697897	PRJEB80123	PolyA+ RNA from erythroblasts from fetal liver, biological replicate 2, TENT5C KO mouse in fetal age E14.5. For each biological replicate, 2â2.5 ug of murine cap-enriched RNA mixed with 2â5 ug of cap-enriched Arabidopsis thaliana Col-0 RNA (biological replicate 2, technical replicate 1), 100â150 ng of Saccharomyces cerevisiae oligo(dT)-enriched RNA, and 50 ng of in vitro-transcribed poly(A) standards. Libraries for nanopore DRS were prepared using SQK-RNA002 sequencing kit (ONT) following the manufacturerâs protocol. Sequencing was performed on the R9 flow cell with the MinION (ONT) device controlled by MinKNOW (ONT) software.		RNA-Seq	OXFORD_NANOPORE	Efficient globin production during terminal erythropoiesis depends on theâ¯synergistic action of TENT5C poly(A) polymerase and LARP4/5
+ERR15975316	PRJEB98416	liver, CNOT1, DMSO, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975318	PRJEB98416	liver, CNOT1, DMSO, 3		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975322	PRJEB98416	liver, WT, DRS, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975326	PRJEB98416	liver, CNOT1, dTAG, DRS, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975327	PRJEB98416	liver, CNOT1, dTAG, DRS, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+SRR23729807	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23729814	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817486	PRJNA941052	PM+, replicate2	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817488	PRJNA941052	PM-, replicate3	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR30340053	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340054	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340059	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR33648309	PRJNA1265762	Model organism or animal sample from Mus musculus	Liver	AMPLICON	OXFORD_NANOPORE	Development of AAV-NoSTOP (UGA)
+SRR33648310	PRJNA1265762	Model organism or animal sample from Mus musculus	Liver	AMPLICON	OXFORD_NANOPORE	Development of AAV-NoSTOP (UGA)
+SRR33648320	PRJNA1265762	Model organism or animal sample from Mus musculus	Liver	AMPLICON	OXFORD_NANOPORE	Development of AAV-NoSTOP (UGA)
+SRR35768324	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768330	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768339	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768341	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768344	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768348	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768359	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768369	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768371	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768374	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768386	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768392	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768394	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768399	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768400	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768402	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768403	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768406	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768408	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768413	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768416	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768422	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768427	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768437	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768438	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768450	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768452	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768454	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768456	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768465	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768470	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768471	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768475	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768479	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768480	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768482	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768484	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768485	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768486	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768491	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768495	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768497	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768505	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768511	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+ERR16713903	PRJEB104456	Mice injected with LNPs (1 ug RNA ) with EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 12h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713905	PRJEB104456	Mice injected with LNPs (1 ug RNA ) with EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713908	PRJEB104456	Mice injected with LNPs (1 ug RNA ) with EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713939	PRJEB104456	mice injected with LNPs with TENT5D_WT and OVA [1ug of RNA each], livers collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713942	PRJEB104456	mice injected with LNPs with TENT5D_WT and OVA [1ug of RNA each], livers collected after 6h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713964	PRJEB104456	Mice injected with LNPs (1 ug RNA each) with 3xFLAG-TENT5D (template 10, phi 6.5, VCE, moderna UTRs) and EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 12h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262959	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262970	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262976	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262983	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262984	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262986	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262996	PRJEB104456	Mus musculus, liver, LNP TENT5D_dINT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263000	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263002	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263005	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR19939440	PRJNA854974	ONT-Model-U1	liver	RNA-Seq	OXFORD_NANOPORE	Mouse liver cancer transcriptome
+DRR454418	PRJDB15576	Liver_WT		RNA-Seq	OXFORD_NANOPORE	Direct sequence of snRNA
+SRR23410380	PRJNA933343	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Mus musculus Raw sequence reads
+SRR5189682	PRJNA362590	mmLiverPacbioPost	Liver	ncRNA-Seq	PACBIO_SMRT	High-throughput manual-quality annotation of full-length long noncoding RNAs with Capture Long-Read Sequencing (CLS)
+SRR14602127	PRJNA731473	LiverA_WT_ONT	liver tissue	OTHER	OXFORD_NANOPORE	Phospho-RNA sequencing with CircAID-p-seq
+SRR14602132	PRJNA731473	LiverC_WT_ONT	liver tissue	OTHER	OXFORD_NANOPORE	Phospho-RNA sequencing with CircAID-p-seq
+SRR28780712	PRJNA1103776	Adult_liver_rep3	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR28780732	PRJNA1103776	Embryo_liver_rep1	Liver	OTHER	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+SRR31092743	PRJNA1176520	E15.5_liver_embryo_rep2	Liver	RNA-Seq	OXFORD_NANOPORE	cDNA sequencing of rRNA from mouse tissues and human matched normal-tumor samples.
+SRR20187069	PRJNA858664	Liver mitochondria, 12 week, bio rep 1	Liver	RNA-Seq	OXFORD_NANOPORE	Effect of aging on mitochondrial gene expression using C57BL/6N liver mitochondria
+SRR22764230	PRJNA913005	Y2_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR22764231	PRJNA913005	Y1_liver_LongRead_RNA	liver	RNA-Seq	OXFORD_NANOPORE	Gene body DNA hydroxymethylation restricts magnitude of transcriptional changes during aging [direct RNA-seq]
+SRR38356062	PRJNA1429073	Model organism or animal sample from Normal liver of a mouse	liver	RNA-Seq	OXFORD_NANOPORE	Nudt21 knockdown induces transcriptomic reprogramming in mouse hepatocytes
+SRR36009605	PRJNA1363157	liver, CNOT1, DMSO, 2	liver	RNA-Seq	OXFORD_NANOPORE	Degron models: a toolbox for rapid in vivo depletion of essential proteins regulating mRNA metabolism
+DRR480961	PRJDB15934	Li-K5-AHA SC1	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+DRR480965	PRJDB15934	Li-K5 SC1	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+DRR480966	PRJDB15934	Li-K5 SC2	Liver	OTHER	PACBIO_SMRT	Global changes in open reading frame dominance of RNA during cancer initiation and progression
+ERR13885938	PRJEB81685	CapTrap_MpostCap_EmbLiver_GENCODE_pbSII		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886016	PRJEB81685	SMARTerStranded_MpreCap_EmbLiver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR13886029	PRJEB81685	SMARTerStranded_MpreCap_Liver_GENCODE_illumina		FL-cDNA	PACBIO_SMRT	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR10150478	PRJEB55716	newborn_liver_rep2		RNA-Seq	OXFORD_NANOPORE	Direct RNA nanopore sequencing of rRNA from mouse organs and cell lines.
+ERR13882509	PRJEB81662	E15_liver_rep2		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR13882517	PRJEB81662	Newborn_liver_rep2		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR13882529	PRJEB81662	Adult_liver_rep3		RNA-Seq	OXFORD_NANOPORE	Epitranscriptomic rRNA fingerprinting reveals tissue-of-origin and tumor-specific signatures
+ERR13885943	PRJEB81685	CapTrap_MpostCap_Liver_GENCODE_ont		FL-cDNA	OXFORD_NANOPORE	Identification of tens of thousands of novel gene loci in the human and mouse genomes through targeted full-length long-read RNA sequencing
+ERR15975314	PRJEB98416	liver, CNOT1, dTAG 24h, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975315	PRJEB98416	liver, CNOT1, dTAG 24h, 3		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975317	PRJEB98416	liver, CNOT1, DMSO, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975319	PRJEB98416	liver, WT, dTAG 24h, 1		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975320	PRJEB98416	liver, WT, dTAG 24h, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975321	PRJEB98416	liver, WT, dTAG 24h, 3		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+ERR15975323	PRJEB98416	liver, WT, DRS, 2		RNA-Seq	OXFORD_NANOPORE	Impact of depletion of essential proteins regulating mRNA metabolism
+SRR35768332	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768334	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768336	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768337	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768347	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768350	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768356	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768360	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768362	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768365	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768367	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768372	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768375	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768377	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768383	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768387	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768388	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768396	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768412	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768431	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768439	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768440	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768455	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768461	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768463	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768464	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768466	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768467	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768472	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768473	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768477	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768483	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768492	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768493	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768496	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768500	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR35768514	PRJNA1344263	Model organism or animal sample from Mus musculus	Liver	RNA-Seq	OXFORD_NANOPORE	Bulk RNA-seq analysis of mouse liver to study the effect of LPS and ATG5 deletion in macrophage
+SRR23729811	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23729813	PRJNA941971	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR23817484	PRJNA941052	NudC-	liver	RNA-Seq	OXFORD_NANOPORE	CoA tagSeq
+SRR30340051	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340052	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR30340061	PRJNA1151033		Liver	FL-cDNA	OXFORD_NANOPORE	Circadian Isoform Landscape of Mouse Livers
+SRR38356064	PRJNA1429073	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Nudt21 knockdown induces transcriptomic reprogramming in mouse hepatocytes
+ERR18262951	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262953	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262957	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262962	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262963	PRJEB104456	Mus musculus, liver, LNP OVA only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262967	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262973	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262974	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + OVA, 6h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262980	PRJEB104456	Mus musculus, liver, LNP TENT5D_minC + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262985	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18262987	PRJEB104456	Mus musculus, liver, LNP TENT5D_WT + EPO, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 3		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263004	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR18263006	PRJEB104456	Mus musculus, liver, LNP EPO only, 12h, ONT cDNA, SQK-PCB114-24, biological replicate 4		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR19939441	PRJNA854974	ONT-Model-M3	liver	RNA-Seq	OXFORD_NANOPORE	Mouse liver cancer transcriptome
+SRR19939442	PRJNA854974	ONT-Model-M2	liver	RNA-Seq	OXFORD_NANOPORE	Mouse liver cancer transcriptome
+SRR19939443	PRJNA854974	ONT-Model-M1	liver	RNA-Seq	OXFORD_NANOPORE	Mouse liver cancer transcriptome
+ERR16713906	PRJEB104456	Mice injected with LNPs (1 ug RNA ) with EPO4 (template 19, phi 6.5, VCE, globin UTRs, pentamer). Liver collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713927	PRJEB104456	mice injected with LNPs with TENT5A (catalytic mutant) and OVA [1ug of RNA each], livers collected after 24h, WT1		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713929	PRJEB104456	mice injected with LNPs with TENT5A (catalytic mutant) and OVA [1ug of RNA each], livers collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+ERR16713941	PRJEB104456	mice injected with LNPs with TENT5D_WT and OVA [1ug of RNA each], livers collected after 24h, nanopore cDNA sequencing (SQK-PCB114-24), biological replicate 2		RNA-Seq	OXFORD_NANOPORE	Universal mechanism of endogenous and therapeutic mRNAs stabilization by TENT5-FNDC3 polyadenylating complex
+SRR23410381	PRJNA933343	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Mus musculus Raw sequence reads
+SRR23410385	PRJNA933343	Model organism or animal sample from Mus musculus	liver	RNA-Seq	OXFORD_NANOPORE	Mus musculus Raw sequence reads

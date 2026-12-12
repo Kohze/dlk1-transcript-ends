@@ -1,0 +1,123 @@
+reference_C	island	depth	methylation	plus_depth	minus_depth	biosample	bigbed	url	tissue	age	flagged	reads	C
+109459771.0	True	18.0	16.444444	8.0	10.0	ENCBS974GPH	ENCFF943NIT	https://encode-public.s3.amazonaws.com/2022/01/08/6129e146-5657-4557-85b3-5750289b6a6c/ENCFF943NIT.bigBed	forebrain	12.5	False	57.0	4.0
+109459771.0	True	18.0	16.444444	8.0	10.0	ENCBS617DPG	ENCFF985PTM	https://encode-public.s3.amazonaws.com/2022/01/08/e1e9966b-016d-417f-98b3-cfaa0d096708/ENCFF985PTM.bigBed	forebrain	12.5	False	43.0	5.0
+109459771.0	True	16.0	6.0	8.0	8.0	ENCBS915SZN	ENCFF275DMA	https://encode-public.s3.amazonaws.com/2022/01/01/abce1f8d-ab25-404a-b4ba-68cb08b90d44/ENCFF275DMA.bigBed	stomach	15.5	False	266.0	32.0
+109459771.0	True	22.0	4.5	11.0	11.0	ENCBS355TAQ	ENCFF884SWK	https://encode-public.s3.amazonaws.com/2022/01/01/e66e6f42-69b8-4d17-aa3e-b6b35b8c6923/ENCFF884SWK.bigBed	stomach	15.5	False	275.0	39.0
+109459771.0	True	26.0	26.692308	4.0	22.0	ENCBS811RMD	ENCFF421EUY	https://encode-public.s3.amazonaws.com/2022/01/05/5b04a7c1-5f96-48a2-8db2-f2810dc8b7dc/ENCFF421EUY.bigBed	forebrain	15.5	False	16.0	3.0
+109459771.0	True	28.0	21.392857	13.0	15.0	ENCBS841GER	ENCFF225OOJ	https://encode-public.s3.amazonaws.com/2022/01/05/556c1ec2-3ed6-49f1-b57e-d91d5d2b0995/ENCFF225OOJ.bigBed	forebrain	15.5	False	15.0	1.0
+109459771.0	True	18.0	27.777778	10.0	8.0	ENCBS467HSM	ENCFF374LFA	https://encode-public.s3.amazonaws.com/2022/01/01/e7a8810b-ca13-47f3-a46a-985da58477fb/ENCFF374LFA.bigBed	lung	15.5	False	271.0	26.0
+109459771.0	True	23.0	17.173913	10.0	13.0	ENCBS217WPC	ENCFF270JCG	https://encode-public.s3.amazonaws.com/2022/01/01/84871245-a1b8-4733-9093-043e071d3d32/ENCFF270JCG.bigBed	lung	15.5	False	241.0	30.0
+109459771.0	True	16.0	31.0	10.0	6.0	ENCBS746POP	ENCFF138BGH	https://encode-public.s3.amazonaws.com/2022/01/05/8ff8aa0f-32b7-430f-b676-b9d055ff402a/ENCFF138BGH.bigBed	liver	11.5	False	414.0	45.0
+109459771.0	True	20.0	14.65	7.0	13.0	ENCBS522YOW	ENCFF521RZU	https://encode-public.s3.amazonaws.com/2022/01/05/c7e8f469-a850-4591-93a3-f0843293a95c/ENCFF521RZU.bigBed	liver	11.5	False	396.0	39.0
+109459771.0	True	22.0	13.272727	12.0	10.0	ENCBS436LSH	ENCFF675BDZ	https://encode-public.s3.amazonaws.com/2022/01/01/5a1c59b0-8a9a-4d11-9f20-0eee32805416/ENCFF675BDZ.bigBed	hindbrain	16.5	False	36.0	3.0
+109459771.0	True	16.0	6.0	8.0	8.0	ENCBS281ZLI	ENCFF655QGG	https://encode-public.s3.amazonaws.com/2022/01/01/22824b53-dbbe-438f-9cf3-7e1a38cf732c/ENCFF655QGG.bigBed	hindbrain	16.5	False	19.0	0.0
+109459771.0	True	19.0	0.0	7.0	12.0	ENCBS955JPC	ENCFF771FKE	https://encode-public.s3.amazonaws.com/2022/01/04/f8b6bf87-6f6f-466e-94b3-47cd67c27b4a/ENCFF771FKE.bigBed	heart	16.5	False	88.0	10.0
+109459771.0	True	12.0	0.0	7.0	5.0	ENCBS217XWR	ENCFF977YMV	https://encode-public.s3.amazonaws.com/2022/01/04/39bf3656-e7a9-4141-97f4-eb6d7a80332d/ENCFF977YMV.bigBed	heart	16.5	False	86.0	13.0
+109459771.0	True	17.0	5.8235294	6.0	11.0	ENCBS228OBS	ENCFF829JVI	https://encode-public.s3.amazonaws.com/2022/01/01/653dc9fb-a554-4675-bf08-cece1c40723b/ENCFF829JVI.bigBed	midbrain	11.5	False	38.0	7.0
+109459771.0	True	16.0	6.0	8.0	8.0	ENCBS802FTI	ENCFF068NEG	https://encode-public.s3.amazonaws.com/2022/01/01/b1e05b10-cc52-47bb-8ed9-4633246c3bb8/ENCFF068NEG.bigBed	midbrain	11.5	False	41.0	4.0
+109459771.0	True	16.0	37.0625	7.0	9.0	ENCBS236CDJ	ENCFF158PLH	https://encode-public.s3.amazonaws.com/2022/01/01/efcd3ed8-9afa-40cd-a285-2cd43a832d4b/ENCFF158PLH.bigBed	liver	16.5	True	530.0	73.0
+109459771.0	True	25.0	27.88	16.0	9.0	ENCBS279BWR	ENCFF321UJA	https://encode-public.s3.amazonaws.com/2022/01/01/54e7db4b-03da-47d6-b875-7dc36216c56f/ENCFF321UJA.bigBed	liver	16.5	True	497.0	75.0
+109459771.0	True	8.0	12.5	5.0	3.0	ENCBS273RVL	ENCFF007WMU	https://encode-public.s3.amazonaws.com/2022/01/04/05f152ee-0b65-440e-8d98-1340e26d0ce2/ENCFF007WMU.bigBed	forebrain	13.5	False	38.0	3.0
+109459771.0	True	15.0	13.0	9.0	6.0	ENCBS793ZRY	ENCFF118ZQV	https://encode-public.s3.amazonaws.com/2022/01/04/97113213-9aa5-4d6b-bfce-5520c0a8261e/ENCFF118ZQV.bigBed	forebrain	13.5	False	29.0	1.0
+109459771.0	True	24.0	4.125	9.0	15.0	ENCBS405OOH	ENCFF196HCB	https://encode-public.s3.amazonaws.com/2022/01/04/d8ce9eb5-3f22-4302-91d8-25513615abd0/ENCFF196HCB.bigBed	neural tube	12.5	False	21.0	2.0
+109459771.0	True	19.0	20.947368	10.0	9.0	ENCBS254TSW	ENCFF029CVF	https://encode-public.s3.amazonaws.com/2022/01/04/5f04672c-a477-4a5e-b3f7-0525cd934f10/ENCFF029CVF.bigBed	neural tube	12.5	False	42.0	5.0
+109459771.0	True	14.0	0.0	8.0	6.0	ENCBS490ZWZ	ENCFF209ADF	https://encode-public.s3.amazonaws.com/2022/01/08/fb0882f3-1e0e-4134-a02d-428bf1c886b7/ENCFF209ADF.bigBed	heart	13.5	False	64.0	7.0
+109459771.0	True	25.0	3.84	9.0	16.0	ENCBS814PLT	ENCFF823DMH	https://encode-public.s3.amazonaws.com/2022/01/08/98414d3d-ce04-4282-8938-a658351c1bf9/ENCFF823DMH.bigBed	heart	13.5	False	48.0	7.0
+109459771.0	True	16.0	6.0	6.0	10.0	ENCBS190ETJ	ENCFF371AJK	https://encode-public.s3.amazonaws.com/2022/01/08/f5789e67-8632-4ddb-b0ef-da63b2284c38/ENCFF371AJK.bigBed	midbrain	15.5	False	28.0	3.0
+109459771.0	True	18.0	10.888889	7.0	11.0	ENCBS381PEJ	ENCFF214DAK	https://encode-public.s3.amazonaws.com/2022/01/08/cfd27cba-3e12-4696-a376-ee49f0cef84d/ENCFF214DAK.bigBed	midbrain	15.5	False	37.0	2.0
+109459771.0	True	18.0	10.944444	11.0	7.0	ENCBS856EWN	ENCFF711NOH	https://encode-public.s3.amazonaws.com/2022/01/08/16c27c6a-78c6-4813-89f5-3c795eae8288/ENCFF711NOH.bigBed	intestine	16.5	False	204.0	22.0
+109459771.0	True	17.0	28.941176	5.0	12.0	ENCBS072GMU	ENCFF292GRN	https://encode-public.s3.amazonaws.com/2022/01/08/b93a2a52-cf08-43b9-9b18-0ca04f3fe1af/ENCFF292GRN.bigBed	intestine	16.5	False	160.0	21.0
+109459771.0	True	18.0	16.444444	10.0	8.0	ENCBS958AHU	ENCFF085LSJ	https://encode-public.s3.amazonaws.com/2022/01/08/e4b15aab-4e01-4767-ae93-ca0f02017f43/ENCFF085LSJ.bigBed	hindbrain	15.5	False	22.0	3.0
+109459771.0	True	12.0	33.0	5.0	7.0	ENCBS948UKU	ENCFF750RIB	https://encode-public.s3.amazonaws.com/2022/01/08/2a0d1285-d774-4f46-819f-415cffd2735a/ENCFF750RIB.bigBed	hindbrain	15.5	False	22.0	5.0
+109459771.0	True	24.0	7.9166667	11.0	13.0	ENCBS731DGJ	ENCFF482GTI	https://encode-public.s3.amazonaws.com/2022/01/08/ed448ed1-a798-4573-a1e9-f34971299c7b/ENCFF482GTI.bigBed	limb	12.5	False	34.0	2.0
+109459771.0	True	19.0	25.894737	5.0	14.0	ENCBS313XRY	ENCFF528TOR	https://encode-public.s3.amazonaws.com/2022/01/08/d9daf24c-80e1-499b-8593-16ab7baeba27/ENCFF528TOR.bigBed	limb	12.5	False	31.0	3.0
+109459771.0	True	24.0	12.458333	13.0	11.0	ENCBS452TDN	ENCFF282VJI	https://encode-public.s3.amazonaws.com/2022/01/07/c6f520d9-6344-430f-ad37-25f194730c22/ENCFF282VJI.bigBed	heart	12.5	False	32.0	2.0
+109459771.0	True	19.0	26.105263	5.0	14.0	ENCBS004ZLN	ENCFF753VAG	https://encode-public.s3.amazonaws.com/2022/01/07/b83f0a85-d987-40c7-8589-31873595d8f2/ENCFF753VAG.bigBed	heart	12.5	False	21.0	1.0
+109459771.0	True	26.0	7.5	13.0	13.0	ENCBS595EMK	ENCFF565MFP	https://encode-public.s3.amazonaws.com/2022/01/07/3bc00a70-0859-4f3b-9216-1e0b8b6d4381/ENCFF565MFP.bigBed	heart	15.5	False	66.0	0.0
+109459771.0	True	28.0	24.5	10.0	18.0	ENCBS909LOF	ENCFF893EKN	https://encode-public.s3.amazonaws.com/2022/01/07/87f04d02-bf84-4202-9d20-a976986d279a/ENCFF893EKN.bigBed	heart	15.5	False	106.0	14.0
+109459771.0	True	9.0	0.0	4.0	5.0	ENCBS745VOM	ENCFF168IYB	https://encode-public.s3.amazonaws.com/2022/01/07/cf65f54a-5a8a-43a5-864c-b87b5bfc378f/ENCFF168IYB.bigBed	forebrain	11.5	False	45.0	6.0
+109459771.0	True	22.0	8.8636364	9.0	13.0	ENCBS720JOH	ENCFF923HUC	https://encode-public.s3.amazonaws.com/2022/01/07/2e9cfae2-d29c-4c73-baca-51e6091f1f83/ENCFF923HUC.bigBed	forebrain	11.5	False	67.0	4.0
+109459771.0	True	26.0	26.461538	9.0	17.0	ENCBS734ENZ	ENCFF195UXT	https://encode-public.s3.amazonaws.com/2022/01/07/908d4363-4cfa-4b78-948c-5bbd4c02549c/ENCFF195UXT.bigBed	liver	15.5	True	441.0	61.0
+109459771.0	True	24.0	20.208333	7.0	17.0	ENCBS966PAM	ENCFF438NOF	https://encode-public.s3.amazonaws.com/2022/01/07/1d73671d-4275-429f-9bac-e732df6d3290/ENCFF438NOF.bigBed	liver	15.5	True	517.0	62.0
+109459771.0	True	21.0	4.5714286	9.0	12.0	ENCBS626UIA	ENCFF070DAP	https://encode-public.s3.amazonaws.com/2022/01/07/a8546fba-4947-4c92-9143-9f389d3bed79/ENCFF070DAP.bigBed	hindbrain	10.5	False	26.0	1.0
+109459771.0	True	27.0	14.407407	10.0	17.0	ENCBS723QMZ	ENCFF572OII	https://encode-public.s3.amazonaws.com/2022/01/07/6f2509d3-4f76-43a8-a4d4-b6394af32051/ENCFF572OII.bigBed	hindbrain	10.5	False	37.0	5.0
+109459771.0	True	17.0	5.6470588	9.0	8.0	ENCBS236ISK	ENCFF050WKB	https://encode-public.s3.amazonaws.com/2022/01/07/442e1508-b891-4097-a819-a6aa0eb9742f/ENCFF050WKB.bigBed	liver	12.5	True	439.0	49.0
+109459771.0	True	17.0	5.8823529	5.0	12.0	ENCBS479VPX	ENCFF559MGJ	https://encode-public.s3.amazonaws.com/2022/01/07/9a5f0812-6247-4100-813b-0d0a62741598/ENCFF559MGJ.bigBed	liver	12.5	True	374.0	32.0
+109459771.0	True	20.0	19.6	8.0	12.0	ENCBS844FSC	ENCFF213NIW	https://encode-public.s3.amazonaws.com/2022/01/10/56416637-9160-41aa-97b9-ed0bb7fd23e4/ENCFF213NIW.bigBed	limb	10.5	False	65.0	8.0
+109459771.0	True	19.0	20.842105	5.0	14.0	ENCBS892NXC	ENCFF278ATX	https://encode-public.s3.amazonaws.com/2022/01/10/634499a1-0dd1-49f7-8e85-9906f8ca6c60/ENCFF278ATX.bigBed	limb	10.5	False	44.0	2.0
+109459771.0	True	17.0	11.470588	9.0	8.0	ENCBS199NDR	ENCFF987VNF	https://encode-public.s3.amazonaws.com/2022/01/10/8371a5f3-c037-4fc2-8661-f2b89260a5b9/ENCFF987VNF.bigBed	hindbrain	11.5	False	32.0	2.0
+109459771.0	True	14.0	0.0	4.0	10.0	ENCBS976DPO	ENCFF738XZH	https://encode-public.s3.amazonaws.com/2022/01/10/19786e57-e208-46ab-83b1-fd8e2ed70c7e/ENCFF738XZH.bigBed	hindbrain	11.5	False	43.0	4.0
+109459771.0	True	21.0	32.666667	7.0	14.0	ENCBS519MUD	ENCFF623TQB	https://encode-public.s3.amazonaws.com/2022/01/17/08245ca1-7370-4cc8-a418-9daa7127cab1/ENCFF623TQB.bigBed	kidney	16.5	False	30.0	4.0
+109459771.0	True	13.0	0.0	7.0	6.0	ENCBS529OHA	ENCFF954PWD	https://encode-public.s3.amazonaws.com/2022/01/17/140da3cd-ce56-48ad-a544-e1391b493539/ENCFF954PWD.bigBed	kidney	16.5	False	44.0	6.0
+109459771.0	True	12.0	16.0	6.0	6.0	ENCBS156DHU	ENCFF119QDD	https://encode-public.s3.amazonaws.com/2022/01/17/f50a6aee-f14b-4b83-a413-19549cbf6496/ENCFF119QDD.bigBed	forebrain	16.5	False	11.0	4.0
+109459771.0	True	15.0	6.4	7.0	8.0	ENCBS512LKA	ENCFF817XDU	https://encode-public.s3.amazonaws.com/2022/01/17/8de42ea5-a3df-4fac-a4d5-a20b732497df/ENCFF817XDU.bigBed	forebrain	16.5	False	2.0	0.0
+109459771.0	True	13.0	7.6923077	3.0	10.0	ENCBS944KEZ	ENCFF048QRA	https://encode-public.s3.amazonaws.com/2022/01/10/bd2c8a83-a2f2-41a5-b88d-80e3548dd115/ENCFF048QRA.bigBed	neural tube	15.5	False	46.0	5.0
+109459771.0	True	16.0	0.0	7.0	9.0	ENCBS206NRE	ENCFF228KZY	https://encode-public.s3.amazonaws.com/2022/01/10/bd8aeede-526d-4d2e-a33e-312bed59698a/ENCFF228KZY.bigBed	neural tube	15.5	False	42.0	2.0
+109459771.0	True	9.0	22.222222	5.0	4.0	ENCBS377RBN	ENCFF393MKB	https://encode-public.s3.amazonaws.com/2022/01/10/188cab26-281e-4466-a5af-83316730b0ef/ENCFF393MKB.bigBed	lung	16.5	False	352.0	42.0
+109459771.0	True	20.0	9.6	8.0	12.0	ENCBS833ZFI	ENCFF930MAZ	https://encode-public.s3.amazonaws.com/2022/01/10/189bed3d-f82b-4d2a-9703-45a5acc2fde5/ENCFF930MAZ.bigBed	lung	16.5	False	308.0	31.0
+109459771.0	True	15.0	12.733333	2.0	13.0	ENCBS764ZZN	ENCFF787DLC	https://encode-public.s3.amazonaws.com/2022/01/10/7ccfb11d-5a82-4ad6-b680-6233fa156747/ENCFF787DLC.bigBed	embryonic facial prominence	13.5	False	66.0	11.0
+109459771.0	True	23.0	17.086957	14.0	9.0	ENCBS847MIW	ENCFF924NGA	https://encode-public.s3.amazonaws.com/2022/01/10/c7aa16e8-2495-4634-8b3a-448a3f1625cb/ENCFF924NGA.bigBed	embryonic facial prominence	13.5	False	36.0	5.0
+109459771.0	True	17.0	17.294118	9.0	8.0	ENCBS406RIE	ENCFF126ZOB	https://encode-public.s3.amazonaws.com/2022/01/10/5c1bea0e-76ad-42cc-a691-8e5be8ca46dc/ENCFF126ZOB.bigBed	hindbrain	12.5	False	33.0	4.0
+109459771.0	True	16.0	0.0	8.0	8.0	ENCBS022IBY	ENCFF294SCQ	https://encode-public.s3.amazonaws.com/2022/01/10/fbbbcfde-9157-4758-bdbd-abdbc35fec94/ENCFF294SCQ.bigBed	hindbrain	12.5	False	34.0	1.0
+109459771.0	True	19.0	15.684211	5.0	14.0	ENCBS402TUS	ENCFF369XBQ	https://encode-public.s3.amazonaws.com/2022/01/09/fbe94dd3-5d93-48ff-920e-3293dfbdea12/ENCFF369XBQ.bigBed	neural tube	11.5	False	31.0	2.0
+109459771.0	True	19.0	10.473684	9.0	10.0	ENCBS183YVD	ENCFF311BIB	https://encode-public.s3.amazonaws.com/2022/01/09/37b9a4c1-ca21-40b2-8894-56e51239f6e8/ENCFF311BIB.bigBed	neural tube	11.5	False	32.0	3.0
+109459771.0	True	18.0	5.0	3.0	15.0	ENCBS047UII	ENCFF520YSY	https://encode-public.s3.amazonaws.com/2022/01/09/f3511ba3-20c8-4c80-8a0e-009d8ad4de72/ENCFF520YSY.bigBed	embryonic facial prominence	12.5	False	86.0	8.0
+109459771.0	True	21.0	0.0	6.0	15.0	ENCBS399GYO	ENCFF377UWR	https://encode-public.s3.amazonaws.com/2022/01/09/7ce19abb-63e0-4802-9fc3-e3a3915981d2/ENCFF377UWR.bigBed	embryonic facial prominence	12.5	False	115.0	13.0
+109459771.0	True	11.0	8.7272727	5.0	6.0	ENCBS225RIF	ENCFF564FNE	https://encode-public.s3.amazonaws.com/2022/01/09/7efd7f80-6bac-47f9-ad2b-fd1b5dde27ea/ENCFF564FNE.bigBed	heart	11.5	True	41.0	3.0
+109459771.0	True	16.0	0.0	9.0	7.0	ENCBS046IMM	ENCFF075CPL	https://encode-public.s3.amazonaws.com/2022/01/09/0df62adc-37f7-4aec-9e76-0816c7b31ae2/ENCFF075CPL.bigBed	heart	11.5	True	24.0	1.0
+109459771.0	True	18.0	27.777778	8.0	10.0	ENCBS309WCU	ENCFF430LBF	https://encode-public.s3.amazonaws.com/2022/01/09/518c1926-c398-4874-a414-0858573c4e2a/ENCFF430LBF.bigBed	midbrain	12.5	False	29.0	4.0
+109459771.0	True	15.0	12.933333	7.0	8.0	ENCBS280TPA	ENCFF216FMR	https://encode-public.s3.amazonaws.com/2022/01/09/4152e091-cc86-489e-8223-49830ac0c916/ENCFF216FMR.bigBed	midbrain	12.5	False	31.0	5.0
+109459771.0	True	19.0	10.421053	8.0	11.0	ENCBS956BQY	ENCFF170BIM	https://encode-public.s3.amazonaws.com/2022/01/09/f0e3ff9a-816d-4316-8172-585b367faafb/ENCFF170BIM.bigBed	neural tube	13.5	False	28.0	6.0
+109459771.0	True	24.0	3.7916667	13.0	11.0	ENCBS549OYR	ENCFF085BFQ	https://encode-public.s3.amazonaws.com/2022/01/09/e45b106a-f3e6-4c3a-ab09-d34716979ac9/ENCFF085BFQ.bigBed	neural tube	13.5	False	14.0	2.0
+109459771.0	True	14.0	14.285714	5.0	9.0	ENCBS146FGW	ENCFF820QLG	https://encode-public.s3.amazonaws.com/2022/01/09/1a980485-19af-4949-a4c8-fc25d758a5f7/ENCFF820QLG.bigBed	liver	13.5	True	443.0	63.0
+109459771.0	True	18.0	22.0	10.0	8.0	ENCBS373XWZ	ENCFF276HWM	https://encode-public.s3.amazonaws.com/2022/01/09/2cf705fb-4c00-4e7e-87cf-30f737b7aae9/ENCFF276HWM.bigBed	liver	13.5	True	416.0	57.0
+109459771.0	True	21.0	14.0	7.0	14.0	ENCBS735QNY	ENCFF997AMR	https://encode-public.s3.amazonaws.com/2022/01/20/88c5ffe9-2c4c-4c34-afa6-a41c16c8f416/ENCFF997AMR.bigBed	limb	15.5	False	352.0	23.0
+109459771.0	True	13.0	15.076923	6.0	7.0	ENCBS696JKV	ENCFF235PUX	https://encode-public.s3.amazonaws.com/2022/01/20/7386eba8-09c5-4b1e-b359-f25d3b39b904/ENCFF235PUX.bigBed	limb	15.5	False	255.0	28.0
+109459771.0	True	22.0	31.590909	9.0	13.0	ENCBS176PGP	ENCFF105YXX	https://encode-public.s3.amazonaws.com/2022/01/19/94998653-75c8-45d5-a122-3f96ab35139c/ENCFF105YXX.bigBed	limb	13.5	False	102.0	15.0
+109459771.0	True	17.0	5.3529412	4.0	13.0	ENCBS896ZED	ENCFF494SXV	https://encode-public.s3.amazonaws.com/2022/01/19/b839c2d3-e7d0-4df3-8374-3d6f4f261535/ENCFF494SXV.bigBed	limb	13.5	False	187.0	23.0
+109459771.0	True	18.0	11.0	9.0	9.0	ENCBS052EWC	ENCFF718SGN	https://encode-public.s3.amazonaws.com/2022/01/19/f2531a8b-f456-4ff4-9204-e64512c9f4e6/ENCFF718SGN.bigBed	hindbrain	13.5	False	34.0	4.0
+109459771.0	True	12.0	24.75	3.0	9.0	ENCBS296PIR	ENCFF276VAW	https://encode-public.s3.amazonaws.com/2022/01/19/a3063324-4e75-484d-b8dc-b8b65d5ca0e2/ENCFF276VAW.bigBed	hindbrain	13.5	False	29.0	4.0
+109459771.0	True	18.0	16.666667	8.0	10.0	ENCBS543BPM	ENCFF456HIJ	https://encode-public.s3.amazonaws.com/2022/01/19/d7ff0856-cbee-4db5-8099-500df3e032c8/ENCFF456HIJ.bigBed	embryonic facial prominence	15.5	False	276.0	30.0
+109459771.0	True	18.0	0.0	8.0	10.0	ENCBS900XQR	ENCFF626QQY	https://encode-public.s3.amazonaws.com/2022/01/19/51dc647f-a3f3-4898-9e78-33d1e800ac60/ENCFF626QQY.bigBed	embryonic facial prominence	15.5	False	249.0	34.0
+109459771.0	True	17.0	11.470588	8.0	9.0	ENCBS491CAX	ENCFF028RJV	https://encode-public.s3.amazonaws.com/2022/01/19/eb478a90-ba8a-4a2f-b165-a5b9e8bab222/ENCFF028RJV.bigBed	midbrain	10.5	False	66.0	8.0
+109459771.0	True	23.0	4.173913	11.0	12.0	ENCBS613YYL	ENCFF748LHI	https://encode-public.s3.amazonaws.com/2022/01/19/59119f91-98f2-42c4-823d-52079b6f12b4/ENCFF748LHI.bigBed	midbrain	10.5	False	65.0	6.0
+109459771.0	True	16.0	12.5	8.0	8.0	ENCBS366XOW	ENCFF892FYP	https://encode-public.s3.amazonaws.com/2022/01/18/e74d5174-d129-4272-8add-c58bdfbf5744/ENCFF892FYP.bigBed	heart	10.5	False	194.0	21.0
+109459771.0	True	19.0	5.2631579	9.0	10.0	ENCBS510GHM	ENCFF164QSW	https://encode-public.s3.amazonaws.com/2022/01/18/0d12d463-fef3-4e2e-bee4-e7d4c9f7ecb4/ENCFF164QSW.bigBed	heart	10.5	False	28.0	3.0
+109459771.0	True	18.0	21.888889	11.0	7.0	ENCBS401LLS	ENCFF907CTI	https://encode-public.s3.amazonaws.com/2022/01/18/2d5c3f14-937e-40dd-a342-f626195f1f26/ENCFF907CTI.bigBed	intestine	15.5	False	161.0	22.0
+109459771.0	True	22.0	22.227273	9.0	13.0	ENCBS836WEU	ENCFF501BTT	https://encode-public.s3.amazonaws.com/2022/01/18/7a52519b-f7ae-4578-b6aa-194e6c3a6c7f/ENCFF501BTT.bigBed	intestine	15.5	False	189.0	23.0
+109459771.0	True	17.0	11.470588	8.0	9.0	ENCBS684MLE	ENCFF817JAG	https://encode-public.s3.amazonaws.com/2022/01/19/27b448d7-bf69-4acc-9b7d-b52fe6fb1302/ENCFF817JAG.bigBed	midbrain	16.5	False	24.0	5.0
+109459771.0	True	16.0	6.0	4.0	12.0	ENCBS463JSE	ENCFF218UCS	https://encode-public.s3.amazonaws.com/2022/01/19/537cdb37-c8a9-4f70-90aa-82f7355177eb/ENCFF218UCS.bigBed	midbrain	16.5	False	14.0	3.0
+109459771.0	True	20.0	4.95	9.0	11.0	ENCBS152ONW	ENCFF773MVO	https://encode-public.s3.amazonaws.com/2022/01/19/b96656d8-8cec-4b68-ba93-ff8313e9f6f2/ENCFF773MVO.bigBed	forebrain	10.5	False	109.0	9.0
+109459771.0	True	26.0	30.0	12.0	14.0	ENCBS790BBA	ENCFF354NSK	https://encode-public.s3.amazonaws.com/2022/01/19/a6349252-3bf4-453b-9ce9-dfb9b432213e/ENCFF354NSK.bigBed	forebrain	10.5	False	127.0	5.0
+109459771.0	True	9.0	44.0	3.0	6.0	ENCBS899UOK	ENCFF825MCA	https://encode-public.s3.amazonaws.com/2022/01/18/7a188762-c3ac-4680-87ff-463f40c47830/ENCFF825MCA.bigBed	kidney	15.5	False	35.0	3.0
+109459771.0	True	13.0	7.6153846	3.0	10.0	ENCBS924ZKF	ENCFF517JQP	https://encode-public.s3.amazonaws.com/2022/01/18/eb8ac715-2475-4c58-8df8-8d1898fbc071/ENCFF517JQP.bigBed	kidney	15.5	False	79.0	8.0
+109459771.0	True	14.0	21.428571	6.0	8.0	ENCBS066IEL	ENCFF904CVH	https://encode-public.s3.amazonaws.com/2022/01/19/f73efd08-ffa8-47ec-9cbd-5ce095c53f4d/ENCFF904CVH.bigBed	limb	11.5	False	48.0	3.0
+109459771.0	True	13.0	23.076923	8.0	5.0	ENCBS681XPR	ENCFF077BDK	https://encode-public.s3.amazonaws.com/2022/01/19/7748604d-f3fe-40cc-a121-3771a2b08550/ENCFF077BDK.bigBed	limb	11.5	False	46.0	6.0
+109459771.0	True	11.0	26.909091	5.0	6.0	ENCBS141GPQ	ENCFF106EYL	https://encode-public.s3.amazonaws.com/2022/01/19/55edb095-0ad1-4d01-b9ef-406703027f36/ENCFF106EYL.bigBed	embryonic facial prominence	11.5	False	104.0	9.0
+109459771.0	True	12.0	0.0	4.0	8.0	ENCBS468NAL	ENCFF467ADR	https://encode-public.s3.amazonaws.com/2022/01/19/806cd33e-555d-44ad-ac79-693a2b49a85c/ENCFF467ADR.bigBed	embryonic facial prominence	11.5	False	90.0	8.0
+109459771.0	True	22.0	0.0	5.0	17.0	ENCBS185VNZ	ENCFF776JJZ	https://encode-public.s3.amazonaws.com/2022/01/18/6d016c85-fc63-45ce-9f82-e036cb449803/ENCFF776JJZ.bigBed	midbrain	13.5	False	41.0	3.0
+109459771.0	True	24.0	8.25	10.0	14.0	ENCBS725LVX	ENCFF205RGW	https://encode-public.s3.amazonaws.com/2022/01/18/d9aeecb8-903b-4c77-b8c3-0e1720383445/ENCFF205RGW.bigBed	midbrain	13.5	False	50.0	6.0
+109459771.0	True	16.0	6.25	6.0	10.0	ENCBS243DCE	ENCFF943PFQ	https://encode-public.s3.amazonaws.com/2022/01/18/5d7e4431-eb19-49b3-8ecf-8cc6c7ddcb42/ENCFF943PFQ.bigBed	stomach	16.5	False	279.0	31.0
+109459771.0	True	16.0	12.375	6.0	10.0	ENCBS793TEW	ENCFF993XSY	https://encode-public.s3.amazonaws.com/2022/01/18/6b07c2bf-e44a-45c2-b30b-5342a9b2a61f/ENCFF993XSY.bigBed	stomach	16.5	False	134.0	24.0
+109459771.0	True	31.0	6.0	15.0	16.0	ENCBS938XWJ	ENCFF379UED	https://encode-public.s3.amazonaws.com/2022/01/18/97724a57-1121-4d34-9d3a-1023c42168a8/ENCFF379UED.bigBed	embryonic facial prominence	10.5	False	150.0	17.0
+109459771.0	True	20.0	14.8	8.0	12.0	ENCBS199YOQ	ENCFF637RHG	https://encode-public.s3.amazonaws.com/2022/01/18/f3043e2c-1977-452d-b1f4-112e23cd5a62/ENCFF637RHG.bigBed	embryonic facial prominence	10.5	False	152.0	8.0
+109459771.0	True	12.0	16.5	3.0	9.0	ENCBS002AAA	ENCFF011TEM	https://encode-public.s3.amazonaws.com/2022/01/17/3433b369-44d4-4443-8bea-0a281757f9e1/ENCFF011TEM.bigBed	forebrain	14.5	False		
+109459771.0	True	23.0	8.3043478	10.0	13.0	ENCBS014AAA	ENCFF910CVN	https://encode-public.s3.amazonaws.com/2022/01/17/7d75012a-d79d-4710-902d-887596673763/ENCFF910CVN.bigBed	forebrain	14.5	False		
+109459771.0	True	17.0	5.8235294	9.0	8.0	ENCBS004AAA	ENCFF875OGH	https://encode-public.s3.amazonaws.com/2022/01/19/45c79adf-046f-499a-9930-b10a7d0e0ad8/ENCFF875OGH.bigBed	hindbrain	14.5	False		
+109459771.0	True	22.0	4.4545455	7.0	15.0	ENCBS016AAA	ENCFF264DKP	https://encode-public.s3.amazonaws.com/2022/01/19/9972c5d6-f403-4440-a4e4-6dd62b36a96b/ENCFF264DKP.bigBed	hindbrain	14.5	False		
+109459771.0	True	12.0	0.0	5.0	7.0	ENCBS011AAA	ENCFF341NIP	https://encode-public.s3.amazonaws.com/2022/01/01/85c1731d-d31c-4619-bc0c-438f6c7c4f98/ENCFF341NIP.bigBed	limb	14.5	False		
+109459771.0	True	12.0	24.666667	5.0	7.0	ENCBS023AAA	ENCFF555LCJ	https://encode-public.s3.amazonaws.com/2022/01/01/7052db96-6980-405f-b5c7-ec06f6645a9e/ENCFF555LCJ.bigBed	limb	14.5	False		
+109459771.0	True	9.0	0.0	5.0	4.0	ENCBS003AAA	ENCFF635OGP	https://encode-public.s3.amazonaws.com/2022/01/06/55ea0f10-612f-4240-9a0c-dd6073d4ac7b/ENCFF635OGP.bigBed	midbrain	14.5	False		
+109459771.0	True	19.0	4.7894737	6.0	13.0	ENCBS015AAA	ENCFF821YDS	https://encode-public.s3.amazonaws.com/2022/01/06/5fd61be5-39b1-449a-b9c8-39d238f7fc66/ENCFF821YDS.bigBed	midbrain	14.5	False		
+109459771.0	True	12.0	16.666667	7.0	5.0	ENCBS013AAA	ENCFF623USD	https://encode-public.s3.amazonaws.com/2022/01/10/e954a8df-6ea6-40bf-ae0b-4b6907856718/ENCFF623USD.bigBed	neural tube	14.5	False		
+109459771.0	True	14.0	0.0	7.0	7.0	ENCBS025AAA	ENCFF071FRS	https://encode-public.s3.amazonaws.com/2022/01/10/ac91db2e-adad-4cb7-8eae-4a6815dca499/ENCFF071FRS.bigBed	neural tube	14.5	False		
+						ENCBS233QWW			hindbrain	14.5		20.0	3.0
+						ENCBS295MUN			forebrain	14.5		17.0	0.0
+						ENCBS300NIO			limb	14.5		216.0	29.0
+						ENCBS431CVS			neural tube	14.5		11.0	1.0
+						ENCBS471PIU			limb	14.5		167.0	18.0
+						ENCBS567ABO			forebrain	14.5		25.0	4.0
+						ENCBS825LGT			midbrain	14.5		13.0	2.0
+						ENCBS849BXE			midbrain	14.5		15.0	2.0
+						ENCBS883PNF			neural tube	14.5		9.0	0.0
+						ENCBS909QXI			hindbrain	14.5		22.0	3.0

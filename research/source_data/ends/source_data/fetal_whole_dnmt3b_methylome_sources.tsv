@@ -1,0 +1,7 @@
+gsm	condition	rep	url
+GSM3897441	WT	1	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3897nnn/GSM3897441/suppl/GSM3897441_RRBS_WT_1.bigwig
+GSM3897442	WT	2	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3897nnn/GSM3897442/suppl/GSM3897442_RRBS_WT_2.bigwig
+GSM3897443	3bKO	1	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3897nnn/GSM3897443/suppl/GSM3897443_RRBS_3bKO_1.bigwig
+GSM3897444	3bKO	2	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3897nnn/GSM3897444/suppl/GSM3897444_RRBS_3bKO_2.bigwig
+GSM3897445	3bKI	1	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3897nnn/GSM3897445/suppl/GSM3897445_RRBS_3bKI_1.bigwig
+GSM3897446	3bKI	2	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3897nnn/GSM3897446/suppl/GSM3897446_RRBS_3bKI_2.bigwig

@@ -1,0 +1,43 @@
+gsm	group	rep	sex	url	region	pos0	protection
+GSM1471901	WT	1	mixed	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471901/suppl/GSM1471901_RRBS_E8.5_WT-Rep1.igv.gz	Dlk1	109459830	0.178
+GSM1471901	WT	1	mixed	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471901/suppl/GSM1471901_RRBS_E8.5_WT-Rep1.igv.gz	Dlk1	109459843	0.256
+GSM1471901	WT	1	mixed	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471901/suppl/GSM1471901_RRBS_E8.5_WT-Rep1.igv.gz	Dlk1	109459854	0.087
+GSM1471901	WT	1	mixed	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471901/suppl/GSM1471901_RRBS_E8.5_WT-Rep1.igv.gz	Dlk1	109459864	0.105
+GSM1471901	WT	1	mixed	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471901/suppl/GSM1471901_RRBS_E8.5_WT-Rep1.igv.gz	Gtl2	109541296	0.464
+GSM1471901	WT	1	mixed	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471901/suppl/GSM1471901_RRBS_E8.5_WT-Rep1.igv.gz	Gtl2	109541298	0.196
+GSM1471902	WT	2	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471902/suppl/GSM1471902_RRBS_E8.5_WT-Rep2.igv.gz	Dlk1	109459830	0.316
+GSM1471902	WT	2	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471902/suppl/GSM1471902_RRBS_E8.5_WT-Rep2.igv.gz	Dlk1	109459843	0.281
+GSM1471902	WT	2	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471902/suppl/GSM1471902_RRBS_E8.5_WT-Rep2.igv.gz	Dlk1	109459854	0.193
+GSM1471902	WT	2	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471902/suppl/GSM1471902_RRBS_E8.5_WT-Rep2.igv.gz	Dlk1	109459864	0.175
+GSM1471902	WT	2	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471902/suppl/GSM1471902_RRBS_E8.5_WT-Rep2.igv.gz	Gtl2	109541296	0.75
+GSM1471902	WT	2	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471902/suppl/GSM1471902_RRBS_E8.5_WT-Rep2.igv.gz	Gtl2	109541298	0.5
+GSM1471903	WT	3	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471903/suppl/GSM1471903_RRBS_E8.5_WT-Rep3.igv.gz	Dlk1	109459830	0.35
+GSM1471903	WT	3	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471903/suppl/GSM1471903_RRBS_E8.5_WT-Rep3.igv.gz	Dlk1	109459843	0.397
+GSM1471903	WT	3	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471903/suppl/GSM1471903_RRBS_E8.5_WT-Rep3.igv.gz	Dlk1	109459854	0.293
+GSM1471903	WT	3	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471903/suppl/GSM1471903_RRBS_E8.5_WT-Rep3.igv.gz	Dlk1	109459864	0.207
+GSM1471903	WT	3	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471903/suppl/GSM1471903_RRBS_E8.5_WT-Rep3.igv.gz	Gtl2	109541296	
+GSM1471903	WT	3	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471903/suppl/GSM1471903_RRBS_E8.5_WT-Rep3.igv.gz	Gtl2	109541298	
+GSM1471904	3AKO	1	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471904/suppl/GSM1471904_RRBS_E8.5_3AKO-Rep1.igv.gz	Dlk1	109459830	0.385
+GSM1471904	3AKO	1	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471904/suppl/GSM1471904_RRBS_E8.5_3AKO-Rep1.igv.gz	Dlk1	109459843	0.122
+GSM1471904	3AKO	1	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471904/suppl/GSM1471904_RRBS_E8.5_3AKO-Rep1.igv.gz	Dlk1	109459854	0.082
+GSM1471904	3AKO	1	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471904/suppl/GSM1471904_RRBS_E8.5_3AKO-Rep1.igv.gz	Dlk1	109459864	0.122
+GSM1471904	3AKO	1	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471904/suppl/GSM1471904_RRBS_E8.5_3AKO-Rep1.igv.gz	Gtl2	109541296	0.5
+GSM1471904	3AKO	1	male	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471904/suppl/GSM1471904_RRBS_E8.5_3AKO-Rep1.igv.gz	Gtl2	109541298	0.562
+GSM1471905	3AKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471905/suppl/GSM1471905_RRBS_E8.5_3AKO-Rep2.igv.gz	Dlk1	109459830	0.312
+GSM1471905	3AKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471905/suppl/GSM1471905_RRBS_E8.5_3AKO-Rep2.igv.gz	Dlk1	109459843	0.17
+GSM1471905	3AKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471905/suppl/GSM1471905_RRBS_E8.5_3AKO-Rep2.igv.gz	Dlk1	109459854	0.264
+GSM1471905	3AKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471905/suppl/GSM1471905_RRBS_E8.5_3AKO-Rep2.igv.gz	Dlk1	109459864	0.151
+GSM1471905	3AKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471905/suppl/GSM1471905_RRBS_E8.5_3AKO-Rep2.igv.gz	Gtl2	109541296	
+GSM1471905	3AKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471905/suppl/GSM1471905_RRBS_E8.5_3AKO-Rep2.igv.gz	Gtl2	109541298	
+GSM1471906	3BKO	1	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471906/suppl/GSM1471906_RRBS_E8.5_3BKO-Rep1.igv.gz	Dlk1	109459830	0.043
+GSM1471906	3BKO	1	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471906/suppl/GSM1471906_RRBS_E8.5_3BKO-Rep1.igv.gz	Dlk1	109459843	0.036
+GSM1471906	3BKO	1	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471906/suppl/GSM1471906_RRBS_E8.5_3BKO-Rep1.igv.gz	Dlk1	109459854	0.018
+GSM1471906	3BKO	1	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471906/suppl/GSM1471906_RRBS_E8.5_3BKO-Rep1.igv.gz	Dlk1	109459864	0.018
+GSM1471906	3BKO	1	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471906/suppl/GSM1471906_RRBS_E8.5_3BKO-Rep1.igv.gz	Gtl2	109541296	
+GSM1471906	3BKO	1	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471906/suppl/GSM1471906_RRBS_E8.5_3BKO-Rep1.igv.gz	Gtl2	109541298	
+GSM1471907	3BKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471907/suppl/GSM1471907_RRBS_E8.5_3BKO-Rep2.igv.gz	Dlk1	109459830	0.0
+GSM1471907	3BKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471907/suppl/GSM1471907_RRBS_E8.5_3BKO-Rep2.igv.gz	Dlk1	109459843	0.136
+GSM1471907	3BKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471907/suppl/GSM1471907_RRBS_E8.5_3BKO-Rep2.igv.gz	Dlk1	109459854	0.06
+GSM1471907	3BKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471907/suppl/GSM1471907_RRBS_E8.5_3BKO-Rep2.igv.gz	Dlk1	109459864	0.06
+GSM1471907	3BKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471907/suppl/GSM1471907_RRBS_E8.5_3BKO-Rep2.igv.gz	Gtl2	109541296	
+GSM1471907	3BKO	2	female	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1471nnn/GSM1471907/suppl/GSM1471907_RRBS_E8.5_3BKO-Rep2.igv.gz	Gtl2	109541298	

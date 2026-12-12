@@ -1,0 +1,313 @@
+series	file	route	rule	width	first	second	outside
+P7 brain	GSM4800804	C	processed	0	0	2	0
+P7 brain	GSM4800804	C2	processed	0	9	1	2
+P7 brain	GSM4800805	C	processed	0	0	1	0
+P7 brain	GSM4800805	C2	processed	0	1	0	0
+P7 brain	GSM4800806	C	processed	0	0	0	0
+P7 brain	GSM4800806	C2	processed	0	3	1	0
+P7 brain	GSM4800807	C	processed	0	1	0	0
+P7 brain	GSM4800807	C2	processed	0	0	0	0
+P7 brain	GSM4800804	C	processed	5	0	2	0
+P7 brain	GSM4800804	C2	processed	5	9	1	2
+P7 brain	GSM4800805	C	processed	5	0	1	0
+P7 brain	GSM4800805	C2	processed	5	1	0	0
+P7 brain	GSM4800806	C	processed	5	0	0	0
+P7 brain	GSM4800806	C2	processed	5	3	1	0
+P7 brain	GSM4800807	C	processed	5	1	0	0
+P7 brain	GSM4800807	C2	processed	5	0	0	0
+P7 brain	GSM4800804	C	processed	15	0	2	0
+P7 brain	GSM4800804	C2	processed	15	9	1	2
+P7 brain	GSM4800805	C	processed	15	0	1	0
+P7 brain	GSM4800805	C2	processed	15	1	0	0
+P7 brain	GSM4800806	C	processed	15	0	0	0
+P7 brain	GSM4800806	C2	processed	15	3	1	0
+P7 brain	GSM4800807	C	processed	15	1	0	0
+P7 brain	GSM4800807	C2	processed	15	0	0	0
+P7 brain	GSM4800804	C	processed	20	0	2	0
+P7 brain	GSM4800804	C2	processed	20	9	1	2
+P7 brain	GSM4800805	C	processed	20	0	1	0
+P7 brain	GSM4800805	C2	processed	20	1	0	0
+P7 brain	GSM4800806	C	processed	20	0	0	0
+P7 brain	GSM4800806	C2	processed	20	3	1	0
+P7 brain	GSM4800807	C	processed	20	1	0	0
+P7 brain	GSM4800807	C2	processed	20	0	0	0
+P7 brain	GSM4800804	C	processed	25	0	2	0
+P7 brain	GSM4800804	C2	processed	25	9	1	2
+P7 brain	GSM4800805	C	processed	25	0	1	0
+P7 brain	GSM4800805	C2	processed	25	1	0	0
+P7 brain	GSM4800806	C	processed	25	0	0	0
+P7 brain	GSM4800806	C2	processed	25	3	1	0
+P7 brain	GSM4800807	C	processed	25	1	0	0
+P7 brain	GSM4800807	C2	processed	25	0	0	0
+P7 brain	GSM4800804	C	processed	30	0	2	0
+P7 brain	GSM4800804	C2	processed	30	9	1	2
+P7 brain	GSM4800805	C	processed	30	0	1	0
+P7 brain	GSM4800805	C2	processed	30	1	0	0
+P7 brain	GSM4800806	C	processed	30	0	0	0
+P7 brain	GSM4800806	C2	processed	30	3	1	0
+P7 brain	GSM4800807	C	processed	30	1	0	0
+P7 brain	GSM4800807	C2	processed	30	0	0	0
+Embryo brain ONT	ENCFF386VRI	C	strict	0	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	strict	0	0	0	4
+Embryo brain PB	ENCFF684SJA	C	strict	0	0	0	1
+Embryo brain PB	ENCFF684SJA	C2	strict	0	0	0	7
+Embryo brain ONT	ENCFF386VRI	C	strict	5	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	strict	5	0	0	4
+Embryo brain PB	ENCFF684SJA	C	strict	5	0	0	1
+Embryo brain PB	ENCFF684SJA	C2	strict	5	0	0	7
+Embryo brain ONT	ENCFF386VRI	C	strict	15	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	strict	15	0	0	4
+Embryo brain PB	ENCFF684SJA	C	strict	15	0	0	1
+Embryo brain PB	ENCFF684SJA	C2	strict	15	2	0	5
+Embryo brain ONT	ENCFF386VRI	C	strict	20	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	strict	20	3	0	1
+Embryo brain PB	ENCFF684SJA	C	strict	20	1	0	0
+Embryo brain PB	ENCFF684SJA	C2	strict	20	6	0	1
+Embryo brain ONT	ENCFF386VRI	C	strict	25	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	strict	25	4	0	0
+Embryo brain PB	ENCFF684SJA	C	strict	25	1	0	0
+Embryo brain PB	ENCFF684SJA	C2	strict	25	7	0	0
+Embryo brain ONT	ENCFF386VRI	C	strict	30	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	strict	30	4	0	0
+Embryo brain PB	ENCFF684SJA	C	strict	30	1	0	0
+Embryo brain PB	ENCFF684SJA	C2	strict	30	7	0	0
+Embryo brain ONT	ENCFF386VRI	C	12-base	0	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	12-base	0	0	0	11
+Embryo brain PB	ENCFF684SJA	C	12-base	0	0	0	1
+Embryo brain PB	ENCFF684SJA	C2	12-base	0	0	0	9
+Embryo brain ONT	ENCFF386VRI	C	12-base	5	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	12-base	5	0	0	11
+Embryo brain PB	ENCFF684SJA	C	12-base	5	0	0	1
+Embryo brain PB	ENCFF684SJA	C2	12-base	5	0	0	9
+Embryo brain ONT	ENCFF386VRI	C	12-base	15	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	12-base	15	1	0	10
+Embryo brain PB	ENCFF684SJA	C	12-base	15	0	0	1
+Embryo brain PB	ENCFF684SJA	C2	12-base	15	3	0	6
+Embryo brain ONT	ENCFF386VRI	C	12-base	20	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	12-base	20	8	0	3
+Embryo brain PB	ENCFF684SJA	C	12-base	20	1	0	0
+Embryo brain PB	ENCFF684SJA	C2	12-base	20	8	0	1
+Embryo brain ONT	ENCFF386VRI	C	12-base	25	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	12-base	25	10	0	1
+Embryo brain PB	ENCFF684SJA	C	12-base	25	1	0	0
+Embryo brain PB	ENCFF684SJA	C2	12-base	25	9	0	0
+Embryo brain ONT	ENCFF386VRI	C	12-base	30	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	12-base	30	11	0	0
+Embryo brain PB	ENCFF684SJA	C	12-base	30	1	0	0
+Embryo brain PB	ENCFF684SJA	C2	12-base	30	9	0	0
+Embryo brain ONT	ENCFF386VRI	C	tailed	0	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	tailed	0	0	0	1
+Embryo brain PB	ENCFF684SJA	C	tailed	0	0	0	0
+Embryo brain PB	ENCFF684SJA	C2	tailed	0	0	0	5
+Embryo brain ONT	ENCFF386VRI	C	tailed	5	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	tailed	5	0	0	1
+Embryo brain PB	ENCFF684SJA	C	tailed	5	0	0	0
+Embryo brain PB	ENCFF684SJA	C2	tailed	5	0	0	5
+Embryo brain ONT	ENCFF386VRI	C	tailed	15	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	tailed	15	0	0	1
+Embryo brain PB	ENCFF684SJA	C	tailed	15	0	0	0
+Embryo brain PB	ENCFF684SJA	C2	tailed	15	2	0	3
+Embryo brain ONT	ENCFF386VRI	C	tailed	20	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	tailed	20	1	0	0
+Embryo brain PB	ENCFF684SJA	C	tailed	20	0	0	0
+Embryo brain PB	ENCFF684SJA	C2	tailed	20	5	0	0
+Embryo brain ONT	ENCFF386VRI	C	tailed	25	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	tailed	25	1	0	0
+Embryo brain PB	ENCFF684SJA	C	tailed	25	0	0	0
+Embryo brain PB	ENCFF684SJA	C2	tailed	25	5	0	0
+Embryo brain ONT	ENCFF386VRI	C	tailed	30	0	0	0
+Embryo brain ONT	ENCFF386VRI	C2	tailed	30	1	0	0
+Embryo brain PB	ENCFF684SJA	C	tailed	30	0	0	0
+Embryo brain PB	ENCFF684SJA	C2	tailed	30	5	0	0
+Adult adrenal	ENCFF122PGZ	C	strict	0	0	0	14
+Adult adrenal	ENCFF122PGZ	C2	strict	0	0	0	77
+Adult adrenal	ENCFF387GTW	C	strict	0	0	0	5
+Adult adrenal	ENCFF387GTW	C2	strict	0	0	0	28
+Adult adrenal	ENCFF429RCV	C	strict	0	0	0	18
+Adult adrenal	ENCFF429RCV	C2	strict	0	0	0	66
+Adult adrenal	ENCFF916NVH	C	strict	0	0	0	10
+Adult adrenal	ENCFF916NVH	C2	strict	0	0	0	65
+P4 adrenal	ENCFF141ZHE	C	strict	0	0	0	14
+P4 adrenal	ENCFF141ZHE	C2	strict	0	0	0	77
+P4 adrenal	ENCFF177RGM	C	strict	0	0	0	11
+P4 adrenal	ENCFF177RGM	C2	strict	0	0	0	68
+P4 adrenal	ENCFF626SLN	C	strict	0	0	0	12
+P4 adrenal	ENCFF626SLN	C2	strict	0	0	0	80
+P4 adrenal	ENCFF977AQV	C	strict	0	0	0	6
+P4 adrenal	ENCFF977AQV	C2	strict	0	0	0	75
+Adult adrenal	ENCFF122PGZ	C	strict	5	0	0	14
+Adult adrenal	ENCFF122PGZ	C2	strict	5	0	0	77
+Adult adrenal	ENCFF387GTW	C	strict	5	0	0	5
+Adult adrenal	ENCFF387GTW	C2	strict	5	0	0	28
+Adult adrenal	ENCFF429RCV	C	strict	5	0	0	18
+Adult adrenal	ENCFF429RCV	C2	strict	5	0	0	66
+Adult adrenal	ENCFF916NVH	C	strict	5	0	0	10
+Adult adrenal	ENCFF916NVH	C2	strict	5	0	0	65
+P4 adrenal	ENCFF141ZHE	C	strict	5	0	0	14
+P4 adrenal	ENCFF141ZHE	C2	strict	5	0	0	77
+P4 adrenal	ENCFF177RGM	C	strict	5	0	0	11
+P4 adrenal	ENCFF177RGM	C2	strict	5	1	0	67
+P4 adrenal	ENCFF626SLN	C	strict	5	0	0	12
+P4 adrenal	ENCFF626SLN	C2	strict	5	0	0	80
+P4 adrenal	ENCFF977AQV	C	strict	5	0	0	6
+P4 adrenal	ENCFF977AQV	C2	strict	5	0	0	75
+Adult adrenal	ENCFF122PGZ	C	strict	15	4	0	10
+Adult adrenal	ENCFF122PGZ	C2	strict	15	19	1	57
+Adult adrenal	ENCFF387GTW	C	strict	15	0	0	5
+Adult adrenal	ENCFF387GTW	C2	strict	15	6	0	22
+Adult adrenal	ENCFF429RCV	C	strict	15	5	0	13
+Adult adrenal	ENCFF429RCV	C2	strict	15	16	1	49
+Adult adrenal	ENCFF916NVH	C	strict	15	3	0	7
+Adult adrenal	ENCFF916NVH	C2	strict	15	16	1	48
+P4 adrenal	ENCFF141ZHE	C	strict	15	3	0	11
+P4 adrenal	ENCFF141ZHE	C2	strict	15	15	2	60
+P4 adrenal	ENCFF177RGM	C	strict	15	2	0	9
+P4 adrenal	ENCFF177RGM	C2	strict	15	21	0	47
+P4 adrenal	ENCFF626SLN	C	strict	15	2	1	9
+P4 adrenal	ENCFF626SLN	C2	strict	15	19	1	60
+P4 adrenal	ENCFF977AQV	C	strict	15	2	0	4
+P4 adrenal	ENCFF977AQV	C2	strict	15	14	0	61
+Adult adrenal	ENCFF122PGZ	C	strict	20	14	0	0
+Adult adrenal	ENCFF122PGZ	C2	strict	20	69	3	5
+Adult adrenal	ENCFF387GTW	C	strict	20	5	0	0
+Adult adrenal	ENCFF387GTW	C2	strict	20	24	1	3
+Adult adrenal	ENCFF429RCV	C	strict	20	16	0	2
+Adult adrenal	ENCFF429RCV	C2	strict	20	54	4	8
+Adult adrenal	ENCFF916NVH	C	strict	20	9	0	1
+Adult adrenal	ENCFF916NVH	C2	strict	20	57	3	5
+P4 adrenal	ENCFF141ZHE	C	strict	20	12	1	1
+P4 adrenal	ENCFF141ZHE	C2	strict	20	63	8	6
+P4 adrenal	ENCFF177RGM	C	strict	20	8	1	2
+P4 adrenal	ENCFF177RGM	C2	strict	20	56	3	9
+P4 adrenal	ENCFF626SLN	C	strict	20	9	2	1
+P4 adrenal	ENCFF626SLN	C2	strict	20	68	2	10
+P4 adrenal	ENCFF977AQV	C	strict	20	5	0	1
+P4 adrenal	ENCFF977AQV	C2	strict	20	66	1	8
+Adult adrenal	ENCFF122PGZ	C	strict	25	14	0	0
+Adult adrenal	ENCFF122PGZ	C2	strict	25	72	3	2
+Adult adrenal	ENCFF387GTW	C	strict	25	5	0	0
+Adult adrenal	ENCFF387GTW	C2	strict	25	25	1	2
+Adult adrenal	ENCFF429RCV	C	strict	25	17	0	1
+Adult adrenal	ENCFF429RCV	C2	strict	25	59	4	3
+Adult adrenal	ENCFF916NVH	C	strict	25	9	0	1
+Adult adrenal	ENCFF916NVH	C2	strict	25	61	3	1
+P4 adrenal	ENCFF141ZHE	C	strict	25	12	1	1
+P4 adrenal	ENCFF141ZHE	C2	strict	25	66	8	3
+P4 adrenal	ENCFF177RGM	C	strict	25	9	1	1
+P4 adrenal	ENCFF177RGM	C2	strict	25	61	3	4
+P4 adrenal	ENCFF626SLN	C	strict	25	10	2	0
+P4 adrenal	ENCFF626SLN	C2	strict	25	72	2	6
+P4 adrenal	ENCFF977AQV	C	strict	25	6	0	0
+P4 adrenal	ENCFF977AQV	C2	strict	25	71	2	2
+Adult adrenal	ENCFF122PGZ	C	strict	30	14	0	0
+Adult adrenal	ENCFF122PGZ	C2	strict	30	73	3	1
+Adult adrenal	ENCFF387GTW	C	strict	30	5	0	0
+Adult adrenal	ENCFF387GTW	C2	strict	30	27	1	0
+Adult adrenal	ENCFF429RCV	C	strict	30	17	0	1
+Adult adrenal	ENCFF429RCV	C2	strict	30	60	4	2
+Adult adrenal	ENCFF916NVH	C	strict	30	9	0	1
+Adult adrenal	ENCFF916NVH	C2	strict	30	61	3	1
+P4 adrenal	ENCFF141ZHE	C	strict	30	13	1	0
+P4 adrenal	ENCFF141ZHE	C2	strict	30	67	8	2
+P4 adrenal	ENCFF177RGM	C	strict	30	9	1	1
+P4 adrenal	ENCFF177RGM	C2	strict	30	63	3	2
+P4 adrenal	ENCFF626SLN	C	strict	30	10	2	0
+P4 adrenal	ENCFF626SLN	C2	strict	30	72	2	6
+P4 adrenal	ENCFF977AQV	C	strict	30	6	0	0
+P4 adrenal	ENCFF977AQV	C2	strict	30	71	2	2
+Adult adrenal	ENCFF122PGZ	C	12-base	0	0	0	14
+Adult adrenal	ENCFF122PGZ	C2	12-base	0	0	0	84
+Adult adrenal	ENCFF387GTW	C	12-base	0	0	0	6
+Adult adrenal	ENCFF387GTW	C2	12-base	0	0	0	31
+Adult adrenal	ENCFF429RCV	C	12-base	0	0	0	20
+Adult adrenal	ENCFF429RCV	C2	12-base	0	0	0	68
+Adult adrenal	ENCFF916NVH	C	12-base	0	0	0	10
+Adult adrenal	ENCFF916NVH	C2	12-base	0	0	0	70
+P4 adrenal	ENCFF141ZHE	C	12-base	0	0	0	14
+P4 adrenal	ENCFF141ZHE	C2	12-base	0	0	0	80
+P4 adrenal	ENCFF177RGM	C	12-base	0	0	0	12
+P4 adrenal	ENCFF177RGM	C2	12-base	0	0	0	75
+P4 adrenal	ENCFF626SLN	C	12-base	0	0	0	13
+P4 adrenal	ENCFF626SLN	C2	12-base	0	0	0	86
+P4 adrenal	ENCFF977AQV	C	12-base	0	0	0	6
+P4 adrenal	ENCFF977AQV	C2	12-base	0	0	0	81
+Adult adrenal	ENCFF122PGZ	C	12-base	5	0	0	14
+Adult adrenal	ENCFF122PGZ	C2	12-base	5	0	0	84
+Adult adrenal	ENCFF387GTW	C	12-base	5	0	0	6
+Adult adrenal	ENCFF387GTW	C2	12-base	5	0	0	31
+Adult adrenal	ENCFF429RCV	C	12-base	5	0	0	20
+Adult adrenal	ENCFF429RCV	C2	12-base	5	0	0	68
+Adult adrenal	ENCFF916NVH	C	12-base	5	0	0	10
+Adult adrenal	ENCFF916NVH	C2	12-base	5	0	0	70
+P4 adrenal	ENCFF141ZHE	C	12-base	5	0	0	14
+P4 adrenal	ENCFF141ZHE	C2	12-base	5	0	0	80
+P4 adrenal	ENCFF177RGM	C	12-base	5	0	0	12
+P4 adrenal	ENCFF177RGM	C2	12-base	5	1	0	74
+P4 adrenal	ENCFF626SLN	C	12-base	5	0	0	13
+P4 adrenal	ENCFF626SLN	C2	12-base	5	0	0	86
+P4 adrenal	ENCFF977AQV	C	12-base	5	0	0	6
+P4 adrenal	ENCFF977AQV	C2	12-base	5	0	0	81
+Adult adrenal	ENCFF122PGZ	C	12-base	15	4	0	10
+Adult adrenal	ENCFF122PGZ	C2	12-base	15	19	1	64
+Adult adrenal	ENCFF387GTW	C	12-base	15	0	0	6
+Adult adrenal	ENCFF387GTW	C2	12-base	15	7	0	24
+Adult adrenal	ENCFF429RCV	C	12-base	15	5	0	15
+Adult adrenal	ENCFF429RCV	C2	12-base	15	17	1	50
+Adult adrenal	ENCFF916NVH	C	12-base	15	3	0	7
+Adult adrenal	ENCFF916NVH	C2	12-base	15	18	1	51
+P4 adrenal	ENCFF141ZHE	C	12-base	15	3	0	11
+P4 adrenal	ENCFF141ZHE	C2	12-base	15	15	2	63
+P4 adrenal	ENCFF177RGM	C	12-base	15	2	0	10
+P4 adrenal	ENCFF177RGM	C2	12-base	15	22	0	53
+P4 adrenal	ENCFF626SLN	C	12-base	15	2	1	10
+P4 adrenal	ENCFF626SLN	C2	12-base	15	20	1	65
+P4 adrenal	ENCFF977AQV	C	12-base	15	2	0	4
+P4 adrenal	ENCFF977AQV	C2	12-base	15	14	0	67
+Adult adrenal	ENCFF122PGZ	C	12-base	20	14	0	0
+Adult adrenal	ENCFF122PGZ	C2	12-base	20	75	4	5
+Adult adrenal	ENCFF387GTW	C	12-base	20	5	1	0
+Adult adrenal	ENCFF387GTW	C2	12-base	20	27	1	3
+Adult adrenal	ENCFF429RCV	C	12-base	20	17	1	2
+Adult adrenal	ENCFF429RCV	C2	12-base	20	56	4	8
+Adult adrenal	ENCFF916NVH	C	12-base	20	9	0	1
+Adult adrenal	ENCFF916NVH	C2	12-base	20	61	3	6
+P4 adrenal	ENCFF141ZHE	C	12-base	20	12	1	1
+P4 adrenal	ENCFF141ZHE	C2	12-base	20	65	8	7
+P4 adrenal	ENCFF177RGM	C	12-base	20	9	1	2
+P4 adrenal	ENCFF177RGM	C2	12-base	20	62	4	9
+P4 adrenal	ENCFF626SLN	C	12-base	20	10	2	1
+P4 adrenal	ENCFF626SLN	C2	12-base	20	72	2	12
+P4 adrenal	ENCFF977AQV	C	12-base	20	5	0	1
+P4 adrenal	ENCFF977AQV	C2	12-base	20	70	1	10
+Adult adrenal	ENCFF122PGZ	C	12-base	25	14	0	0
+Adult adrenal	ENCFF122PGZ	C2	12-base	25	78	4	2
+Adult adrenal	ENCFF387GTW	C	12-base	25	5	1	0
+Adult adrenal	ENCFF387GTW	C2	12-base	25	28	1	2
+Adult adrenal	ENCFF429RCV	C	12-base	25	18	1	1
+Adult adrenal	ENCFF429RCV	C2	12-base	25	61	4	3
+Adult adrenal	ENCFF916NVH	C	12-base	25	9	0	1
+Adult adrenal	ENCFF916NVH	C2	12-base	25	65	3	2
+P4 adrenal	ENCFF141ZHE	C	12-base	25	12	1	1
+P4 adrenal	ENCFF141ZHE	C2	12-base	25	68	8	4
+P4 adrenal	ENCFF177RGM	C	12-base	25	10	1	1
+P4 adrenal	ENCFF177RGM	C2	12-base	25	67	4	4
+P4 adrenal	ENCFF626SLN	C	12-base	25	11	2	0
+P4 adrenal	ENCFF626SLN	C2	12-base	25	76	2	8
+P4 adrenal	ENCFF977AQV	C	12-base	25	6	0	0
+P4 adrenal	ENCFF977AQV	C2	12-base	25	77	2	2
+Adult adrenal	ENCFF122PGZ	C	12-base	30	14	0	0
+Adult adrenal	ENCFF122PGZ	C2	12-base	30	79	4	1
+Adult adrenal	ENCFF387GTW	C	12-base	30	5	1	0
+Adult adrenal	ENCFF387GTW	C2	12-base	30	30	1	0
+Adult adrenal	ENCFF429RCV	C	12-base	30	18	1	1
+Adult adrenal	ENCFF429RCV	C2	12-base	30	62	4	2
+Adult adrenal	ENCFF916NVH	C	12-base	30	9	0	1
+Adult adrenal	ENCFF916NVH	C2	12-base	30	66	3	1
+P4 adrenal	ENCFF141ZHE	C	12-base	30	13	1	0
+P4 adrenal	ENCFF141ZHE	C2	12-base	30	69	8	3
+P4 adrenal	ENCFF177RGM	C	12-base	30	10	1	1
+P4 adrenal	ENCFF177RGM	C2	12-base	30	69	4	2
+P4 adrenal	ENCFF626SLN	C	12-base	30	11	2	0
+P4 adrenal	ENCFF626SLN	C2	12-base	30	77	2	7
+P4 adrenal	ENCFF977AQV	C	12-base	30	6	0	0
+P4 adrenal	ENCFF977AQV	C2	12-base	30	77	2	2

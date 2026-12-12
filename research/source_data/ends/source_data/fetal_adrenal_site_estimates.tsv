@@ -1,0 +1,85 @@
+series	rule	width	n	informative	odds	lower	upper	p
+P7 brain	processed	0	19	2	inf	1.049167132132056	inf	0.022727272727272752
+P7 brain	processed	5	19	2	inf	1.049167132132056	inf	0.022727272727272752
+P7 brain	processed	15	19	2	inf	1.049167132132056	inf	0.022727272727272752
+P7 brain	processed	20	19	2	inf	1.049167132132056	inf	0.022727272727272752
+P7 brain	processed	25	19	2	inf	1.049167132132056	inf	0.022727272727272752
+P7 brain	processed	30	19	2	inf	1.049167132132056	inf	0.022727272727272752
+Embryo brain ONT	strict	0	0	0				1.0
+Embryo brain PB	strict	0	0	0				1.0
+Embryo brain ONT	strict	5	0	0				1.0
+Embryo brain PB	strict	5	0	0				1.0
+Embryo brain ONT	strict	15	0	0				1.0
+Embryo brain PB	strict	15	2	0				1.0
+Embryo brain ONT	strict	20	3	0				1.0
+Embryo brain PB	strict	20	7	0				1.0
+Embryo brain ONT	strict	25	4	0				1.0
+Embryo brain PB	strict	25	8	0				1.0
+Embryo brain ONT	strict	30	4	0				1.0
+Embryo brain PB	strict	30	8	0				1.0
+Embryo brain ONT	12-base	0	0	0				1.0
+Embryo brain PB	12-base	0	0	0				1.0
+Embryo brain ONT	12-base	5	0	0				1.0
+Embryo brain PB	12-base	5	0	0				1.0
+Embryo brain ONT	12-base	15	1	0				1.0
+Embryo brain PB	12-base	15	3	0				1.0
+Embryo brain ONT	12-base	20	8	0				1.0
+Embryo brain PB	12-base	20	9	0				1.0
+Embryo brain ONT	12-base	25	10	0				1.0
+Embryo brain PB	12-base	25	10	0				1.0
+Embryo brain ONT	12-base	30	11	0				1.0
+Embryo brain PB	12-base	30	10	0				1.0
+Embryo brain ONT	tailed	0	0	0				1.0
+Embryo brain PB	tailed	0	0	0				1.0
+Embryo brain ONT	tailed	5	0	0				1.0
+Embryo brain PB	tailed	5	0	0				1.0
+Embryo brain ONT	tailed	15	0	0				1.0
+Embryo brain PB	tailed	15	2	0				1.0
+Embryo brain ONT	tailed	20	1	0				1.0
+Embryo brain PB	tailed	20	5	0				1.0
+Embryo brain ONT	tailed	25	1	0				1.0
+Embryo brain PB	tailed	25	5	0				1.0
+Embryo brain ONT	tailed	30	1	0				1.0
+Embryo brain PB	tailed	30	5	0				1.0
+Adult adrenal	strict	0	0	0				1.0
+P4 adrenal	strict	0	0	0				1.0
+All adrenal	strict	0	0	0				1.0
+Adult adrenal	strict	5	0	0				1.0
+P4 adrenal	strict	5	1	0				1.0
+All adrenal	strict	5	1	0				1.0
+Adult adrenal	strict	15	72	3	0.0	0.0	11.018068868830804	1.0
+P4 adrenal	strict	15	82	2	2.1492215765752958	0.036810968867123664	31.295071703864284	0.4624505928853744
+All adrenal	strict	15	154	5	0.8859799393690068	0.018638184577726414	7.787813041086234	0.9999999999999994
+Adult adrenal	strict	20	259	4	0.0	0.0	1.8770670400734917	0.22047211231501912
+P4 adrenal	strict	20	305	4	1.8384447000835373	0.41266178055963687	6.383506266114831	0.2936874845504728
+All adrenal	strict	20	564	8	0.8769185432796605	0.2148969549214713	2.6559150720351226	0.9999999999999969
+Adult adrenal	strict	25	273	4	0.0	0.0	1.951283860436287	0.22009810027100377
+P4 adrenal	strict	25	326	4	1.7652831316190725	0.4017530799166535	6.000007927499593	0.3059051599318848
+All adrenal	strict	25	599	8	0.877318272908945	0.21593862507902054	2.6389050631978366	1.0
+Adult adrenal	strict	30	277	4	0.0	0.0	1.9853113234541087	0.22026697517718258
+P4 adrenal	strict	30	330	4	1.717058724624341	0.3911743715555341	5.823840131046145	0.31567758764411274
+All adrenal	strict	30	607	8	0.8697921269756854	0.21413915467204822	2.6145899283274088	1.0
+Adult adrenal	12-base	0	0	0				1.0
+P4 adrenal	12-base	0	0	0				1.0
+All adrenal	12-base	0	0	0				1.0
+Adult adrenal	12-base	5	0	0				1.0
+P4 adrenal	12-base	5	1	0				1.0
+All adrenal	12-base	5	1	0				1.0
+Adult adrenal	12-base	15	76	3	0.0	0.0	11.642513213948826	1.0
+P4 adrenal	12-base	15	84	2	2.202329444061991	0.03767279803622345	32.09996908733317	0.4553775743707086
+All adrenal	12-base	15	160	5	0.920880924731389	0.019359412118009754	8.099035774165637	1.0
+Adult adrenal	12-base	20	278	4	0.7646729688430467	0.08016079043575508	3.628448649080521	1.0
+P4 adrenal	12-base	20	324	4	1.729428006903421	0.39267816078870466	5.900283213162619	0.31356752341261335
+All adrenal	12-base	20	602	8	1.2270126819678389	0.3995775512497405	3.1794177607252423	0.6217036184814184
+Adult adrenal	12-base	25	292	4	0.7936884567212389	0.08323758973284147	3.7643170345172785	1.0
+P4 adrenal	12-base	25	347	4	1.6701615344516654	0.38376658984797357	5.593088068264826	0.32525876458666225
+All adrenal	12-base	25	639	8	1.2294534905611127	0.4021377521160699	3.1654962651505083	0.6219876155315236
+Adult adrenal	12-base	30	297	4	0.8117625813178864	0.0851275313613324	3.84993269857263	1.0
+P4 adrenal	12-base	30	352	4	1.63297809544882	0.37557909887900537	5.457830992890922	0.4949069405580415
+All adrenal	12-base	30	649	8	1.2275389009924473	0.40171055197232974	3.157830240931061	0.622401714658843
+All adrenal	tailed	0	0	0				1.0
+All adrenal	tailed	5	0	0				1.0
+All adrenal	tailed	15	0	0				1.0
+All adrenal	tailed	20	0	0				1.0
+All adrenal	tailed	25	0	0				1.0
+All adrenal	tailed	30	0	0				1.0

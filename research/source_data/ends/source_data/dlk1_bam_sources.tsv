@@ -1,0 +1,9 @@
+file_accession	biosample	tissue	age	bam	url	size
+ENCFF845JUU	ENCBS734ENZ	liver	15.5	ENCFF485XIX	https://encode-public.s3.amazonaws.com/2021/03/15/86024adf-ed34-482a-bb55-44be6dc180ea/ENCFF485XIX.bam	4314656240
+ENCFF629NXR	ENCBS966PAM	liver	15.5	ENCFF683TTX	https://encode-public.s3.amazonaws.com/2021/03/15/5605f4cf-74bc-471d-9655-486ee791606f/ENCFF683TTX.bam	6247752152
+ENCFF954IIX	ENCBS617DPG	forebrain	12.5	ENCFF795HUL	https://encode-public.s3.amazonaws.com/2021/03/15/d02e15ec-10be-4e83-99d5-fe9defd8eb6d/ENCFF795HUL.bam	4882485711
+ENCFF708WTM	ENCBS974GPH	forebrain	12.5	ENCFF752EBM	https://encode-public.s3.amazonaws.com/2021/03/15/0f0697b0-fac7-49dd-b55a-9a49ffe2d103/ENCFF752EBM.bam	4641276739
+ENCFF346EVS	ENCBS236ISK	liver	12.5	ENCFF133CSN	https://encode-public.s3.amazonaws.com/2021/03/15/2af8f4e9-4f17-4546-9b5f-6d3a2bcbd15c/ENCFF133CSN.bam	5100687160
+ENCFF270NMS	ENCBS479VPX	liver	12.5	ENCFF350HNE	https://encode-public.s3.amazonaws.com/2021/03/15/15bdd320-3124-470c-b08b-d76ab7e53ad8/ENCFF350HNE.bam	4742031680
+ENCFF636UBS	ENCBS811RMD	forebrain	15.5	ENCFF757OFF	https://encode-public.s3.amazonaws.com/2021/03/15/c7c8dbaf-a5c8-4330-88d5-60d29d943a4b/ENCFF757OFF.bam	5312100964
+ENCFF305QDY	ENCBS841GER	forebrain	15.5	ENCFF050HMO	https://encode-public.s3.amazonaws.com/2021/03/15/a8c0e15e-6bac-4d3f-8311-e57d42072fc2/ENCFF050HMO.bam	4676725907

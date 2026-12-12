@@ -1,0 +1,318 @@
+external_id	unit	tissue	age	sex	phase	day	B	C	C2	D	D2	other	depth	C_pair_depth	C2_pct_of_C_pair	D_pair_depth	D2_pct_of_D_pair	B_pct_excised	C_pct_excised	C2_pct_excised	D_pct_excised	D2_pct_excised
+ERR2588370	2495sTS.Mouse.Heart.10.5.Male	heart	E10.5	male	embryo	10.5	0	0	3	0	0	0	3	3	100	0		0	0	100	0	0
+ERR2588371	2581sTS.Mouse.Heart.10.5.Female	heart	E10.5	female	embryo	10.5	1	1	0	0	0	0	2	1	0	0		50	50	0	0	0
+ERR2588372	2647sTS.Mouse.Heart.10.5.Female	heart	E10.5	male	embryo	10.5	1	0	1	0	0	0	2	1	100	0		50	0	50	0	0
+ERR2588373	3460sTS.Mouse.Heart.10.5.Female	heart	E10.5	female	embryo	10.5	3	2	4	0	1	2	10	6	66.666667	1	100	30	20	40	0	10
+ERR2588374	2496sTS.Mouse.Liver.10.5.Male	liver	E10.5	male	embryo	10.5	53	13	84	2	7	24	159	97	86.597938	9	77.777778	33.333333	8.1761006	52.830189	1.2578616	4.4025157
+ERR2588375	2583sTS.Mouse.Liver.10.5.Female	liver	E10.5	female	embryo	10.5	25	17	79	0	16	6	137	96	82.291667	16	100	18.248175	12.408759	57.664234	0	11.678832
+ERR2588376	2648sTS.Mouse.Liver.10.5.Female	liver	E10.5	male	embryo	10.5	158	35	260	1	23	72	477	295	88.135593	24	95.833333	33.12369	7.3375262	54.507338	0.20964361	4.8218029
+ERR2588377	3461sTS.Mouse.Liver.10.5.Female	liver	E10.5	female	embryo	10.5	143	66	296	1	33	58	539	362	81.767956	34	97.058824	26.530612	12.244898	54.916512	0.18552876	6.122449
+ERR2588378	3248sTS.Mouse.Ovary.10.5.Female	ovary	E10.5	female	embryo	10.5	32	24	127	0	14	24	197	151	84.10596	14	100	16.243655	12.182741	64.467005	0	7.106599
+ERR2588379	3251sTS.Mouse.Ovary.10.5.Female	ovary	E10.5	female	embryo	10.5	43	13	99	0	8	19	163	112	88.392857	8	100	26.380368	7.9754601	60.736196	0	4.9079755
+ERR2588380	3279sTS.Mouse.Testis.10.5.Male	testis	E10.5	male	embryo	10.5	41	13	84	0	9	19	147	97	86.597938	9	100	27.891156	8.8435374	57.142857	0	6.122449
+ERR2588381	3368sTS.Mouse.Testis.10.5.Male	testis	E10.5	male	embryo	10.5	40	19	106	1	10	18	176	125	84.8	11	90.909091	22.727273	10.795455	60.227273	0.56818182	5.6818182
+ERR2588382	2579sTS.Mouse.Brain.10.5.Male	brain	E10.5	male	embryo	10.5	20	11	57	0	3	14	91	68	83.823529	3	100	21.978022	12.087912	62.637363	0	3.2967033
+ERR2588383	2580sTS.Mouse.Brain.10.5.Female	brain	E10.5	female	embryo	10.5	7	4	22	0	4	2	37	26	84.615385	4	100	18.918919	10.810811	59.459459	0	10.810811
+ERR2588384	3459sTS.Mouse.Brain.10.5.Female	brain	E10.5	female	embryo	10.5	15	13	36	0	6	6	70	49	73.469388	6	100	21.428571	18.571429	51.428571	0	8.5714286
+ERR2588385	2622sTS.Mouse.Heart.11.5.Male	heart	E11.5	male	embryo	11.5	1	1	1	0	0	0	3	2	50	0		33.333333	33.333333	33.333333	0	0
+ERR2588386	2938sTS.Mouse.Heart.11.5.Female	heart	E11.5	female	embryo	11.5	6	1	6	0	5	4	18	7	85.714286	5	100	33.333333	5.5555556	33.333333	0	27.777778
+ERR2588387	2944sTS.Mouse.Heart.11.5.Male	heart	E11.5	male	embryo	11.5	1	3	5	0	3	1	12	8	62.5	3	100	8.3333333	25	41.666667	0	25
+ERR2588388	3031sTS.Mouse.Heart.11.5.Female	heart	E11.5	female	embryo	11.5	2	0	0	0	0	0	2	0		0		100	0	0	0	0
+ERR2588389	3360sTS.Mouse.Kidney.11.5.Male	kidney	E11.5	male	embryo	11.5	1	3	0	0	0	1	4	3	0	0		25	75	0	0	0
+ERR2588390	3362sTS.Mouse.Kidney.11.5.Male	kidney	E11.5	male	embryo	11.5	4	3	9	0	2	6	18	12	75	2	100	22.222222	16.666667	50	0	11.111111
+ERR2588391	3364sTS.Mouse.Kidney.11.5.Female	kidney	E11.5	female	embryo	11.5	8	3	13	0	2	2	26	16	81.25	2	100	30.769231	11.538462	50	0	7.6923077
+ERR2588392	3366sTS.Mouse.Kidney.11.5.Female	kidney	E11.5	female	embryo	11.5	1	4	8	0	0	2	13	12	66.666667	0		7.6923077	30.769231	61.538462	0	0
+ERR2588393	2623sTS.Mouse.Liver.11.5.Male	liver	E11.5	male	embryo	11.5	191	58	301	0	37	95	587	359	83.844011	37	100	32.53833	9.8807496	51.277683	0	6.3032368
+ERR2588394	2626sTS.Mouse.Liver.11.5.Male	liver	E11.5	male	embryo	11.5	40	22	98	1	21	25	182	120	81.666667	22	95.454545	21.978022	12.087912	53.846154	0.54945055	11.538462
+ERR2588395	2943sTS.Mouse.Liver.11.5.Male	liver	E11.5	male	embryo	11.5	46	20	110	0	20	21	196	130	84.615385	20	100	23.469388	10.204082	56.122449	0	10.204082
+ERR2588396	3034sTS.Mouse.Liver.11.5.Male	liver	E11.5	male	embryo	11.5	121	57	300	0	25	65	503	357	84.033613	25	100	24.055666	11.332008	59.642147	0	4.9701789
+ERR2588397	5603sTS.Mouse.Liver.11.5.Female	liver	E11.5	female	embryo	11.5	114	43	258	0	26	50	441	301	85.714286	26	100	25.85034	9.7505669	58.503401	0	5.8956916
+ERR2588398	3365sTS.Mouse.Ovary.11.5.Female	ovary	E11.5	female	embryo	11.5	36	39	123	3	15	18	216	162	75.925926	18	83.333333	16.666667	18.055556	56.944444	1.3888889	6.9444444
+ERR2588399	3367sTS.Mouse.Ovary.11.5.Female	ovary	E11.5	female	embryo	11.5	43	20	115	2	15	17	195	135	85.185185	17	88.235294	22.051282	10.25641	58.974359	1.025641	7.6923077
+ERR2588400	3361sTS.Mouse.Testis.11.5.Male	testis	E11.5	male	embryo	11.5	24	25	80	0	9	9	138	105	76.190476	9	100	17.391304	18.115942	57.971014	0	6.5217391
+ERR2588401	3363sTS.Mouse.Testis.11.5.Male	testis	E11.5	male	embryo	11.5	29	22	94	0	11	14	156	116	81.034483	11	100	18.589744	14.102564	60.25641	0	7.0512821
+ERR2588402	2621sTS.Mouse.Brain.11.5.Male	brain	E11.5	male	embryo	11.5	18	6	10	1	4	6	39	16	62.5	5	80	46.153846	15.384615	25.641026	2.5641026	10.25641
+ERR2588403	2624sTS.Mouse.Brain.11.5.Male	brain	E11.5	male	embryo	11.5	15	0	22	0	5	10	42	22	100	5	100	35.714286	0	52.380952	0	11.904762
+ERR2588404	2937sTS.Mouse.Brain.11.5.Female	brain	E11.5	female	embryo	11.5	7	3	12	0	3	5	25	15	80	3	100	28	12	48	0	12
+ERR2588405	3096sTS.Mouse.Brain.11.5.Male	brain	E11.5	female	embryo	11.5	34	7	44	0	2	7	87	51	86.27451	2	100	39.08046	8.045977	50.574713	0	2.2988506
+ERR2588406	3036sTS.Mouse.Heart.12.5.Male	heart	E12.5	male	embryo	12.5	3	3	6	0	2	1	14	9	66.666667	2	100	21.428571	21.428571	42.857143	0	14.285714
+ERR2588407	3041sTS.Mouse.Heart.12.5.Male	heart	E12.5	male	embryo	12.5	0	1	0	0	1	0	2	1	0	1	100	0	50	0	0	50
+ERR2588408	3502sTS.Mouse.Heart.12.5.Female	heart	E12.5	female	embryo	12.5	1	1	2	0	2	1	6	3	66.666667	2	100	16.666667	16.666667	33.333333	0	33.333333
+ERR2588409	5027sTS.Mouse.Heart.12.5.Female	heart	E12.5	female	embryo	12.5	4	0	5	0	0	2	9	5	100	0		44.444444	0	55.555556	0	0
+ERR2588410	3280sTS.Mouse.Kidney.12.5.Male	kidney	E12.5	male	embryo	12.5	3	0	8	0	2	3	13	8	100	2	100	23.076923	0	61.538462	0	15.384615
+ERR2588411	3282sTS.Mouse.Kidney.12.5.Female	kidney	E12.5	female	embryo	12.5	2	4	7	0	2	2	15	11	63.636364	2	100	13.333333	26.666667	46.666667	0	13.333333
+ERR2588412	3284sTS.Mouse.Kidney.12.5.Male	kidney	E12.5	male	embryo	12.5	6	1	5	0	0	0	12	6	83.333333	0		50	8.3333333	41.666667	0	0
+ERR2588413	3286sTS.Mouse.Kidney.12.5.Female	kidney	E12.5	female	embryo	12.5	0	1	1	0	0	0	2	2	50	0		0	50	50	0	0
+ERR2588414	3037sTS.Mouse.Liver.12.5.Male	liver	E12.5	male	embryo	12.5	62	15	88	0	11	24	176	103	85.436893	11	100	35.227273	8.5227273	50	0	6.25
+ERR2588415	3039sTS.Mouse.Liver.12.5.Female	liver	E12.5	female	embryo	12.5	149	77	328	3	38	94	595	405	80.987654	41	92.682927	25.042017	12.941176	55.12605	0.50420168	6.3865546
+ERR2588416	3042sTS.Mouse.Liver.12.5.Male	liver	E12.5	male	embryo	12.5	78	21	164	0	28	43	291	185	88.648649	28	100	26.804124	7.2164948	56.357388	0	9.6219931
+ERR2588417	3044sTS.Mouse.Liver.12.5.Female	liver	E12.5	female	embryo	12.5	83	21	146	2	16	43	268	167	87.42515	18	88.888889	30.970149	7.8358209	54.477612	0.74626866	5.9701493
+ERR2588418	3283sTS.Mouse.Ovary.12.5.Female	ovary	E12.5	female	embryo	12.5	37	30	150	0	21	20	238	180	83.333333	21	100	15.546218	12.605042	63.02521	0	8.8235294
+ERR2588419	3287sTS.Mouse.Ovary.12.5.Female	ovary	E12.5	female	embryo	12.5	34	12	53	0	10	13	109	65	81.538462	10	100	31.192661	11.009174	48.623853	0	9.1743119
+ERR2588420	3281sTS.Mouse.Testis.12.5.Male	testis	E12.5	male	embryo	12.5	23	7	42	1	4	10	77	49	85.714286	5	80	29.87013	9.0909091	54.545455	1.2987013	5.1948052
+ERR2588421	3285sTS.Mouse.Testis.12.5.Male	testis	E12.5	male	embryo	12.5	10	4	21	0	5	9	40	25	84	5	100	25	10	52.5	0	12.5
+ERR2588422	2945sTS.Mouse.Brain.12.5.Male	brain	E12.5	male	embryo	12.5	4	1	6	1	2	0	14	7	85.714286	3	66.666667	28.571429	7.1428571	42.857143	7.1428571	14.285714
+ERR2588423	3038sTS.Mouse.Brain.12.5.Female	brain	E12.5	female	embryo	12.5	7	1	12	0	2	6	22	13	92.307692	2	100	31.818182	4.5454545	54.545455	0	9.0909091
+ERR2588424	3040sTS.Mouse.Brain.12.5.Male	brain	E12.5	male	embryo	12.5	9	4	8	0	2	3	23	12	66.666667	2	100	39.130435	17.391304	34.782609	0	8.6956522
+ERR2588425	3043sTS.Mouse.Brain.12.5.Female	brain	E12.5	female	embryo	12.5	17	2	29	0	2	14	50	31	93.548387	2	100	34	4	58	0	4
+ERR2588426	2813sTS.Mouse.Brain.13.5.Female	forebrain	E13.5	female	embryo	13.5	0	1	6	0	0	2	7	7	85.714286	0		0	14.285714	85.714286	0	0
+ERR2588427	2821sTS.Mouse.Brain.13.5.Male	forebrain	E13.5	male	embryo	13.5	2	0	1	0	0	2	3	1	100	0		66.666667	0	33.333333	0	0
+ERR2588428	2829sTS.Mouse.Brain.13.5.Female	forebrain	E13.5	female	embryo	13.5	1	0	1	0	1	0	3	1	100	1	100	33.333333	0	33.333333	0	33.333333
+ERR2588429	2837sTS.Mouse.Brain.13.5.Male	forebrain	E13.5	male	embryo	13.5	10	2	7	0	0	4	19	9	77.777778	0		52.631579	10.526316	36.842105	0	0
+ERR2588430	2815sTS.Mouse.Heart.13.5.Female	heart	E13.5	female	embryo	13.5	25	3	44	0	5	8	77	47	93.617021	5	100	32.467532	3.8961039	57.142857	0	6.4935065
+ERR2588431	2823sTS.Mouse.Heart.13.5.Male	heart	E13.5	male	embryo	13.5	5	5	28	0	2	6	40	33	84.848485	2	100	12.5	12.5	70	0	5
+ERR2588432	2831sTS.Mouse.Heart.13.5.Female	heart	E13.5	female	embryo	13.5	1	1	2	0	0	0	4	3	66.666667	0		25	25	50	0	0
+ERR2588433	2839sTS.Mouse.Heart.13.5.Male	heart	E13.5	male	embryo	13.5	0	0	2	0	0	1	2	2	100	0		0	0	100	0	0
+ERR2588434	2814sTS.Mouse.Cerebellum.13.5.Female	hindbrain	E13.5	female	embryo	13.5	5	5	10	0	2	6	22	15	66.666667	2	100	22.727273	22.727273	45.454545	0	9.0909091
+ERR2588435	2822sTS.Mouse.Cerebellum.13.5.Male	hindbrain	E13.5	male	embryo	13.5	1	2	3	0	0	4	6	5	60	0		16.666667	33.333333	50	0	0
+ERR2588436	2830sTS.Mouse.Cerebellum.13.5.Female	hindbrain	E13.5	female	embryo	13.5	6	3	16	0	4	2	29	19	84.210526	4	100	20.689655	10.344828	55.172414	0	13.793103
+ERR2588437	2838sTS.Mouse.Cerebellum.13.5.Male	hindbrain	E13.5	male	embryo	13.5	3	5	11	0	2	2	21	16	68.75	2	100	14.285714	23.809524	52.380952	0	9.5238095
+ERR2588438	2817sTS.Mouse.Kidney.13.5.Female	kidney	E13.5	female	embryo	13.5	30	14	54	0	9	14	107	68	79.411765	9	100	28.037383	13.084112	50.46729	0	8.411215
+ERR2588439	2833sTS.Mouse.Kidney.13.5.Female	kidney	E13.5	female	embryo	13.5	0	0	2	0	2	1	4	2	100	2	100	0	0	50	0	50
+ERR2588440	2841sTS.Mouse.Kidney.13.5.Male	kidney	E13.5	male	embryo	13.5	11	8	22	0	0	5	41	30	73.333333	0		26.829268	19.512195	53.658537	0	0
+ERR2588441	5359sTS.Mouse.Kidney.13.5.Male	kidney	E13.5	male	embryo	13.5	7	1	11	0	0	1	19	12	91.666667	0		36.842105	5.2631579	57.894737	0	0
+ERR2588442	2816sTS.Mouse.Liver.13.5.Female	liver	E13.5	female	embryo	13.5	150	58	233	0	34	61	475	291	80.068729	34	100	31.578947	12.210526	49.052632	0	7.1578947
+ERR2588443	2832sTS.Mouse.Liver.13.5.Female	liver	E13.5	female	embryo	13.5	97	32	159	0	22	51	310	191	83.246073	22	100	31.290323	10.322581	51.290323	0	7.0967742
+ERR2588444	2840sTS.Mouse.Liver.13.5.Male	liver	E13.5	male	embryo	13.5	52	19	99	1	11	31	182	118	83.898305	12	91.666667	28.571429	10.43956	54.395604	0.54945055	6.043956
+ERR2588445	3916sTS.Mouse.Liver.13.5.Male	liver	E13.5	male	embryo	13.5	104	19	110	0	18	46	251	129	85.271318	18	100	41.434263	7.5697211	43.824701	0	7.1713147
+ERR2588446	3921sTS.Mouse.Liver.13.5.Male	liver	E13.5	male	embryo	13.5	45	10	87	0	7	26	149	97	89.690722	7	100	30.201342	6.7114094	58.389262	0	4.6979866
+ERR2588447	2818sTS.Mouse.Ovary.13.5.Female	ovary	E13.5	female	embryo	13.5	71	37	160	0	16	30	284	197	81.218274	16	100	25	13.028169	56.338028	0	5.6338028
+ERR2588448	2834sTS.Mouse.Ovary.13.5.Female	ovary	E13.5	female	embryo	13.5	65	31	165	1	16	38	278	196	84.183673	17	94.117647	23.381295	11.151079	59.352518	0.35971223	5.7553957
+ERR2588449	2826sTS.Mouse.Testis.13.5.Male	testis	E13.5	male	embryo	13.5	33	25	131	2	14	16	205	156	83.974359	16	87.5	16.097561	12.195122	63.902439	0.97560976	6.8292683
+ERR2588450	2842sTS.Mouse.Testis.13.5.Male	testis	E13.5	male	embryo	13.5	16	16	60	1	6	10	99	76	78.947368	7	85.714286	16.161616	16.161616	60.606061	1.010101	6.0606061
+ERR2588451	2223sTS.Mouse.Brain.14.5.Male	forebrain	E14.5	male	embryo	14.5	2	0	4	0	0	1	6	4	100	0		33.333333	0	66.666667	0	0
+ERR2588452	2227sTS.Mouse.Brain.14.5.Female	forebrain	E14.5	female	embryo	14.5	2	1	6	0	0	1	9	7	85.714286	0		22.222222	11.111111	66.666667	0	0
+ERR2588453	2237sTS.Mouse.Brain.14.5.Male	forebrain	E14.5	male	embryo	14.5	0	0	3	0	0	0	3	3	100	0		0	0	100	0	0
+ERR2588454	2243sTS.Mouse.Brain.14.5.Female	forebrain	E14.5	female	embryo	14.5	7	1	10	0	1	5	19	11	90.909091	1	100	36.842105	5.2631579	52.631579	0	5.2631579
+ERR2588455	2459sTS.Mouse.Heart.14.5.Male	heart	E14.5	male	embryo	14.5	13	6	35	0	4	8	58	41	85.365854	4	100	22.413793	10.344828	60.344828	0	6.8965517
+ERR2588456	2461sTS.Mouse.Heart.14.5.Male	heart	E14.5	male	embryo	14.5	5	2	8	0	1	3	16	10	80	1	100	31.25	12.5	50	0	6.25
+ERR2588457	2487sTS.Mouse.Heart.14.5.Female	heart	E14.5	female	embryo	14.5	4	9	24	0	2	6	39	33	72.727273	2	100	10.25641	23.076923	61.538462	0	5.1282051
+ERR2588458	2224sTS.Mouse.Cerebellum.14.5.Male	hindbrain	E14.5	male	embryo	14.5	4	0	10	0	1	3	15	10	100	1	100	26.666667	0	66.666667	0	6.6666667
+ERR2588459	2228sTS.Mouse.Cerebellum.14.5.Female	hindbrain	E14.5	female	embryo	14.5	4	2	5	0	0	3	11	7	71.428571	0		36.363636	18.181818	45.454545	0	0
+ERR2588460	2238sTS.Mouse.Cerebellum.14.5.Male	hindbrain	E14.5	male	embryo	14.5	0	1	9	0	3	0	13	10	90	3	100	0	7.6923077	69.230769	0	23.076923
+ERR2588461	2244sTS.Mouse.Cerebellum.14.5.Female	hindbrain	E14.5	female	embryo	14.5	13	6	11	0	2	5	32	17	64.705882	2	100	40.625	18.75	34.375	0	6.25
+ERR2588462	2460sTS.Mouse.Kidney.14.5.Male	kidney	E14.5	male	embryo	14.5	1	0	10	0	0	0	11	10	100	0		9.0909091	0	90.909091	0	0
+ERR2588463	2462sTS.Mouse.Kidney.14.5.Male	kidney	E14.5	male	embryo	14.5	8	6	22	0	2	4	38	28	78.571429	2	100	21.052632	15.789474	57.894737	0	5.2631579
+ERR2588464	2488sTS.Mouse.Kidney.14.5.Female	kidney	E14.5	female	embryo	14.5	15	4	23	0	4	8	46	27	85.185185	4	100	32.608696	8.6956522	50	0	8.6956522
+ERR2588465	2225sTS.Mouse.Liver.14.5.Male	liver	E14.5	male	embryo	14.5	59	21	91	0	21	26	192	112	81.25	21	100	30.729167	10.9375	47.395833	0	10.9375
+ERR2588466	2229sTS.Mouse.Liver.14.5.Female	liver	E14.5	female	embryo	14.5	41	16	59	0	13	27	129	75	78.666667	13	100	31.782946	12.403101	45.736434	0	10.077519
+ERR2588467	2239sTS.Mouse.Liver.14.5.Male	liver	E14.5	male	embryo	14.5	61	35	113	3	20	39	232	148	76.351351	23	86.956522	26.293103	15.086207	48.706897	1.2931034	8.6206897
+ERR2588468	2245sTS.Mouse.Liver.14.5.Female	liver	E14.5	female	embryo	14.5	65	26	102	0	18	34	211	128	79.6875	18	100	30.805687	12.322275	48.341232	0	8.5308057
+ERR2588469	2230sTS.Mouse.Ovary.14.5.Female	ovary	E14.5	female	embryo	14.5	16	9	63	0	3	10	91	72	87.5	3	100	17.582418	9.8901099	69.230769	0	3.2967033
+ERR2588470	2246sTS.Mouse.Ovary.14.5.Female	ovary	E14.5	female	embryo	14.5	25	13	64	0	4	10	106	77	83.116883	4	100	23.584906	12.264151	60.377358	0	3.7735849
+ERR2588471	2226sTS.Mouse.Testis.14.5.Male	testis	E14.5	male	embryo	14.5	14	5	63	1	2	10	85	68	92.647059	3	66.666667	16.470588	5.8823529	74.117647	1.1764706	2.3529412
+ERR2588472	2233sTS.Mouse.Testis.14.5.Male	testis	E14.5	male	embryo	14.5	62	37	189	0	17	45	305	226	83.628319	17	100	20.327869	12.131148	61.967213	0	5.5737705
+ERR2588473	2185sTS.Mouse.Brain.15.5.Male	forebrain	E15.5	male	embryo	15.5	2	0	3	0	0	1	5	3	100	0		40	0	60	0	0
+ERR2588474	2189sTS.Mouse.Brain.15.5.Female	forebrain	E15.5	female	embryo	15.5	2	1	5	0	1	2	9	6	83.333333	1	100	22.222222	11.111111	55.555556	0	11.111111
+ERR2588475	2193sTS.Mouse.Brain.15.5.Male	forebrain	E15.5	male	embryo	15.5	2	0	9	0	2	0	13	9	100	2	100	15.384615	0	69.230769	0	15.384615
+ERR2588476	2247sTS.Mouse.Brain.15.5.Female	forebrain	E15.5	female	embryo	15.5	0	0	0	0	0	0	0	0		0						
+ERR2588477	2504sTS.Mouse.Heart.15.5.Male	heart	E15.5	male	embryo	15.5	23	12	45	0	5	15	85	57	78.947368	5	100	27.058824	14.117647	52.941176	0	5.8823529
+ERR2588478	2506sTS.Mouse.Heart.15.5.Male	heart	E15.5	male	embryo	15.5	3	0	2	0	0	0	5	2	100	0		60	0	40	0	0
+ERR2588479	2508sTS.Mouse.Heart.15.5.Female	heart	E15.5	female	embryo	15.5	4	0	6	0	0	5	10	6	100	0		40	0	60	0	0
+ERR2588480	2510sTS.Mouse.Heart.15.5.Female	heart	E15.5	female	embryo	15.5	13	4	16	0	1	9	34	20	80	1	100	38.235294	11.764706	47.058824	0	2.9411765
+ERR2588481	2186sTS.Mouse.Cerebellum.15.5.Male	hindbrain	E15.5	male	embryo	15.5	7	1	5	1	1	2	15	6	83.333333	2	50	46.666667	6.6666667	33.333333	6.6666667	6.6666667
+ERR2588482	2190sTS.Mouse.Cerebellum.15.5.Female	hindbrain	E15.5	female	embryo	15.5	1	0	2	0	0	1	3	2	100	0		33.333333	0	66.666667	0	0
+ERR2588483	2194sTS.Mouse.Cerebellum.15.5.Male	hindbrain	E15.5	male	embryo	15.5	3	1	6	0	1	1	11	7	85.714286	1	100	27.272727	9.0909091	54.545455	0	9.0909091
+ERR2588484	2218sTS.Mouse.Cerebellum.15.5.Female	hindbrain	E15.5	female	embryo	15.5	2	1	6	0	0	3	9	7	85.714286	0		22.222222	11.111111	66.666667	0	0
+ERR2588485	2505sTS.Mouse.Kidney.15.5.Male	kidney	E15.5	male	embryo	15.5	0	1	0	0	0	0	1	1	0	0		0	100	0	0	0
+ERR2588486	2507sTS.Mouse.Kidney.15.5.Male	kidney	E15.5	male	embryo	15.5	0	0	3	0	1	1	4	3	100	1	100	0	0	75	0	25
+ERR2588487	2509sTS.Mouse.Kidney.15.5.Female	kidney	E15.5	female	embryo	15.5	4	1	14	0	4	0	23	15	93.333333	4	100	17.391304	4.3478261	60.869565	0	17.391304
+ERR2588488	2511sTS.Mouse.Kidney.15.5.Female	kidney	E15.5	female	embryo	15.5	3	1	10	0	1	1	15	11	90.909091	1	100	20	6.6666667	66.666667	0	6.6666667
+ERR2588489	2188sTS.Mouse.Liver.15.5.Male	liver	E15.5	male	embryo	15.5	49	14	132	1	14	32	210	146	90.410959	15	93.333333	23.333333	6.6666667	62.857143	0.47619048	6.6666667
+ERR2588490	2192sTS.Mouse.Liver.15.5.Female	liver	E15.5	female	embryo	15.5	98	29	132	3	22	63	284	161	81.987578	25	88	34.507042	10.211268	46.478873	1.056338	7.7464789
+ERR2588491	2196sTS.Mouse.Liver.15.5.Male	liver	E15.5	male	embryo	15.5	55	22	97	1	16	38	191	119	81.512605	17	94.117647	28.795812	11.518325	50.78534	0.52356021	8.3769634
+ERR2588492	2219sTS.Mouse.Liver.15.5.Female	liver	E15.5	female	embryo	15.5	24	8	48	0	5	11	85	56	85.714286	5	100	28.235294	9.4117647	56.470588	0	5.8823529
+ERR2588493	2191sTS.Mouse.Ovary.15.5.Female	ovary	E15.5	female	embryo	15.5	48	21	114	3	14	23	200	135	84.444444	17	82.352941	24	10.5	57	1.5	7
+ERR2588494	2215sTS.Mouse.Ovary.15.5.Female	ovary	E15.5	female	embryo	15.5	24	7	43	1	3	20	78	50	86	4	75	30.769231	8.974359	55.128205	1.2820513	3.8461538
+ERR2588495	2187sTS.Mouse.Testis.15.5.Male	testis	E15.5	male	embryo	15.5	22	11	71	1	6	14	111	82	86.585366	7	85.714286	19.81982	9.9099099	63.963964	0.9009009	5.4054054
+ERR2588496	2195sTS.Mouse.Testis.15.5.Male	testis	E15.5	male	embryo	15.5	23	18	87	0	12	13	140	105	82.857143	12	100	16.428571	12.857143	62.142857	0	8.5714286
+ERR2588497	2254sTS.Mouse.Brain.16.5.Female	forebrain	E16.5	female	embryo	16.5	1	2	2	0	2	1	7	4	50	2	100	14.285714	28.571429	28.571429	0	28.571429
+ERR2588498	2257sTS.Mouse.Brain.16.5.Male	forebrain	E16.5	male	embryo	16.5	6	0	3	0	1	0	10	3	100	1	100	60	0	30	0	10
+ERR2588499	2273sTS.Mouse.Brain.16.5.Female	forebrain	E16.5	female	embryo	16.5	1	0	0	0	0	0	1	0		0		100	0	0	0	0
+ERR2588500	2276sTS.Mouse.Brain.16.5.Male	forebrain	E16.5	male	embryo	16.5	0	1	4	0	0	0	5	5	80	0		0	20	80	0	0
+ERR2588501	2512sTS.Mouse.Heart.16.5.Male	heart	E16.5	male	embryo	16.5	18	11	41	0	5	9	75	52	78.846154	5	100	24	14.666667	54.666667	0	6.6666667
+ERR2588502	2514sTS.Mouse.Heart.16.5.Male	heart	E16.5	male	embryo	16.5	2	0	6	0	0	0	8	6	100	0		25	0	75	0	0
+ERR2588503	2585sTS.Mouse.Heart.16.5.Female	heart	E16.5	female	embryo	16.5	3	2	7	0	0	0	12	9	77.777778	0		25	16.666667	58.333333	0	0
+ERR2588504	2587sTS.Mouse.Heart.16.5.Female	heart	E16.5	female	embryo	16.5	2	1	0	0	0	0	3	1	0	0		66.666667	33.333333	0	0	0
+ERR2588505	2255sTS.Mouse.Cerebellum.16.5.Female	hindbrain	E16.5	female	embryo	16.5	0	0	0	0	1	1	1	0		1	100	0	0	0	0	100
+ERR2588506	2258sTS.Mouse.Cerebellum.16.5.Male	hindbrain	E16.5	male	embryo	16.5	3	1	10	0	3	1	17	11	90.909091	3	100	17.647059	5.8823529	58.823529	0	17.647059
+ERR2588507	2274sTS.Mouse.Cerebellum.16.5.Female	hindbrain	E16.5	female	embryo	16.5	3	1	6	0	1	0	11	7	85.714286	1	100	27.272727	9.0909091	54.545455	0	9.0909091
+ERR2588508	2277sTS.Mouse.Cerebellum.16.5.Male	hindbrain	E16.5	male	embryo	16.5	3	1	5	0	1	0	10	6	83.333333	1	100	30	10	50	0	10
+ERR2588509	2513sTS.Mouse.Kidney.16.5.Male	kidney	E16.5	male	embryo	16.5	2	0	2	0	1	0	5	2	100	1	100	40	0	40	0	20
+ERR2588510	2515sTS.Mouse.Kidney.16.5.Male	kidney	E16.5	male	embryo	16.5	6	1	8	0	4	0	19	9	88.888889	4	100	31.578947	5.2631579	42.105263	0	21.052632
+ERR2588511	2586sTS.Mouse.Kidney.16.5.Female	kidney	E16.5	female	embryo	16.5	0	0	0	0	0	0	0	0		0						
+ERR2588512	2588sTS.Mouse.Kidney.16.5.Female	kidney	E16.5	female	embryo	16.5	1	0	2	0	0	0	3	2	100	0		33.333333	0	66.666667	0	0
+ERR2588513	2256sTS.Mouse.Liver.16.5.Female	liver	E16.5	female	embryo	16.5	46	17	59	0	9	24	131	76	77.631579	9	100	35.114504	12.977099	45.038168	0	6.870229
+ERR2588514	2272sTS.Mouse.Liver.16.5.Male	liver	E16.5	male	embryo	16.5	72	26	96	0	16	38	210	122	78.688525	16	100	34.285714	12.380952	45.714286	0	7.6190476
+ERR2588515	2275sTS.Mouse.Liver.16.5.Female	liver	E16.5	female	embryo	16.5	48	24	72	0	7	25	151	96	75	7	100	31.788079	15.89404	47.682119	0	4.6357616
+ERR2588516	2279sTS.Mouse.Liver.16.5.Male	liver	E16.5	male	embryo	16.5	13	3	28	1	2	7	47	31	90.322581	3	66.666667	27.659574	6.3829787	59.574468	2.1276596	4.2553191
+ERR2588517	2269sTS.Mouse.Ovary.16.5.Female	ovary	E16.5	female	embryo	16.5	18	6	41	0	3	7	68	47	87.234043	3	100	26.470588	8.8235294	60.294118	0	4.4117647
+ERR2588518	2271sTS.Mouse.Ovary.16.5.Female	ovary	E16.5	female	embryo	16.5	4	2	15	0	1	6	22	17	88.235294	1	100	18.181818	9.0909091	68.181818	0	4.5454545
+ERR2588519	2270sTS.Mouse.Testis.16.5.Male	testis	E16.5	male	embryo	16.5	40	14	132	2	17	22	205	146	90.410959	19	89.473684	19.512195	6.8292683	64.390244	0.97560976	8.2926829
+ERR2588520	2278sTS.Mouse.Testis.16.5.Male	testis	E16.5	male	embryo	16.5	17	11	46	1	5	8	80	57	80.701754	6	83.333333	21.25	13.75	57.5	1.25	6.25
+ERR2588521	2157sTS.Mouse.Brain.17.5.Male	forebrain	E17.5	male	embryo	17.5	1	1	2	0	0	1	4	3	66.666667	0		25	25	50	0	0
+ERR2588522	2160sTS.Mouse.Brain.17.5.Male	forebrain	E17.5	male	embryo	17.5	0	0	1	0	1	0	2	1	100	1	100	0	0	50	0	50
+ERR2588523	2163sTS.Mouse.Brain.17.5.Female	forebrain	E17.5	female	embryo	17.5	0	2	1	0	1	1	4	3	33.333333	1	100	0	50	25	0	25
+ERR2588524	2165sTS.Mouse.Brain.17.5.Female	forebrain	E17.5	female	embryo	17.5	0	0	0	0	2	0	2	0		2	100	0	0	0	0	100
+ERR2588525	2589sTS.Mouse.Heart.17.5.Male	heart	E17.5	male	embryo	17.5	10	6	10	0	3	1	29	16	62.5	3	100	34.482759	20.689655	34.482759	0	10.344828
+ERR2588526	2591sTS.Mouse.Heart.17.5.Male	heart	E17.5	male	embryo	17.5	1	0	11	0	1	5	13	11	100	1	100	7.6923077	0	84.615385	0	7.6923077
+ERR2588527	2593sTS.Mouse.Heart.17.5.Female	heart	E17.5	female	embryo	17.5	5	1	6	1	0	0	13	7	85.714286	1	0	38.461538	7.6923077	46.153846	7.6923077	0
+ERR2588528	2595sTS.Mouse.Heart.17.5.Female	heart	E17.5	female	embryo	17.5	2	1	3	0	0	0	6	4	75	0		33.333333	16.666667	50	0	0
+ERR2588529	2158sTS.Mouse.Cerebellum.17.5.Male	hindbrain	E17.5	male	embryo	17.5	2	0	4	0	0	0	6	4	100	0		33.333333	0	66.666667	0	0
+ERR2588530	2161sTS.Mouse.Cerebellum.17.5.Male	hindbrain	E17.5	male	embryo	17.5	8	1	3	0	3	2	15	4	75	3	100	53.333333	6.6666667	20	0	20
+ERR2588531	2164sTS.Mouse.Cerebellum.17.5.Female	hindbrain	E17.5	female	embryo	17.5	1	4	8	0	0	5	13	12	66.666667	0		7.6923077	30.769231	61.538462	0	0
+ERR2588532	2166sTS.Mouse.Cerebellum.17.5.Female	hindbrain	E17.5	female	embryo	17.5	1	0	2	0	0	2	3	2	100	0		33.333333	0	66.666667	0	0
+ERR2588533	2590sTS.Mouse.Kidney.17.5.Male	kidney	E17.5	male	embryo	17.5	1	2	4	0	1	2	8	6	66.666667	1	100	12.5	25	50	0	12.5
+ERR2588534	2592sTS.Mouse.Kidney.17.5.Male	kidney	E17.5	male	embryo	17.5	1	1	1	0	0	1	3	2	50	0		33.333333	33.333333	33.333333	0	0
+ERR2588535	2594sTS.Mouse.Kidney.17.5.Female	kidney	E17.5	female	embryo	17.5	0	0	4	0	0	1	4	4	100	0		0	0	100	0	0
+ERR2588536	2596sTS.Mouse.Kidney.17.5.Female	kidney	E17.5	female	embryo	17.5	1	1	2	0	0	0	4	3	66.666667	0		25	25	50	0	0
+ERR2588537	2118sTS.Mouse.Liver.17.5.Male	liver	E17.5	male	embryo	17.5	18	4	22	0	3	4	47	26	84.615385	3	100	38.297872	8.5106383	46.808511	0	6.3829787
+ERR2588538	2222sTS.Mouse.Liver.17.5.Female	liver	E17.5	female	embryo	17.5	52	18	66	0	9	20	145	84	78.571429	9	100	35.862069	12.413793	45.517241	0	6.2068966
+ERR2588539	2281sTS.Mouse.Liver.17.5.Female	liver	E17.5	female	embryo	17.5	21	5	47	0	3	8	76	52	90.384615	3	100	27.631579	6.5789474	61.842105	0	3.9473684
+ERR2588540	2284sTS.Mouse.Liver.17.5.Male	liver	E17.5	male	embryo	17.5	31	13	71	1	8	9	124	84	84.52381	9	88.888889	25	10.483871	57.258065	0.80645161	6.4516129
+ERR2588541	2168sTS.Mouse.Ovary.17.5.Female	ovary	E17.5	female	embryo	17.5	29	14	92	2	5	19	142	106	86.792453	7	71.428571	20.422535	9.8591549	64.788732	1.4084507	3.5211268
+ERR2588542	2221sTS.Mouse.Ovary.17.5.Female	ovary	E17.5	female	embryo	17.5	40	20	86	0	11	24	157	106	81.132075	11	100	25.477707	12.738854	54.77707	0	7.0063694
+ERR2588543	2159sTS.Mouse.Testis.17.5.Male	testis	E17.5	male	embryo	17.5	59	34	104	1	18	24	216	138	75.362319	19	94.736842	27.314815	15.740741	48.148148	0.46296296	8.3333333
+ERR2588544	2162sTS.Mouse.Testis.17.5.Male	testis	E17.5	male	embryo	17.5	35	15	70	0	13	22	133	85	82.352941	13	100	26.315789	11.278195	52.631579	0	9.7744361
+ERR2588545	2307sTS.Mouse.Brain.18.5.Male	forebrain	E18.5	male	embryo	18.5	0	2	2	0	0	0	4	4	50	0		0	50	50	0	0
+ERR2588546	2313sTS.Mouse.Brain.18.5.Female	forebrain	E18.5	female	embryo	18.5	2	0	9	0	0	0	11	9	100	0		18.181818	0	81.818182	0	0
+ERR2588547	2317sTS.Mouse.Brain.18.5.Male	forebrain	E18.5	male	embryo	18.5	0	1	2	0	0	0	3	3	66.666667	0		0	33.333333	66.666667	0	0
+ERR2588548	2323sTS.Mouse.Brain.18.5.Female	forebrain	E18.5	female	embryo	18.5	2	0	4	0	1	0	7	4	100	1	100	28.571429	0	57.142857	0	14.285714
+ERR2588549	2633sTS.Mouse.Heart.18.5.Male	heart	E18.5	male	embryo	18.5	2	1	5	0	1	0	9	6	83.333333	1	100	22.222222	11.111111	55.555556	0	11.111111
+ERR2588550	2635sTS.Mouse.Heart.18.5.Male	heart	E18.5	male	embryo	18.5	1	0	4	0	0	0	5	4	100	0		20	0	80	0	0
+ERR2588551	2639sTS.Mouse.Heart.18.5.Female	heart	E18.5	female	embryo	18.5	1	0	1	0	0	0	2	1	100	0		50	0	50	0	0
+ERR2588552	5028sTS.Mouse.Heart.18.5.Female	heart	E18.5	female	embryo	18.5	5	4	9	0	4	4	22	13	69.230769	4	100	22.727273	18.181818	40.909091	0	18.181818
+ERR2588553	2308sTS.Mouse.Cerebellum.18.5.Male	hindbrain	E18.5	male	embryo	18.5	0	1	3	0	1	1	5	4	75	1	100	0	20	60	0	20
+ERR2588554	2314sTS.Mouse.Cerebellum.18.5.Female	hindbrain	E18.5	female	embryo	18.5	4	1	10	0	1	0	16	11	90.909091	1	100	25	6.25	62.5	0	6.25
+ERR2588555	2318sTS.Mouse.Cerebellum.18.5.Male	hindbrain	E18.5	male	embryo	18.5	3	2	6	0	1	1	12	8	75	1	100	25	16.666667	50	0	8.3333333
+ERR2588556	2324sTS.Mouse.Cerebellum.18.5.Female	hindbrain	E18.5	female	embryo	18.5	1	0	2	0	1	0	4	2	100	1	100	25	0	50	0	25
+ERR2588557	2634sTS.Mouse.Kidney.18.5.Male	kidney	E18.5	male	embryo	18.5	0	1	2	0	1	0	4	3	66.666667	1	100	0	25	50	0	25
+ERR2588558	2636sTS.Mouse.Kidney.18.5.Male	kidney	E18.5	male	embryo	18.5	3	1	9	0	0	2	13	10	90	0		23.076923	7.6923077	69.230769	0	0
+ERR2588559	2638sTS.Mouse.Kidney.18.5.Female	kidney	E18.5	female	embryo	18.5	3	0	2	0	1	1	6	2	100	1	100	50	0	33.333333	0	16.666667
+ERR2588560	2640sTS.Mouse.Kidney.18.5.Female	kidney	E18.5	female	embryo	18.5	0	0	0	0	0	1	0	0		0						
+ERR2588561	2309sTS.Mouse.Liver.18.5.Male	liver	E18.5	male	embryo	18.5	13	6	21	0	2	7	42	27	77.777778	2	100	30.952381	14.285714	50	0	4.7619048
+ERR2588562	2315sTS.Mouse.Liver.18.5.Female	liver	E18.5	female	embryo	18.5	14	4	21	0	1	7	40	25	84	1	100	35	10	52.5	0	2.5
+ERR2588563	2319sTS.Mouse.Liver.18.5.Male	liver	E18.5	male	embryo	18.5	13	9	18	0	4	7	44	27	66.666667	4	100	29.545455	20.454545	40.909091	0	9.0909091
+ERR2588564	2325sTS.Mouse.Liver.18.5.Female	liver	E18.5	female	embryo	18.5	10	2	12	0	3	3	27	14	85.714286	3	100	37.037037	7.4074074	44.444444	0	11.111111
+ERR2588565	2316sTS.Mouse.Ovary.18.5.Female	ovary	E18.5	female	embryo	18.5	85	51	231	4	19	35	390	282	81.914894	23	82.608696	21.794872	13.076923	59.230769	1.025641	4.8717949
+ERR2588566	2326sTS.Mouse.Ovary.18.5.Female	ovary	E18.5	female	embryo	18.5	49	26	105	3	5	13	188	131	80.152672	8	62.5	26.06383	13.829787	55.851064	1.5957447	2.6595745
+ERR2588567	2310sTS.Mouse.Testis.18.5.Male	testis	E18.5	male	embryo	18.5	30	19	76	0	4	21	129	95	80	4	100	23.255814	14.728682	58.914729	0	3.1007752
+ERR2588568	1740sTS.Mouse.Brain.0dpb.Female	forebrain	P0	female	postnatal	0	0	0	0	0	0	0	0	0		0						
+ERR2588569	1900sTS.Mouse.Brain.0dpb.Female	forebrain	P0	female	postnatal	0	0	0	3	0	1	1	4	3	100	1	100	0	0	75	0	25
+ERR2588570	1906sTS.Mouse.Brain.0dpb.Male	forebrain	P0	male	postnatal	0	1	0	3	0	0	0	4	3	100	0		25	0	75	0	0
+ERR2588571	1912sTS.Mouse.Brain.0dpb.Male	forebrain	P0	male	postnatal	0	1	1	3	0	0	1	5	4	75	0		20	20	60	0	0
+ERR2588572	1742sTS.Mouse.Heart.0dpb.Female	heart	P0	female	postnatal	0	3	0	6	0	1	1	10	6	100	1	100	30	0	60	0	10
+ERR2588573	1902sTS.Mouse.Heart.0dpb.Female	heart	P0	female	postnatal	0	4	1	9	0	0	2	14	10	90	0		28.571429	7.1428571	64.285714	0	0
+ERR2588574	1908sTS.Mouse.Heart.0dpb.Male	heart	P0	male	postnatal	0	3	1	5	0	0	4	9	6	83.333333	0		33.333333	11.111111	55.555556	0	0
+ERR2588575	1914sTS.Mouse.Heart.0dpb.Male	heart	P0	male	postnatal	0	5	0	11	0	1	2	17	11	100	1	100	29.411765	0	64.705882	0	5.8823529
+ERR2588576	1741sTS.Mouse.Cerebellum.0dpb.Female	hindbrain	P0	female	postnatal	0	3	0	3	0	0	0	6	3	100	0		50	0	50	0	0
+ERR2588577	1901sTS.Mouse.Cerebellum.0dpb.Female	hindbrain	P0	female	postnatal	0	1	4	10	0	0	1	15	14	71.428571	0		6.6666667	26.666667	66.666667	0	0
+ERR2588578	1907sTS.Mouse.Cerebellum.0dpb.Male	hindbrain	P0	male	postnatal	0	1	2	0	0	2	0	5	2	0	2	100	20	40	0	0	40
+ERR2588579	3919sTS.Mouse.Cerebellum.0dpb.Male	hindbrain	P0	male	postnatal	0	2	1	4	0	0	1	7	5	80	0		28.571429	14.285714	57.142857	0	0
+ERR2588580	1744sTS.Mouse.Kidney.0dpb.Female	kidney	P0	female	postnatal	0	1	0	1	0	0	1	2	1	100	0		50	0	50	0	0
+ERR2588581	1903sTS.Mouse.Kidney.0dpb.Female	kidney	P0	female	postnatal	0	0	0	0	0	0	0	0	0		0						
+ERR2588582	1909sTS.Mouse.Kidney.0dpb.Male	kidney	P0	male	postnatal	0	0	2	2	0	0	0	4	4	50	0		0	50	50	0	0
+ERR2588583	1915sTS.Mouse.Kidney.0dpb.Male	kidney	P0	male	postnatal	0	0	2	2	0	0	0	4	4	50	0		0	50	50	0	0
+ERR2588584	1743sTS.Mouse.Liver.0dpb.Female	liver	P0	female	postnatal	0	3	0	3	0	2	0	8	3	100	2	100	37.5	0	37.5	0	25
+ERR2588585	1904sTS.Mouse.Liver.0dpb.Female	liver	P0	female	postnatal	0	3	1	5	0	1	0	10	6	83.333333	1	100	30	10	50	0	10
+ERR2588586	1910sTS.Mouse.Liver.0dpb.Male	liver	P0	male	postnatal	0	5	0	5	0	0	1	10	5	100	0		50	0	50	0	0
+ERR2588587	1916sTS.Mouse.Liver.0dpb.Male	liver	P0	male	postnatal	0	2	0	3	0	0	0	5	3	100	0		40	0	60	0	0
+ERR2588588	1745sTS.Mouse.Ovary.0dpb.Female	ovary	P0	female	postnatal	0	33	10	60	0	6	15	109	70	85.714286	6	100	30.275229	9.1743119	55.045872	0	5.5045872
+ERR2588589	1905sTS.Mouse.Ovary.0dpb.Female	ovary	P0	female	postnatal	0	17	9	41	1	2	14	70	50	82	3	66.666667	24.285714	12.857143	58.571429	1.4285714	2.8571429
+ERR2588590	1911sTS.Mouse.Testis.0dpb.Male	testis	P0	male	postnatal	0	72	21	155	1	15	31	264	176	88.068182	16	93.75	27.272727	7.9545455	58.712121	0.37878788	5.6818182
+ERR2588591	1917sTS.Mouse.Testis.0dpb.Male	testis	P0	male	postnatal	0	43	12	77	0	5	22	137	89	86.516854	5	100	31.386861	8.7591241	56.20438	0	3.649635
+ERR2588592	1876sTS.Mouse.Brain.2wpb.Male	forebrain	P14	male	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588593	1880sTS.Mouse.Brain.2wpb.Male	forebrain	P14	male	postnatal	14	0	0	0	0	0	1	0	0		0						
+ERR2588594	1884sTS.Mouse.Brain.2wpb.Female	forebrain	P14	female	postnatal	14	0	0	1	0	0	0	1	1	100	0		0	0	100	0	0
+ERR2588595	1888sTS.Mouse.Brain.2wpb.Female	forebrain	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588596	2643sTS.Mouse.Heart.2wpb.Male	heart	P14	male	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588597	2645sTS.Mouse.Heart.2wpb.Male	heart	P14	male	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588598	2651sTS.Mouse.Heart.2wpb.Female	heart	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588599	2653sTS.Mouse.Heart.2wpb.Female	heart	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588600	1877sTS.Mouse.Cerebellum.2wpb.Male	hindbrain	P14	male	postnatal	14	1	0	1	0	1	0	3	1	100	1	100	33.333333	0	33.333333	0	33.333333
+ERR2588601	1881sTS.Mouse.Cerebellum.2wpb.Male	hindbrain	P14	male	postnatal	14	0	1	3	0	1	0	5	4	75	1	100	0	20	60	0	20
+ERR2588602	1885sTS.Mouse.Cerebellum.2wpb.Female	hindbrain	P14	female	postnatal	14	0	0	3	0	0	0	3	3	100	0		0	0	100	0	0
+ERR2588603	2644sTS.Mouse.Kidney.2wpb.Male	kidney	P14	male	postnatal	14	0	0	1	0	0	1	1	1	100	0		0	0	100	0	0
+ERR2588604	2646sTS.Mouse.Kidney.2wpb.Male	kidney	P14	male	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588605	2652sTS.Mouse.Kidney.2wpb.Female	kidney	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588606	2654sTS.Mouse.Kidney.2wpb.Female	kidney	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588607	1878sTS.Mouse.Liver.2wpb.Male	liver	P14	male	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588608	1882sTS.Mouse.Liver.2wpb.Male	liver	P14	male	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588609	1886sTS.Mouse.Liver.2wpb.Female	liver	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588610	1890sTS.Mouse.Liver.2wpb.Female	liver	P14	female	postnatal	14	0	0	0	0	0	0	0	0		0						
+ERR2588611	1887sTS.Mouse.Ovary.2wpb.Female	ovary	P14	female	postnatal	14	2	0	6	0	0	1	8	6	100	0		25	0	75	0	0
+ERR2588612	1891sTS.Mouse.Ovary.2wpb.Female	ovary	P14	female	postnatal	14	5	1	1	0	1	0	8	2	50	1	100	62.5	12.5	12.5	0	12.5
+ERR2588613	1879sTS.Mouse.Testis.2wpb.Male	testis	P14	male	postnatal	14	2	0	6	0	1	1	9	6	100	1	100	22.222222	0	66.666667	0	11.111111
+ERR2588614	1883sTS.Mouse.Testis.2wpb.Male	testis	P14	male	postnatal	14	1	0	4	0	0	2	5	4	100	0		20	0	80	0	0
+ERR2588615	1892sTS.Mouse.Brain.4wpb.Male	forebrain	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588616	1896sTS.Mouse.Brain.4wpb.Male	forebrain	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588617	1936sTS.Mouse.Brain.4wpb.Female	forebrain	P28	female	postnatal	28	2	0	0	0	0	0	2	0		0		100	0	0	0	0
+ERR2588618	1940sTS.Mouse.Brain.4wpb.Female	forebrain	P28	female	postnatal	28	0	1	0	0	0	2	1	1	0	0		0	100	0	0	0
+ERR2588619	2655sTS.Mouse.Heart.4wpb.Female	heart	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588620	2657sTS.Mouse.Heart.4wpb.Female	heart	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588621	2659sTS.Mouse.Heart.4wpb.Male	heart	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588622	2661sTS.Mouse.Heart.4wpb.Male	heart	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588623	1893sTS.Mouse.Cerebellum.4wpb.Male	hindbrain	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588624	1897sTS.Mouse.Cerebellum.4wpb.Male	hindbrain	P28	male	postnatal	28	0	0	3	0	1	0	4	3	100	1	100	0	0	75	0	25
+ERR2588625	1937sTS.Mouse.Cerebellum.4wpb.Female	hindbrain	P28	female	postnatal	28	0	0	2	0	0	0	2	2	100	0		0	0	100	0	0
+ERR2588626	1941sTS.Mouse.Cerebellum.4wpb.Female	hindbrain	P28	female	postnatal	28	2	0	0	0	0	0	2	0		0		100	0	0	0	0
+ERR2588627	2656sTS.Mouse.Kidney.4wpb.Female	kidney	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588628	2658sTS.Mouse.Kidney.4wpb.Female	kidney	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588629	2660sTS.Mouse.Kidney.4wpb.Male	kidney	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588630	2662sTS.Mouse.Kidney.4wpb.Male	kidney	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588631	1894sTS.Mouse.Liver.4wpb.Male	liver	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588632	1898sTS.Mouse.Liver.4wpb.Male	liver	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588633	1938sTS.Mouse.Liver.4wpb.Female	liver	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588634	1942sTS.Mouse.Liver.4wpb.Female	liver	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588635	1939sTS.Mouse.Ovary.4wpb.Female	ovary	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588636	1943sTS.Mouse.Ovary.4wpb.Female	ovary	P28	female	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588637	1895sTS.Mouse.Testis.4wpb.Male	testis	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588638	1899sTS.Mouse.Testis.4wpb.Male	testis	P28	male	postnatal	28	0	0	0	0	0	0	0	0		0						
+ERR2588639	1918sTS.Mouse.Brain.3dpb.Female	forebrain	P3	female	postnatal	3	0	0	0	0	0	0	0	0		0						
+ERR2588640	1924sTS.Mouse.Brain.3dpb.Male	forebrain	P3	male	postnatal	3	0	0	0	0	0	0	0	0		0						
+ERR2588641	1930sTS.Mouse.Brain.3dpb.Female	forebrain	P3	female	postnatal	3	1	0	3	0	0	0	4	3	100	0		25	0	75	0	0
+ERR2588642	1964sTS.Mouse.Brain.3dpb.Male	forebrain	P3	male	postnatal	3	0	0	1	0	1	0	2	1	100	1	100	0	0	50	0	50
+ERR2588643	1920sTS.Mouse.Heart.3dpb.Female	heart	P3	female	postnatal	3	3	1	5	0	1	2	10	6	83.333333	1	100	30	10	50	0	10
+ERR2588644	1926sTS.Mouse.Heart.3dpb.Male	heart	P3	male	postnatal	3	3	1	2	0	0	2	6	3	66.666667	0		50	16.666667	33.333333	0	0
+ERR2588645	1932sTS.Mouse.Heart.3dpb.Female	heart	P3	female	postnatal	3	4	0	2	0	0	0	6	2	100	0		66.666667	0	33.333333	0	0
+ERR2588646	2641sTS.Mouse.Heart.3dpb.Male	heart	P3	male	postnatal	3	6	0	3	0	0	0	9	3	100	0		66.666667	0	33.333333	0	0
+ERR2588647	1919sTS.Mouse.Cerebellum.3dpb.Female	hindbrain	P3	female	postnatal	3	1	1	5	0	0	0	7	6	83.333333	0		14.285714	14.285714	71.428571	0	0
+ERR2588648	1925sTS.Mouse.Cerebellum.3dpb.Male	hindbrain	P3	male	postnatal	3	1	1	16	0	0	2	18	17	94.117647	0		5.5555556	5.5555556	88.888889	0	0
+ERR2588649	1931sTS.Mouse.Cerebellum.3dpb.Female	hindbrain	P3	female	postnatal	3	4	2	8	0	1	0	15	10	80	1	100	26.666667	13.333333	53.333333	0	6.6666667
+ERR2588650	1965sTS.Mouse.Cerebellum.3dpb.Male	hindbrain	P3	male	postnatal	3	2	0	2	0	0	0	4	2	100	0		50	0	50	0	0
+ERR2588651	1921sTS.Mouse.Kidney.3dpb.Female	kidney	P3	female	postnatal	3	0	0	1	0	0	0	1	1	100	0		0	0	100	0	0
+ERR2588652	1927sTS.Mouse.Kidney.3dpb.Male	kidney	P3	male	postnatal	3	0	0	1	0	0	0	1	1	100	0		0	0	100	0	0
+ERR2588653	1933sTS.Mouse.Kidney.3dpb.Female	kidney	P3	female	postnatal	3	1	0	0	0	0	0	1	0		0		100	0	0	0	0
+ERR2588654	2642sTS.Mouse.Kidney.3dpb.Male	kidney	P3	male	postnatal	3	0	0	0	0	0	0	0	0		0						
+ERR2588655	1922sTS.Mouse.Liver.3dpb.Female	liver	P3	female	postnatal	3	4	2	10	0	2	3	18	12	83.333333	2	100	22.222222	11.111111	55.555556	0	11.111111
+ERR2588656	1928sTS.Mouse.Liver.3dpb.Male	liver	P3	male	postnatal	3	1	0	7	0	0	2	8	7	100	0		12.5	0	87.5	0	0
+ERR2588657	1934sTS.Mouse.Liver.3dpb.Female	liver	P3	female	postnatal	3	2	0	1	0	1	1	4	1	100	1	100	50	0	25	0	25
+ERR2588658	1966sTS.Mouse.Liver.3dpb.Female	liver	P3	female	postnatal	3	1	1	2	0	0	1	4	3	66.666667	0		25	25	50	0	0
+ERR2588659	1923sTS.Mouse.Ovary.3dpb.Female	ovary	P3	female	postnatal	3	33	9	65	0	12	12	119	74	87.837838	12	100	27.731092	7.5630252	54.621849	0	10.084034
+ERR2588660	1935sTS.Mouse.Ovary.3dpb.Female	ovary	P3	female	postnatal	3	13	5	47	0	5	11	70	52	90.384615	5	100	18.571429	7.1428571	67.142857	0	7.1428571
+ERR2588661	1929sTS.Mouse.Testis.3dpb.Male	testis	P3	male	postnatal	3	24	4	29	0	4	8	61	33	87.878788	4	100	39.344262	6.557377	47.540984	0	6.557377
+ERR2588662	1967sTS.Mouse.Testis.3dpb.Male	testis	P3	male	postnatal	3	21	8	39	0	9	9	77	47	82.978723	9	100	27.272727	10.38961	50.649351	0	11.688312
+ERR2588663	1944sTS.Mouse.Brain.9wpb.Male	forebrain	P63	male	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588664	1948sTS.Mouse.Brain.9wpb.Female	forebrain	P63	female	postnatal	63	0	1	0	0	0	0	1	1	0	0		0	100	0	0	0
+ERR2588665	1954sTS.Mouse.Brain.9wpb.Male	forebrain	P63	male	postnatal	63	2	1	1	0	1	0	5	2	50	1	100	40	20	20	0	20
+ERR2588666	1960sTS.Mouse.Brain.9wpb.Female	forebrain	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588667	1950sTS.Mouse.Heart.9wpb.Female	heart	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588668	1956sTS.Mouse.Heart.9wpb.Male	heart	P63	male	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588669	2663sTS.Mouse.Heart.9wpb.Male	heart	P63	male	postnatal	63	0	0	1	0	0	0	1	1	100	0		0	0	100	0	0
+ERR2588670	2669sTS.Mouse.Heart.9wpb.Female	heart	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588671	1945sTS.Mouse.Cerebellum.9wpb.Male	hindbrain	P63	male	postnatal	63	1	0	4	0	0	0	5	4	100	0		20	0	80	0	0
+ERR2588672	1949sTS.Mouse.Cerebellum.9wpb.Female	hindbrain	P63	female	postnatal	63	0	0	1	0	1	0	2	1	100	1	100	0	0	50	0	50
+ERR2588673	1955sTS.Mouse.Cerebellum.9wpb.Male	hindbrain	P63	male	postnatal	63	1	0	0	0	0	0	1	0		0		100	0	0	0	0
+ERR2588674	1961sTS.Mouse.Cerebellum.9wpb.Female	hindbrain	P63	female	postnatal	63	0	0	1	0	1	1	2	1	100	1	100	0	0	50	0	50
+ERR2588675	1951sTS.Mouse.Kidney.9wpb.Female	kidney	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588676	2664sTS.Mouse.Kidney.9wpb.Male	kidney	P63	male	postnatal	63	0	0	1	0	1	0	2	1	100	1	100	0	0	50	0	50
+ERR2588677	2665sTS.Mouse.Kidney.9wpb.Female	kidney	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588678	5360sTS.Mouse.Kidney.9wpb.Male	kidney	P63	male	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588679	1946sTS.Mouse.Liver.9wpb.Male	liver	P63	male	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588680	1952sTS.Mouse.Liver.9wpb.Female	liver	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588681	1958sTS.Mouse.Liver.9wpb.Male	liver	P63	male	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588682	1962sTS.Mouse.Liver.9wpb.Female	liver	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588683	1953sTS.Mouse.Ovary.9wpb.Female	ovary	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588684	1963sTS.Mouse.Ovary.9wpb.Female	ovary	P63	female	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588685	1947sTS.Mouse.Testis.9wpb.Male	testis	P63	male	postnatal	63	0	0	0	0	0	0	0	0		0						
+ERR2588686	1959sTS.Mouse.Testis.9wpb.Male	testis	P63	male	postnatal	63	0	0	1	0	0	0	1	1	100	0		0	0	100	0	0

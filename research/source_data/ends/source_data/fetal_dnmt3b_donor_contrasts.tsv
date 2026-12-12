@@ -1,0 +1,13 @@
+reference	comparison	measure	difference_pp	two_sided_label_p
+WT	3bKO	C_pair	-3.0502872187008307	0.1
+WT	3bKO	D_pair	1.421238785369212	0.8
+WT	3bKO	difference_pair	4.471526004070052	0.5
+WT	3bKO	difference_all	9.120426090515913	0.3
+WT	3bKI	C_pair	-2.324490260672178	0.2
+WT	3bKI	D_pair	3.378309492439911	0.5
+WT	3bKI	difference_pair	5.702799753112098	0.3
+WT	3bKI	difference_all	4.155696196663925	0.6
+3bKO	3bKI	C_pair	0.7257969580286527	0.4
+3bKO	3bKI	D_pair	1.9570707070706987	1.0
+3bKO	3bKI	difference_pair	1.231273749042046	1.0
+3bKO	3bKI	difference_all	-4.964729893851988	0.4

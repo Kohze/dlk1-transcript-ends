@@ -1,0 +1,3 @@
+track	url	sha256	region_models
+cls-models-EmbLiver	https://hgdownload.soe.ucsc.edu/gbdb/mm10/clsLongReadRna/cls-models-EmbLiver.bb	d744320e2f811d9cff05cb643499787936c78242466db0112a515d3feac24050	19
+cls-models	https://hgdownload.soe.ucsc.edu/gbdb/mm10/clsLongReadRna/cls-models.bb	bfb264a801bebdcece587b22c22ea3322a307dbe6f8942b347e2119f98542e0c	39

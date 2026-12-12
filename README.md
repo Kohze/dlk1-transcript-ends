@@ -1,15 +1,11 @@
 # Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1
 
-Robin Gounder (Vaionex Corporation) and Samuel Schmidt (Vaionex Corporation and Cornell University)
+Robin Gounder and Samuel Schmidt · Research materials for DLK1 study 1
 
-[Read the paper](Dlk1/article.pdf) | [LaTeX source](Dlk1/article.tex) | [Data and reproduction instructions](Dlk1/README.md)
+[Reproduction guide](research/README.md) · [Data and methods](research/source_data/) · [Figures](research/figures/) · [Checksums](research/SHA256SUMS.txt)
 
-[Supplementary figures S1-S40](Dlk1/article_supplement.pdf) | [Main figure source index](FIGURES.md)
+The research directory contains the current supporting material. Run the study-specific replay from that directory. The checksums cover the files within research apart from the checksum list itself.
 
-This manuscript was revised on 5 December 2026. The [companion study](https://github.com/kohze/dlk1-donor-acceptor) examines which splice acceptors each donor joins in fetal liver RNA.
+## Earlier edition
 
-To verify the distributed files, run the following command from the repository root in Git Bash or a shell with GNU coreutils.
-
-```sh
-cd Dlk1 && sha256sum --quiet -c SHA256SUMS.txt
-```
+The original manuscript and supporting material are retained in the [earlier release](https://github.com/Kohze/dlk1-transcript-ends/tree/58c12b8d65f3b09d10968f7159be9caa8362015f). The legacy files outside research belong to that edition.

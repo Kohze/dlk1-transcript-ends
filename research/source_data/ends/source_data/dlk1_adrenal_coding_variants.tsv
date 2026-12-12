@@ -1,0 +1,3 @@
+model	mm10_position1	protein_position1	reference_codon	cast_codon	amino_acid_both
+ENSMUST00000056110.14	109459745	181	TGC	TGT	Cys
+ENSMUST00000056110.14	109460327	375	ACT	ACC	Thr

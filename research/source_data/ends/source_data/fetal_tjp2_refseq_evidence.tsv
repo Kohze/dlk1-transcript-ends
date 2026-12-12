@@ -1,0 +1,4 @@
+refseq	cited_spot	run	sample	tissue	age	title
+NM_001376368.1	SRR9219380.28572.1	SRR9219380	SRS4895053	Retina	P1	Targeted long read sequencing of neuronal cell surface receptor encoding genes
+NM_001376368.1	SRR6116558.172167.1	SRR6116558	SRS750656	brain	12 weeks	SLR-Seq assembled longReads of mouse C57BL brain: Sample C57BL mice brain
+NM_001360392.1	SRR1660811.137328.1	SRR1660811	SRS750656	brain	12 weeks	SLR-Seq assembled longReads of mouse C57BL brain: Sample C57BL mice brain

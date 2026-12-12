@@ -1,0 +1,5 @@
+2026-12-03 22:16:20,631 Running colabfold 1.6.3
+2026-12-03 22:16:21,188 Running on GPU
+2026-12-03 22:16:21,267 Found 5 citations for tools or databases
+2026-12-03 22:16:21,268 Query 1/4: del303 (length 282)
+2026-12-03 22:16:21,575 generated new fontManager

@@ -1,0 +1,5 @@
+biosample	acc	primary	cell	barcode_records	medulla_tags	genes	genes_2umi	genes_3words	other_tags	shared_gene_umi	gene_counts	other
+ENCBS789TOM	ENCFF468IEZ	True	AAACGATA_CCTCTATC_ACACGACC	2918	22	8	6	8	0		"{""Chga"": 4, ""Chgb"": 5, ""Dbh"": 4, ""Ddc"": 1, ""Pnmt"": 3, ""Scg2"": 2, ""Slc18a1"": 2, ""Th"": 1}"	{}
+ENCBS789TOM	ENCFF733MHY	False	AAACGATA_CCTCTATC_ACACGACC	2	0	0	0	0	0	0.0	{}	{}
+ENCBS826WGQ	ENCFF381VIC	True	CGCCCGGA_TCCGTCTA_TATCAGCA	1500	19	4	2	3	0		"{""Chga"": 6, ""Chgb"": 11, ""Dbh"": 1, ""Npy"": 1}"	{}
+ENCBS826WGQ	ENCFF518NHF	False	CGCCCGGA_TCCGTCTA_TATCAGCA	3	0	0	0	0	0	0.0	{}	{}

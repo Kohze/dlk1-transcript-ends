@@ -1,0 +1,5 @@
+reference	record	target	forward	chemistry	start0	end0
+genome	chr2	1	True	CT	153677535	153677596
+genome	chr2	1	True	GA	153677535	153677596
+genome	chr2	2	True	CT	153661504	153661555
+genome	chr2	2	True	GA	153661504	153661555

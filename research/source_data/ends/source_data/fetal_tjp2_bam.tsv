@@ -1,0 +1,9 @@
+bam	url	replicate	start	end	fragments
+ENCFF343CIJ	https://encode-public.s3.amazonaws.com/2021/03/24/4c7a6c9d-cf97-419d-8373-e08381af69cf/ENCFF343CIJ.bam	1	24095585	24096583	0
+ENCFF343CIJ	https://encode-public.s3.amazonaws.com/2021/03/24/4c7a6c9d-cf97-419d-8373-e08381af69cf/ENCFF343CIJ.bam	1	24095591	24096583	70
+ENCFF343CIJ	https://encode-public.s3.amazonaws.com/2021/03/24/4c7a6c9d-cf97-419d-8373-e08381af69cf/ENCFF343CIJ.bam	1	24193830	24224850	48
+ENCFF343CIJ	https://encode-public.s3.amazonaws.com/2021/03/24/4c7a6c9d-cf97-419d-8373-e08381af69cf/ENCFF343CIJ.bam	1	24138833	24224850	5
+ENCFF680KNK	https://encode-public.s3.amazonaws.com/2021/03/24/32aa7277-0c7f-408a-b68c-20b585184fa8/ENCFF680KNK.bam	2	24095585	24096583	0
+ENCFF680KNK	https://encode-public.s3.amazonaws.com/2021/03/24/32aa7277-0c7f-408a-b68c-20b585184fa8/ENCFF680KNK.bam	2	24095591	24096583	83
+ENCFF680KNK	https://encode-public.s3.amazonaws.com/2021/03/24/32aa7277-0c7f-408a-b68c-20b585184fa8/ENCFF680KNK.bam	2	24193830	24224850	62
+ENCFF680KNK	https://encode-public.s3.amazonaws.com/2021/03/24/32aa7277-0c7f-408a-b68c-20b585184fa8/ENCFF680KNK.bam	2	24138833	24224850	0
